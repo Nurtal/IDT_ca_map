@@ -6946,6 +6946,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "451d7a535de2",
+  "interaction_id": "81428fce2b62",
+  "source_kind": "pubmed",
+  "ref": "PMID:31926404",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Calderón-Sánchez EM",
+  "sentence": "Interestingly, using in situ Proximity Ligation Assay (PLA) in isolated coronary smooth muscle cells we found significant colocalization of LTCC CaV1.2 isoform with Orai1, the pore forming subunit of SOCC, and TRPC1 under I/R.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "45200e33f4d4",
   "interaction_id": "f959e4bd72df",
   "source_kind": "curated",
@@ -10287,6 +10302,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "6a1461ece11a",
+  "interaction_id": "33bf66893f24",
+  "source_kind": "pmc",
+  "ref": "PMC10857778",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Wang J",
+  "sentence": "In this study, the authors demonstrate that STIM1 enhances autophagy flux by directly binding with LC3B, independently of SOCE.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -16996,6 +17026,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "a8fed5f81d83",
+  "interaction_id": "eb52c76da993",
+  "source_kind": "pmc",
+  "ref": "PMC7457527",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Guo J",
+  "sentence": "TRPP2 and STIM1 form a microdomain to regulate store-operated Ca2+ entry and blood vessel tone",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "a94761bbd213",
   "interaction_id": "8849eedaa539",
   "source_kind": "pubmed",
@@ -17187,6 +17232,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "ab1a00fac91d",
+  "interaction_id": "b53c437ba9d0",
+  "source_kind": "pmc",
+  "ref": "PMC3696057",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2013",
+  "first_author": "Cross BM",
+  "sentence": "SPCA2 Regulates Orai1 Trafficking and Store Independent Ca2+ Entry in a Model of Lactation",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },

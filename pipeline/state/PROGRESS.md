@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1539 done, 11820 pending, 159 skipped, 2 error.
+13520 articles in queue: 1589 done, 11770 pending, 159 skipped, 2 error.
 
-- tier 0: 1547/3801 processed
+- tier 0: 1597/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1474,5 +1474,20 @@ inserts ORAI1+ vesicles into the plasma membrane after TCR stimulation (PMID 344
 
 **Left out**: GRAMD2a pre-marking STIM1 recruitment sites (PMID 29469807): no calcium term in the
 sentences naming it.
+
+**Next session:** `queue next 50 --tier 0 --primary`.
+
+## 2026-11-10 — batch 33 (tier 0, primary)
+
+50 articles read (mostly reviews, drug screens, myopathy and SOCE-survey papers; three HIV papers),
+4 records in `data/raw/lit_20261110_b37.jsonl`. Map: 444 nodes, 1219 interactions, 1721 evidence rows.
+
+**New**: STIM1 binds LC3B through its SAM domain and drives autophagy independently of SOCE (PMID
+38344399); polycystin-2 (PKD2) and STIM1 form an ER microdomain; CaV1.2 sits next to ORAI1 (PLA)
+in ischemic coronary muscle; SPCA2 drives ORAI1 trafficking in lactation (second source).
+
+**Yield note**: batches 30-33 gave 12, 8, 5 and 4 records. The remaining tier-0 primary queue
+(~2200) is now dominated by STIM1/ORAI1 biophysics, expression surveys and pharmacology; consider
+a narrower filter (third named gene in the strong sentences) before the next long run.
 
 **Next session:** `queue next 50 --tier 0 --primary`.
