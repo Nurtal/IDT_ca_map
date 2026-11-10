@@ -6461,6 +6461,26 @@ window.CAMAP.interactions = [
   "evidence_fingerprint": "ca509bd8f2c4"
  },
  {
+  "interaction_id": "405a765f8c6f",
+  "source": "PRKAA1",
+  "target": "ORAI1",
+  "type": "inhibition",
+  "directed": "true",
+  "mechanism": "AMPKalpha1 limits Orai1 plasma-membrane abundance and SOC entry in T lymphocytes (STIM1 unchanged)",
+  "n_sources": "1",
+  "n_pubs": "1",
+  "n_db": "0",
+  "n_curated": "0",
+  "has_human_evidence": "false",
+  "has_animal_evidence": "true",
+  "calcium_evidence": "GO+curated",
+  "beyond_calcium": "false",
+  "string_score": "",
+  "justification": "AMPKalpha1-deficient T cells have more surface Orai1 and larger Ca2+ entry (title: AMPKalpha1-sensitivity of Orai1 and Ca(2+) entry).",
+  "conflict_with": "",
+  "evidence_fingerprint": "a7bcd3ecb4dc"
+ },
+ {
   "interaction_id": "40c1031da494",
   "source": "ERBB2",
   "target": "STIM1",

@@ -1561,6 +1561,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "0f3116440c89",
+  "interaction_id": "405a765f8c6f",
+  "source_kind": "pubmed",
+  "ref": "PMID:24080823",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2013",
+  "first_author": "Bhavsar SK",
+  "sentence": "However, Orai1 cell membrane protein abundance was significantly higher in ampk(-/-) than in ampk(+/+) T-lymphocyte blasts.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "0f6cbb7077ef",
   "interaction_id": "cc2142cdaee7",
   "source_kind": "curated",

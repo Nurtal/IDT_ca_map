@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1846 done, 11513 pending, 159 skipped, 2 error.
+13520 articles in queue: 1989 done, 11370 pending, 159 skipped, 2 error.
 
-- tier 0: 1854/3801 processed
+- tier 0: 1997/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1568,3 +1568,13 @@ records from 257 articles).
 (three sources); PMCA4 binds STIM1 and, via POST, boosts ORAI1 by clearing near-membrane Ca2+;
 RANK -> STIM1 -> NFATC1 in colorectal cancer; HMGB1 -> STIM1 in endothelium; urocortin-2 lowers
 ORAI1; store depletion moves TRPV4-TRPC1 heteromers to the membrane; Cav1-ORAI1 binding.
+
+## 2026-11-10 — triage score-0 group (143 articles)
+
+Titles skimmed and leads checked: these are mostly reviews, inhibitor screens, models, myopathy
+reports, other species and a few HIV papers. Only PMID 24080823 gave a record (AMPKalpha1 -| ORAI1
+surface abundance in T cells, appended to `lit_20261110_b42.jsonl`). All 143 are marked done with a
+triage note. The first 400 tier-0 primary articles after batch 33 are now finished: 84 records.
+
+**Next session:** fetch the next block (`fetch-texts --next 400 --tier 0 --primary`), re-run
+`pipeline/state/triage/triage.py 400 > tri.txt` and read in score order.
