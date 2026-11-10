@@ -1491,3 +1491,15 @@ in ischemic coronary muscle; SPCA2 drives ORAI1 trafficking in lactation (second
 a narrower filter (third named gene in the strong sentences) before the next long run.
 
 **Next session:** `queue next 50 --tier 0 --primary`.
+
+## 2026-11-10 — triage of the next 400 tier-0 primary articles (in progress)
+
+Texts for the next 400 pending tier-0 primary articles are cached. `pipeline/state/triage/triage.py`
+scores each one by the number of distinct HGNC genes, other than the core SOCE set, named in a sentence
+that also names an anchor. The result is `tri.txt` (pmid, score, genes): 257 have score >= 1 and 143 have
+score 0. A sample of the score-0 group is mostly inhibitor, biophysics, model and HIV papers, but it also
+holds a few real leads (soluble adenylyl cyclase -> CREB, SPLUNC1 in macrophages). So nothing has been
+marked skipped yet.
+
+**Next session:** read the score >= 1 articles in descending score order
+(`candidates <pmids> --strong`), then decide whether the score-0 group is skimmed by title or skipped.
