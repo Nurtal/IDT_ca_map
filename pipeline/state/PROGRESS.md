@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1439 done, 11920 pending, 159 skipped, 2 error.
+13520 articles in queue: 1489 done, 11870 pending, 159 skipped, 2 error.
 
-- tier 0: 1447/3801 processed
+- tier 0: 1497/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1442,5 +1442,23 @@ annotation and no calcium term in any sentence naming IGF2BP2.
 
 **Tooling note**: the drop check compares raw symbols, so a catalogue rename (NCL -> NUCLEOLIN)
 shows up as a false drop; check `data/nodes.csv` aliases before reporting one.
+
+**Next session:** `queue next 50 --tier 0 --primary`.
+
+## 2026-11-10 — batch 31 (tier 0, primary)
+
+50 articles read (mostly reviews, models and expression surveys), 8 records in
+`data/raw/lit_20261110_b35.jsonl`, none dropped (SEPT7 is stored as `SEPTIN7`).
+Map: 440 nodes, 1211 interactions, 1712 evidence rows.
+
+**New**: Tspan18 binds ORAI1 and keeps it at the endothelial surface (vWF release, PMID 30573509;
+with batch 29's TSPAN18-STIM1, the tetraspanin holds both halves of the channel); SEPT7 septins hold
+back constitutive ORAI1 entry in human neural progenitors; LEFTY2 lowers ORAI1 in endometrium; MCU
+and UCP2 mitochondrial uptake are needed for STIM1 oligomerization; caspase-3 lowers STIM1 after
+irradiation; ORAI1 -> IL-6 secretion in cervical cancer.
+
+**Left out**: miR-195 / HuR (ELAVL1) on Stim1 mRNA stability (PMID 23804758) and miR-223, miR-150,
+AGO2 on STIM1 (PMID 31506588): no calcium term in any sentence naming the regulator and no GO
+calcium annotation, so the build would drop them.
 
 **Next session:** `queue next 50 --tier 0 --primary`.
