@@ -3196,6 +3196,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "2025a89af664",
+  "interaction_id": "0fc3b8e38047",
+  "source_kind": "pmc",
+  "ref": "PMC4714548",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Shi J",
+  "sentence": "Store depletion induces Galphaq-mediated PLCbeta1 activity to stimulate TRPC1 channels in vascular smooth muscle cells",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "204c494a883b",
   "interaction_id": "dcb821a63a0f",
   "source_kind": "pubmed",
@@ -3912,6 +3927,21 @@ window.CAMAP.evidence = [
   "sentence": "Additionally, STIM1L-dependent SOCE did not trigger NFATc1 translocation, while the SOCE induced by STIM1 led to NFATc1 translocation both at rest and under stimulated conditions.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "266644542027",
+  "interaction_id": "adfcf5e56efb",
+  "source_kind": "pmc",
+  "ref": "PMC4714548",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Shi J",
+  "sentence": "Store depletion induces Galphaq-mediated PLCbeta1 activity to stimulate TRPC1 channels in vascular smooth muscle cells",
+  "sentence_verified": "true",
+  "species_context": "unknown",
   "curator_note": "",
   "supp_source": ""
  },
@@ -6736,6 +6766,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "4054beefd56e",
+  "interaction_id": "1a4d291424d8",
+  "source_kind": "intact",
+  "ref": "EBI-10637891",
+  "cited_pmid": "24947355",
+  "doi": "",
+  "year": "2014",
+  "first_author": "Tubbs et al.",
+  "sentence": "Here we validated an approach based on in situ proximity ligation assay to detect and quantify VDAC1/IP3R1 and Grp75/IP3R1 interactions at the MAM interface.",
+  "sentence_verified": "true",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "407dcb3ac88a",
   "interaction_id": "6e6615872a0f",
   "source_kind": "omnipath",
@@ -7272,6 +7317,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "461d1d34705d",
+  "interaction_id": "5774f6471d66",
+  "source_kind": "pmc",
+  "ref": "PMC4714548",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Shi J",
+  "sentence": "It is thought that in unstimulated VSMCs, TRPC1 SOCs remain closed due to interactions between TRPC1 and the PIP2-binding protein myristoylated alanine-rich C-kinase substrate (MARCKS), with MARCKS acting as a localized PIP2 buffer to prevent channel activation.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
   "curator_note": "",
   "supp_source": ""
  },
@@ -9136,6 +9196,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 85"
  },
  {
+  "evidence_id": "5873392faa5e",
+  "interaction_id": "b077db084ed9",
+  "source_kind": "pmc",
+  "ref": "PMC4941356",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Cheng H",
+  "sentence": "Taken together, our findings demonstrate for the first time that TGF-beta suppresses STIM1 expression by upregulating WT1 expression.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "5898bb75e04d",
   "interaction_id": "2447a8d4be0a",
   "source_kind": "pmc",
@@ -9942,6 +10017,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "624a52db476d",
+  "interaction_id": "fbc96dc4007a",
+  "source_kind": "pmc",
+  "ref": "PMC4941356",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Cheng H",
+  "sentence": "A transcriptional inhibitor of STIM1, Wilm's tumor suppressor 1 (WT1), was upregulated in TGF-beta-treated MDA-MB-231 cells, and knockdown of WT1 expression partially restored the TGF-beta-induced downregulation of STIM1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -10921,6 +11011,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "6cf7859d67ac",
+  "interaction_id": "b85f037b38d0",
+  "source_kind": "pmc",
+  "ref": "PMC8745152",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Lee TW",
+  "sentence": "FGF-23 (25 ng/mL)-treated cardiac fibroblasts had higher protein expression levels of calcium release-activated calcium channel protein 1 (Orai1), but had similar protein expression levels of stromal interaction molecule 1 (STIM1) when compared with control cells (Figure 7A).",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "6d1f74efd142",
   "interaction_id": "61b5a44ab181",
   "source_kind": "pmc",
@@ -11050,6 +11155,21 @@ window.CAMAP.evidence = [
   "year": "2018",
   "first_author": "Hodeify R",
   "sentence": "Therefore, these results define CCT as a novel regulator of Ca2+ signaling through the modulation of Orai1 PM residence, in addition to its well-defined role as a chaperonin.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "6e1231f22089",
+  "interaction_id": "18e993ad2672",
+  "source_kind": "pmc",
+  "ref": "PMC3119658",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2011",
+  "first_author": "Tauzin S",
+  "sentence": "Cleaved CD95L triggers a pseudopod-localized actin/PI3K/Akt signal and a Ca2+ entry through activation of the CRAC channel Orai1.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -12721,6 +12841,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STING.xlsx/interactors/row 52"
  },
  {
+  "evidence_id": "7ba6b4549ba2",
+  "interaction_id": "4a10de59ca61",
+  "source_kind": "pmc",
+  "ref": "PMC13003099",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2026",
+  "first_author": "Schreiber R",
+  "sentence": "Thus, knockout of ANO9 inhibited activation of Ca2+ influx through store operated ORAI1 Ca2+ entry channels, supporting our previous data in siRNA-ANO9 treated Jurkat cells.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "7ba7ccde4ec7",
   "interaction_id": "437710b3424a",
   "source_kind": "curated",
@@ -13167,6 +13302,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "810f33a4cabd",
+  "interaction_id": "265ad5fb00bf",
+  "source_kind": "pmc",
+  "ref": "PMC5696382",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Maschalidi S",
+  "sentence": "UNC93B1 interacts with the calcium sensor STIM1 for efficient antigen cross-presentation in dendritic cells",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -13842,6 +13992,21 @@ window.CAMAP.evidence = [
   "sentence": "Virus-induced phosphoactivation of irf-3, thought to be mediated directly or indirectly by ikk? And/or tbk1 occurs in the c-terminal region of irf-3 at seven ser/thr residues, 385sslentvdlhisnshplslts405 (fig. 1a).Within This region, irf-3 has two phosphorylation sites: site 1 includes ser385 and ser386, whereas site 2 includes ser396, ser398, ser402, ser405, and thr404.",
   "sentence_verified": "unverifiable",
   "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "871fd0d9d6f0",
+  "interaction_id": "26faae075848",
+  "source_kind": "pmc",
+  "ref": "PMC12666277",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2025",
+  "first_author": "Zhou M",
+  "sentence": "Mechanistically, 5-HTR7 impaired megakaryocyte maturation through the PKA/Orai1/ERK axis by suppressing store-operated calcium entry, as confirmed via confocal microscopy.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
   "curator_note": "",
   "supp_source": ""
  },
@@ -15286,6 +15451,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "92b9bc064c6a",
+  "interaction_id": "f57c11cd9568",
+  "source_kind": "pubmed",
+  "ref": "PMID:41673445",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2026",
+  "first_author": "Orantos-Aguilera Y",
+  "sentence": "Deletion analysis revealed that the STIM1 (551-611) segment is crucial for GRP75 binding, as the peptide STIM1(551-611) binds GRP75, while STIM1(Delta551-611) shows reduced binding.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "92f6561fbd5c",
   "interaction_id": "649f37aa8700",
   "source_kind": "intact",
@@ -15297,6 +15477,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "9311363fb3dd",
+  "interaction_id": "3670865414a5",
+  "source_kind": "pmc",
+  "ref": "PMC5739714",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "van Vliet AR",
+  "sentence": "We found that the dimerization event of PERK is a key part of its mode of action, since artificially inducing PERK dimerization, with the GSK inhibitor GSK2606414, increased FLNA interaction and led to increased STIM1 PM recruitment when followed by ER Ca2+ depletion.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
   "curator_note": "",
   "supp_source": ""
  },
@@ -17397,6 +17592,21 @@ window.CAMAP.evidence = [
   "sentence": "Chelation of extracellular Ca(2+) (EGTA; 1mM) or intracellular Ca(2+) (BAPTA; 5muM) significantly reduced secreted BDNF, as did the knockdown of SOCE proteins STIM1 and Orai1 or plasma membrane caveolin-1.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "a65df4a38665",
+  "interaction_id": "6fcf9dd104a9",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:CALM1>PLCB1",
+  "cited_pmid": "12821674",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
   "curator_note": "",
   "supp_source": ""
  },
@@ -20626,6 +20836,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "c2fe00787470",
+  "interaction_id": "ae6227c0d2fe",
+  "source_kind": "intact",
+  "ref": "EBI-361308",
+  "cited_pmid": "14743216",
+  "doi": "",
+  "year": "2004",
+  "first_author": "Bouwmeester et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "c3019e1a8526",
   "interaction_id": "512400e0abf8",
   "source_kind": "intact",
@@ -20667,6 +20892,21 @@ window.CAMAP.evidence = [
   "sentence": "Collectively, the reduced expression of chemokines and of IL-16, IL-34, and CSF1 is consistent with the decreased numbers of F4/80+ Cd11b+ macrophages in theBMof mice with Stim1/2-/- leukemia and an important proinflammatory role of SOCE in leukemic cells via the recruitment and activation of TAMs into leukemia-infiltrated tissues.",
   "sentence_verified": "true",
   "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "c33537914c4f",
+  "interaction_id": "02e9cf9c1897",
+  "source_kind": "pmc",
+  "ref": "PMC5342032",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Qi L",
+  "sentence": "In addition, FGF4 increased store-operated calcium entry (SOCE) and expression of the calcium signal-associated protein Orai1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -22435,6 +22675,21 @@ window.CAMAP.evidence = [
   "year": "2010",
   "first_author": "Feng et al.",
   "sentence": "Store-independent activation of Orai1 by SPCA2 in mammary tumors.",
+  "sentence_verified": "true",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "d612504f05a2",
+  "interaction_id": "1a4d291424d8",
+  "source_kind": "intact",
+  "ref": "EBI-10637630",
+  "cited_pmid": "24947355",
+  "doi": "",
+  "year": "2014",
+  "first_author": "Tubbs et al.",
+  "sentence": "Here we validated an approach based on in situ proximity ligation assay to detect and quantify VDAC1/IP3R1 and Grp75/IP3R1 interactions at the MAM interface.",
   "sentence_verified": "true",
   "species_context": "human",
   "curator_note": "",
@@ -24301,6 +24556,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "e7947e0a0f84",
+  "interaction_id": "554dddada447",
+  "source_kind": "pmc",
+  "ref": "PMC10545557",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Sohn P",
+  "sentence": "STIM1 Deletion or Inhibition of SOCE Downregulates GPER1 Expression and Signaling in WT Mouse Islets and INS-1 Cells",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "e7ec135448b6",
   "interaction_id": "39b1e5ee4ee9",
   "source_kind": "curated",
@@ -25246,6 +25516,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 22"
  },
  {
+  "evidence_id": "f12cdec4220d",
+  "interaction_id": "cbd762ec1551",
+  "source_kind": "pmc",
+  "ref": "PMC9114653",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Wu T",
+  "sentence": "We have previously reported that SPLUNC1 was secreted from epithelia, where it bound to and inhibited Orai1, leading to reduced SOCE and ASM relaxation.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "f134c13e571c",
   "interaction_id": "8a957622ffc1",
   "source_kind": "pubmed",
@@ -25271,6 +25556,21 @@ window.CAMAP.evidence = [
   "first_author": "",
   "sentence": "The ubiquitin ligase RNF5 regulates antiviral responses by mediating degradation of the adaptor protein MITA.",
   "sentence_verified": "true",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "f163f916b534",
+  "interaction_id": "a670ff53c541",
+  "source_kind": "intact",
+  "ref": "EBI-364222",
+  "cited_pmid": "14743216",
+  "doi": "",
+  "year": "2004",
+  "first_author": "Bouwmeester et al.",
+  "sentence": "",
+  "sentence_verified": "",
   "species_context": "human",
   "curator_note": "",
   "supp_source": ""
@@ -25966,6 +26266,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "f8b02334959e",
+  "interaction_id": "9b6cad74ad4f",
+  "source_kind": "pmc",
+  "ref": "PMC9114653",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Wu T",
+  "sentence": "SPLUNC1 binding also led to Nedd4-2 dependent ubiquitination of Orai1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "f8d4939f3e43",
   "interaction_id": "3008e7bf1963",
   "source_kind": "omnipath",
@@ -26292,6 +26607,21 @@ window.CAMAP.evidence = [
   "sentence": "Interestingly, although STING activation is generally considered a downstream event of mitochondrial calcium overload and injury, our results show that knocking down STING can alleviate obesity-induced mitochondrial calcium overload and mitigate mitochondrial damage.",
   "sentence_verified": "true",
   "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "fc73d1760ad7",
+  "interaction_id": "b9a0eb639241",
+  "source_kind": "pmc",
+  "ref": "PMC11219040",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Kang H",
+  "sentence": "PLA demonstrated physical association between KCNN4 and ORAI1 channel by LP (Figure 6:figure supplement 1D, Figure 6:figure supplement 1:source data 1), which might facilitate functional coupling between K+ efflux and SOCE.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },

@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1669 done, 11690 pending, 159 skipped, 2 error.
+13520 articles in queue: 1719 done, 11640 pending, 159 skipped, 2 error.
 
-- tier 0: 1677/3801 processed
+- tier 0: 1727/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1529,3 +1529,17 @@ levels; ORMDL3 raises ORAI1 in airway muscle; P2Y6/P2Y12 -> ORAI1 in microglia (
 phosphorylates STIM1 S575; NCLX protects ORAI1 from Cys195 oxidation; long MYLK builds ER-PM
 junctions for STIM1; FGF19/FGFR4 -> STIM1 puncta; VMP1 -> STIM1; Kindlin-2 and Sec61alpha keep
 STIM1/ORAI1 levels; LRRK2 G2019S and TRPV2 lower them; STIM1 -> NFATC2 in osteoclastogenesis.
+
+## 2026-11-10 — triage block 3 (ranks 81-130)
+
+18 records in `data/raw/lit_20261110_b40.jsonl`, one dropped. Map: 470 nodes, 1284 interactions,
+1804 evidence rows.
+
+**New**: UNC93B1 binds STIM1 for DC cross-presentation; GRP75 (HSPA9) binds STIM1 551-611 at MAMs;
+ANO9 is required for ORAI1 SOCE in T cells; cleaved CD95L (FASLG) -> ORAI1; Galphaq/PLCbeta1 ->
+TRPC1 with MARCKS as the brake; PERK recruits STIM1 to ER-PM contacts kinase-independently;
+5-HTR7 suppresses ORAI1 in megakaryocytes; FGF4 and FGF23 raise ORAI1; STIM1 -> GPER1 in beta
+cells; TGF-beta -> WT1 -| STIM1 in breast cancer (opposite sign to airway smooth muscle,
+context-dependent); further sources for SPLUNC1/NEDD4L and KCNN4-ORAI1.
+
+**Dropped**: `RMDN3 (PTPIP51) - STIM1` binding: no calcium term in the sentence naming it.
