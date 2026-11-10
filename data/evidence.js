@@ -556,6 +556,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "05ae0863771e",
+  "interaction_id": "587d369fd1b4",
+  "source_kind": "intact",
+  "ref": "EBI-63950743",
+  "cited_pmid": "35512704",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Mo et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "05c3e675467a",
   "interaction_id": "2d91e3a7b9c1",
   "source_kind": "intact",
@@ -1224,6 +1239,21 @@ window.CAMAP.evidence = [
   "doi": "",
   "year": "",
   "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "0bc40d6f7de3",
+  "interaction_id": "4b750e70ad3b",
+  "source_kind": "intact",
+  "ref": "EBI-9915464",
+  "cited_pmid": "16478480",
+  "doi": "",
+  "year": "2006",
+  "first_author": "Ziechner et al.",
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
@@ -2191,6 +2221,36 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "15784cdc9ed3",
+  "interaction_id": "5ee0ac616f80",
+  "source_kind": "pmc",
+  "ref": "PMC9159785",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Li M",
+  "sentence": "Fatty acid stimulation upregulated abundance of STAT3 ( Figures 10C, F ), but the level of STAT3 decreased after treatment of CD4+ T cells with inhibitor or silencing of ORAI1 ( Figures 10C, F ).",
+  "sentence_verified": "true",
+  "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "1588b111d43d",
+  "interaction_id": "3f44c3d94156",
+  "source_kind": "pmc",
+  "ref": "PMC7255033",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Zhao H",
+  "sentence": "Subsequently, the upregulated Snail1 suppressed STIM1/SOCE during metastasis.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "1620bf8711be",
   "interaction_id": "058a4f26cd6c",
   "source_kind": "pmc",
@@ -2260,6 +2320,21 @@ window.CAMAP.evidence = [
   "year": "2022",
   "first_author": "Sanchez-Collado J",
   "sentence": "Using APEX2 proximity labeling, co-immunoprecipitation and the fluorescence of G-GECO1.2 fused to Orai1alpha our results indicate that agonist stimulation and Ca2+ store depletion enhance Orai1alpha-TRPC1 interaction. Orai1alpha is essential for TRPC1 plasma membrane location and activation.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "166923668b27",
+  "interaction_id": "b53c437ba9d0",
+  "source_kind": "pmc",
+  "ref": "PMC6362254",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Peretti M",
+  "sentence": "By participating to an auto-sustaining loop, SPCA2 enhances membrane expression of Kv10.1 and Orai1; the activity of every component of this trio is necessary to mediate a store independent calcium entry (SICE).",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -4246,6 +4321,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "2993d27647bf",
+  "interaction_id": "f32cd77d0442",
+  "source_kind": "pmc",
+  "ref": "PMC2956693",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2010",
+  "first_author": "Keil JM",
+  "sentence": "Additionally, we find that the overexpression of POSH (Plenty of SH3's), an E3 ubiquitin ligase recently shown to be involved in the regulation of Ca2+ homeostasis, leads to decreased STIM1 surface levels.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "29c63cee5797",
   "interaction_id": "2552f3bf1df9",
   "source_kind": "pubmed",
@@ -4362,6 +4452,21 @@ window.CAMAP.evidence = [
   "sentence": "Heart failure can be traced, in part, to alterations in the activity of the sarcoplasmic reticulum Ca2+ pump that are induced by its interactions with phospholamban, a reversible inhibitor.",
   "sentence_verified": "true",
   "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "2a6a97b824c2",
+  "interaction_id": "65035217878e",
+  "source_kind": "pmc",
+  "ref": "PMC11707858",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2025",
+  "first_author": "Ousingsawat J",
+  "sentence": "In the present study we report that ANO3 variants cause a reduced expression of the Ca2+ influx channel ORAI1 in the plasma membrane, which leads to attenuated filling of the endoplasmic reticulum (ER) Ca2+ store.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -4527,6 +4632,21 @@ window.CAMAP.evidence = [
   "sentence": "The effect of vasopressin on store-operated Ca2+ entry as well as on transcript levels of CBFA1, MSX2, SOX9 and ALPL was virtually abrogated by MRS1845 and GSK-650394.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "2b0a4a0e6300",
+  "interaction_id": "addf724352cd",
+  "source_kind": "pmc",
+  "ref": "PMC12048488",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2025",
+  "first_author": "Justice JL",
+  "sentence": "In the present study, we identified the specific factors in calcium handling pathways that are disease-associated HTT interactions, including STIM1, which was a striatum-enriched, mHTT-dependent interaction.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -4769,6 +4889,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Effet: constrains STING ER exit and downstream signaling activation. | Protéine: VMP1, an ER-resident transmembrane protein",
   "supp_source": "interactome STING.xlsx/modulators/row 23"
+ },
+ {
+  "evidence_id": "2d1c4063d1f0",
+  "interaction_id": "4b750e70ad3b",
+  "source_kind": "intact",
+  "ref": "EBI-9836858",
+  "cited_pmid": "16478480",
+  "doi": "",
+  "year": "2006",
+  "first_author": "Ziechner et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "2d5fb07b5ae7",
@@ -7396,6 +7531,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "45b0c79fda9c",
+  "interaction_id": "4b750e70ad3b",
+  "source_kind": "intact",
+  "ref": "EBI-9836657",
+  "cited_pmid": "16478480",
+  "doi": "",
+  "year": "2006",
+  "first_author": "Ziechner et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "4619eadbd4ea",
   "interaction_id": "649f37aa8700",
   "source_kind": "intact",
@@ -8266,6 +8416,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "4f4dd3fca7ec",
+  "interaction_id": "8cc2fb85a03c",
+  "source_kind": "pmc",
+  "ref": "PMC11982563",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2025",
+  "first_author": "Lin WY",
+  "sentence": "Here, we describe a fundamental dynamic regulation of ANO1 surface expression and Ca2+-dependent gating via the cAMP/PKA pathway at the STIM1 ER/PM junctions.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "4f5f4dedfd55",
   "interaction_id": "c0d3bf7459f9",
   "source_kind": "pubmed",
@@ -9061,6 +9226,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "5553d2143fd0",
+  "interaction_id": "9e5df076c9fe",
+  "source_kind": "pmc",
+  "ref": "PMC13049018",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2026",
+  "first_author": "Lee YY",
+  "sentence": "Here we identify Orai1 as a novel EPO-responsive Ca2+ channel in erythroid cells, serving as a dynamic regulatory toggle that modulates KLF1 transcription and facilitates distinct phases of erythroid maturation.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "5554a9ceb00a",
   "interaction_id": "8ce086544075",
   "source_kind": "curated",
@@ -9147,6 +9327,21 @@ window.CAMAP.evidence = [
   "sentence": "Furthermore, blockade of SOCE significantly suppressed Orai1, STIM1, Bax, and caspase3 expression both in vivo and in vitro.",
   "sentence_verified": "true",
   "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "56a6dae8b5ac",
+  "interaction_id": "4b750e70ad3b",
+  "source_kind": "intact",
+  "ref": "EBI-9836842",
+  "cited_pmid": "16478480",
+  "doi": "",
+  "year": "2006",
+  "first_author": "Ziechner et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
   "curator_note": "",
   "supp_source": ""
  },
@@ -10786,6 +10981,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "688d13da8175",
+  "interaction_id": "4b750e70ad3b",
+  "source_kind": "intact",
+  "ref": "EBI-9836888",
+  "cited_pmid": "16478480",
+  "doi": "",
+  "year": "2006",
+  "first_author": "Ziechner et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "68ef799fe7c0",
   "interaction_id": "2e6a6c83a3cc",
   "source_kind": "intact",
@@ -11341,6 +11551,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "6e19dc80c087",
+  "interaction_id": "af4b89f0e030",
+  "source_kind": "pmc",
+  "ref": "PMC6299091",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2018",
+  "first_author": "Li A",
+  "sentence": "12b) imply that SHH and WNT signaling likely also upregulate STIM1 expression, which enables store-operated Ca2+ influx through CRAC channels.",
+  "sentence_verified": "true",
+  "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "6e21d97295dd",
   "interaction_id": "d21e03c9ae36",
   "source_kind": "pmc",
@@ -11517,6 +11742,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "6fbccd1f5ec7",
+  "interaction_id": "3cf1c8509e0a",
+  "source_kind": "pmc",
+  "ref": "PMC3317482",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2012",
+  "first_author": "Wang Y",
+  "sentence": "Lenti-ORAI1 inhibited the induction of leukotriene C4 synthase (LTC4S), eosinophil-associated, ribonuclease A family, member 3 (EAR3), IL-4, and Germline Cepsilon transcripts in the nasal mucosa and spleen in AR-LI mice",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -13317,6 +13557,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "7f0949021506",
+  "interaction_id": "893cd64a4144",
+  "source_kind": "pmc",
+  "ref": "PMC6362254",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Peretti M",
+  "sentence": "Collagen 1 elicits an increase of Kv10.1 activation that enhances basal Ca2+ influx through Orai1, triggering ERK1/2 activation and promoting cell survival.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -16171,6 +16426,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STING.xlsx/interactors/row 58"
  },
  {
+  "evidence_id": "9696fb1b11ee",
+  "interaction_id": "4c2dfeec2413",
+  "source_kind": "pmc",
+  "ref": "PMC6949491",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Bella P",
+  "sentence": "As expected, we found that ORAI1 and CD20 co-immunoprecipitated (Fig EV3K and L).",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "96b61404470b",
   "interaction_id": "a3443361d7dd",
   "source_kind": "intact",
@@ -17491,6 +17761,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "a37f101b7064",
+  "interaction_id": "4b750e70ad3b",
+  "source_kind": "intact",
+  "ref": "EBI-9915501",
+  "cited_pmid": "16478480",
+  "doi": "",
+  "year": "2006",
+  "first_author": "Ziechner et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "a39693823539",
   "interaction_id": "df48aaa6d330",
   "source_kind": "pubmed",
@@ -17697,6 +17982,21 @@ window.CAMAP.evidence = [
   "sentence": "Given the important functional role of Orai1 and SOCE in the development of breast cancer hallmarks, including proliferation, migration and metastasis, the analysis of the Notch1-HEY1-Orai axis might provide insights that may ultimately contribute to the development of subtype-specific therapeutic strategies targeting Notch-Orai signaling in breast cancer.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "a5320bc3d231",
+  "interaction_id": "4b750e70ad3b",
+  "source_kind": "intact",
+  "ref": "EBI-9836510",
+  "cited_pmid": "16478480",
+  "doi": "",
+  "year": "2006",
+  "first_author": "Ziechner et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
   "curator_note": "",
   "supp_source": ""
  },
@@ -19422,6 +19722,21 @@ window.CAMAP.evidence = [
   "sentence": "Virus-induced phosphoactivation of irf-3, thought to be mediated directly or indirectly by ikk? And/or tbk1 occurs in the c-terminal region of irf-3 at seven ser/thr residues, 385sslentvdlhisnshplslts405 (fig. 1a).Within This region, irf-3 has two phosphorylation sites: site 1 includes ser385 and ser386, whereas site 2 includes ser396, ser398, ser402, ser405, and thr404.",
   "sentence_verified": "unverifiable",
   "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "b42f7f94e9a3",
+  "interaction_id": "e73dab894db1",
+  "source_kind": "pmc",
+  "ref": "PMC13049018",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2026",
+  "first_author": "Lee YY",
+  "sentence": "During the early stages, EPO-activated Orai1 suppresses KLF1 transcription through Ca2+-dependent NFAT2 activation and promoter binding, pausing erythroid maturation.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -24016,6 +24331,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "e10a4009c5a9",
+  "interaction_id": "f7c1c03461ea",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:PTEN>IRF3",
+  "cited_pmid": "32394474",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "e14a42b1a2a4",
   "interaction_id": "44560c03baa9",
   "source_kind": "pubmed",
@@ -25111,6 +25441,36 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "ea0a1ed1d2b2",
+  "interaction_id": "c3fb7ea40a19",
+  "source_kind": "pmc",
+  "ref": "PMC9464454",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Xiang LL",
+  "sentence": "IL-13 concentration-dependently increased the expression of H19 and Orai1 and decreased the expression of miR-93-5p in hBSMCs.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "ea671fdd6ea8",
+  "interaction_id": "04dce8e54128",
+  "source_kind": "pmc",
+  "ref": "PMC9562175",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Bong AHL",
+  "sentence": "Collectively, our results demonstrate that activation of AKT as a consequence of both PTEN silencing and direct pharmacological activation promotes Ca2+ influx through the ORAI1 calcium channel (Figure 6).",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "ea839c0c58fd",
   "interaction_id": "e428ac2eda9c",
   "source_kind": "intact",
@@ -25696,6 +26056,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "ef628c20e09e",
+  "interaction_id": "f7c1c03461ea",
+  "source_kind": "signor",
+  "ref": "SIGNOR-277025",
+  "cited_pmid": "32394474",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "PTEN can dephosphorylate IRF-3 S97 residue and facilitate its nuclear import for the IFN signaling pathway (7).|PTEN expression directly increases activated IRF-3 nuclear import and subsequent interferon (IFN) synthesis.",
+  "sentence_verified": "unverifiable",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "ef64e18d3e85",
   "interaction_id": "2cb1a0703851",
   "source_kind": "pmc",
@@ -26041,6 +26416,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "f2bb108d2f52",
+  "interaction_id": "7d06547cddc2",
+  "source_kind": "pmc",
+  "ref": "PMC7255033",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Zhao H",
+  "sentence": "During tumor growth, STIM1 stabilized Snail1 protein by activating the CaMKII/AKT/GSK-3beta pathway.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "f2c6382a9a58",
   "interaction_id": "0d5730e72e17",
   "source_kind": "curated",
@@ -26261,6 +26651,21 @@ window.CAMAP.evidence = [
   "first_author": "Du et al.",
   "sentence": "TRPV4, TRPC1, and TRPP2 assemble to form a flow-sensitive heteromeric channel.",
   "sentence_verified": "true",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "f43c2e10a7ba",
+  "interaction_id": "4b750e70ad3b",
+  "source_kind": "intact",
+  "ref": "EBI-9915514",
+  "cited_pmid": "16478480",
+  "doi": "",
+  "year": "2006",
+  "first_author": "Ziechner et al.",
+  "sentence": "",
+  "sentence_verified": "",
   "species_context": "human",
   "curator_note": "",
   "supp_source": ""

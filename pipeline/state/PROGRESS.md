@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1989 done, 11370 pending, 159 skipped, 2 error.
+13520 articles in queue: 2109 done, 11250 pending, 159 skipped, 2 error.
 
-- tier 0: 1997/3801 processed
+- tier 0: 2117/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1578,3 +1578,15 @@ triage note. The first 400 tier-0 primary articles after batch 33 are now finish
 
 **Next session:** fetch the next block (`fetch-texts --next 400 --tier 0 --primary`), re-run
 `pipeline/state/triage/triage.py 400 > tri.txt` and read in score order.
+
+## 2026-11-10 — second triaged 400, blocks 1-2 (ranks 1-120)
+
+19 records in `data/raw/lit_20261110_b43.jsonl` (2 dropped: ZEB1 -> ORAI1 and ORAI1 -> LTC4S, no
+calcium term). The second 400 are poorer: their top scores come from long gene lists (panels,
+signatures, reviews).
+
+**New**: STIM1 <-> Snail1 loop in HCC; EPO -> ORAI1 -| KLF1 via NFAT2 in erythropoiesis; STIM1
+junctions gate ANO1 via cAMP/PKA; PTEN -| ORAI1 via AKT; POSH (SH3RF1) lowers surface STIM1;
+Kv10.1 -> ORAI1 with SPCA2 (and SPCA2 traffics ORAI1); ANO3 dystonia variants lower surface ORAI1;
+CD20-ORAI1 binding in myoblasts; FUNDC1 and SHH raise STIM1; IL-13 -> ORAI1 via H19; ORAI1 ->
+STAT3 (bovine); mHTT-dependent HTT-STIM1 binding in striatum.
