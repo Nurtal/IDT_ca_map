@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1389 done, 11970 pending, 159 skipped, 2 error.
+13520 articles in queue: 1439 done, 11920 pending, 159 skipped, 2 error.
 
-- tier 0: 1397/3801 processed
+- tier 0: 1447/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1423,5 +1423,24 @@ ORAI1/STIM1 in airway smooth muscle; STIM2 gates TRPC1 in progesterone-evoked en
 TGF-beta.
 
 **Push note**: `git push` hung for batch 28 (local commit 81640ca); retried with this batch.
+
+**Next session:** `queue next 50 --tier 0 --primary`.
+
+## 2026-11-10 — batch 30 (tier 0, primary)
+
+50 articles read (many reviews, TAM reports and expression surveys; one HIV paper), 12 records in
+`data/raw/lit_20261110_b34.jsonl`, one dropped. Map: 437 nodes, 1204 interactions, 1704 evidence rows.
+
+**New**: nucleolin binds the ORAI1 N-terminus and activates it in breast cancer (resolved by the
+build to the catalogue node `NUCLEOLIN`, not dropped); STIM1 binds TRPV4 (weakened by SGK1
+phosphorylation of S824); gelsolin in the STIM1 BioID interactome; ORAI1 -> MLCK in entosis;
+miR-34a-5p targets the STIM1 3'UTR; CaMKIIdelta raises STIM1/ORAI1 in cardiomyocyte hypertrophy;
+two more sources for STIM1/ORAI1 -> COX-2 in colorectal cancer.
+
+**Dropped**: `IGF2BP2 -> STIM1` (m6A reader stabilizing STIM1 mRNA, PMID 38023363): no GO calcium
+annotation and no calcium term in any sentence naming IGF2BP2.
+
+**Tooling note**: the drop check compares raw symbols, so a catalogue rename (NCL -> NUCLEOLIN)
+shows up as a false drop; check `data/nodes.csv` aliases before reporting one.
 
 **Next session:** `queue next 50 --tier 0 --primary`.

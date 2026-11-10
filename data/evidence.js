@@ -691,6 +691,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "069e05e6d4f1",
+  "interaction_id": "76717ecfcf81",
+  "source_kind": "pubmed",
+  "ref": "PMID:27940402",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Ji Y",
+  "sentence": "The protein level of stromal interaction molecule 1 and Orai1, the essential components of the SOCE, is also enhanced in hypertrophic cardiomyocytes, which were normalized by CaMKIIdelta siRNA and KN93 treatment.",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "06dc8e430168",
   "interaction_id": "66af087269db",
   "source_kind": "curated",
@@ -1109,6 +1124,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Infos sur interaction avec STIM1: Tmem178 and Stim1 interact in resting conditions - interaction decrease by store depletion -Co/IP and IF | Effet de l'interaction: Tmem178:STIM1 association occurs via their transmembrane domains/TMEM178 interacted with STIM1 but not STIM1 D76A | Localisation: ER membrane | Protéine: transmembrane protein 178A, TMEM178",
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 78"
+ },
+ {
+  "evidence_id": "0b22c7fb9fb0",
+  "interaction_id": "1a4d56fbd5ec",
+  "source_kind": "pmc",
+  "ref": "PMC8535089",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Gammons J",
+  "sentence": "Here, we report Gelsolin (GSN) as a new member of the STIM1 interactome.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "0b2c826120b0",
@@ -4216,6 +4246,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "2ad787dfc270",
+  "interaction_id": "15ef8effd351",
+  "source_kind": "pubmed",
+  "ref": "PMID:27940402",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Ji Y",
+  "sentence": "The protein level of stromal interaction molecule 1 and Orai1, the essential components of the SOCE, is also enhanced in hypertrophic cardiomyocytes, which were normalized by CaMKIIdelta siRNA and KN93 treatment.",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "2ae5cd8a1c65",
   "interaction_id": "cab132b77985",
   "source_kind": "pubmed",
@@ -4570,6 +4615,21 @@ window.CAMAP.evidence = [
   "year": "2018",
   "first_author": "Smaardijk S",
   "sentence": "Here, we show that like SPCA2, also the overexpression of the ubiquitous SPCA1 induces cytosolic Ca2+ influx, which is abolished by Orai1 knockdown and occurs independently of STIM1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "2e3d6f9842f7",
+  "interaction_id": "03d1a92abe49",
+  "source_kind": "pubmed",
+  "ref": "PMID:21924350",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2012",
+  "first_author": "Wang JY",
+  "sentence": "Transfection of siRNA against ORAI1 or STIM1, the key regulators of store-operated Ca(2+) channels, showed significant inhibitory effects on EGF-mediated COX-2 expression.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -5789,6 +5849,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Effet de l'interaction: Promotes the dimerization and aggregation of STING(R232/H232) | domain of the interactor: N terminus of ZDHHC1 (aa1–271) | domain of STING: TMD",
   "supp_source": "interactome STING.xlsx/interactors/row 68"
+ },
+ {
+  "evidence_id": "396d4ff9724a",
+  "interaction_id": "586852fffc6a",
+  "source_kind": "pmc",
+  "ref": "PMC6160487",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2018",
+  "first_author": "Diener C",
+  "sentence": "ITPR2 (inositol 1,4,5-trisphosphate receptor 2), CAMLG (calcium-modulating ligand), STIM1, and ORAI3 (ORAI calcium release-activated calcium modulator 3) were identified as direct target genes of miR-34a-5p with relation to SOCE (Fig.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "3980a8e28284",
@@ -11191,6 +11266,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "73bab5deff66",
+  "interaction_id": "81cab30815e5",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:CALM1>MYLK",
+  "cited_pmid": "7947686",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "74020c848160",
   "interaction_id": "3c73316d1581",
   "source_kind": "curated",
@@ -12505,6 +12595,21 @@ window.CAMAP.evidence = [
   "year": "2016",
   "first_author": "Srivats S",
   "sentence": "We conclude that sigma1R attenuates STIM1 coupling to Orai1 and thereby inhibits SOCE.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "81dbb8d4415b",
+  "interaction_id": "85ceaefb1362",
+  "source_kind": "pmc",
+  "ref": "PMC9478099",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Gu C",
+  "sentence": "Our findings reveal a novel activation mechanism of Orai1 via direct interaction with NCL, which may lead to calcium homeostasis imbalance and promote the proliferation of breast cancer cells.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -13872,6 +13977,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "8dec2965a7c1",
+  "interaction_id": "97ebc8949b35",
+  "source_kind": "pmc",
+  "ref": "PMC10190626",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Lee AR",
+  "sentence": "Intracellular Ca2+ signaling by IP3R coupled Orai1 Ca2+ channels regulates entosis via SEPTIN-Orai1-Ca2+/CaM-MLCK-actomyosin axis.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -18316,6 +18436,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "b817bc89f4aa",
+  "interaction_id": "12d8dcd8ffb1",
+  "source_kind": "pubmed",
+  "ref": "PMID:21924350",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2012",
+  "first_author": "Wang JY",
+  "sentence": "Transfection of siRNA against ORAI1 or STIM1, the key regulators of store-operated Ca(2+) channels, showed significant inhibitory effects on EGF-mediated COX-2 expression.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "b856ca048806",
   "interaction_id": "ef02b46551ec",
   "source_kind": "pmc",
@@ -19349,6 +19484,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Localisation: Cytosol | Type de protéine: actin-severing protein | Protéine: Gelsolin",
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 38"
+ },
+ {
+  "evidence_id": "c1222845183e",
+  "interaction_id": "0b5d78d42a27",
+  "source_kind": "pmc",
+  "ref": "PMC4412957",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2015",
+  "first_author": "Shin SH",
+  "sentence": "Using GST pull-down and co-immunoprecipitation assays, we demonstrated that STIM1 is part of the TRPV4 protein complex.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "c1690ba32262",
@@ -21299,6 +21449,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Identification MS: STIM1 proteome identified by MS after Flag IP | Localisation: cytosol | Type de protéine: nuclear protein import | Protéine: Transportin 1",
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 81"
+ },
+ {
+  "evidence_id": "d7001563577b",
+  "interaction_id": "1754fc948c8a",
+  "source_kind": "pmc",
+  "ref": "PMC9478099",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Gu C",
+  "sentence": "The binding of C-termini of NCL (NCL-CT) to N-termini of Orai1 (Orai1-NT) is critical for mediating calcium influx and proliferation of breast cancer cells.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "d7b0ae2da858",
@@ -24837,6 +25002,21 @@ window.CAMAP.evidence = [
   "sentence": "We found that expression of the membrane-anchored PLpro domain (PLpro-TM) from SARS-CoV inhibits STING/TBK1/IKKepsilon-mediated activation of type I IFNs and disrupts the phosphorylation and dimerization of IRF3, which are activated by STING and TBK1.",
   "sentence_verified": "true",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "fae406e735a2",
+  "interaction_id": "03d1a92abe49",
+  "source_kind": "pmc",
+  "ref": "PMC4426254",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2015",
+  "first_author": "Wang JY",
+  "sentence": "Our data further suggested that STIM1 promoted CRC cell migration through increasing the expression of cyclooxygenase-2 (COX-2) and production of prostaglandin E2 (PGE2).",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
