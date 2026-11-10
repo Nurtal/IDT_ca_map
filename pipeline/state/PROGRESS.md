@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1289 done, 12070 pending, 159 skipped, 2 error.
+13520 articles in queue: 1339 done, 12020 pending, 159 skipped, 2 error.
 
-- tier 0: 1297/3801 processed
+- tier 0: 1347/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1385,5 +1385,23 @@ from batch 26); ORAI1/STIM1 -> FGF23 in osteoblast-like cells (pharmacological).
 
 **Upstream**: PTH raises ORAI1 in endothelium; Fyn keeps TRPC1 up in mast cells; CASQ1 binds STIM2;
 TRPC1-TRPC5 heteromers in retina.
+
+**Next session:** `queue next 50 --tier 0 --primary`.
+
+## 2026-11-10 — batch 28 (tier 0, primary)
+
+50 articles read, 14 records in `data/raw/lit_20261110_b32.jsonl`, none dropped.
+Map: 429 nodes, 1184 interactions, 1679 evidence rows.
+
+**New ORAI1/STIM1 partners**: MG53 (TRIM72) binds ORAI1 via PRY-SPRY and boosts SOCE in myotubes;
+CASK associates with STIM1 and clusters ORAI1 in Muller cells; PIEZO1 feeds forward onto
+ORAI1/STIM1 in macrophages (dexamethasone -> SGK1 loop).
+
+**TRPC1 in the parathyroid**: CaSR -> Galpha11 (binds TRPC1 termini) -> TRPC1 suppresses PTH
+secretion; Trpc1-null mice mimic FHH (PMID 32213715). TRPC1 also drives ABCC3 in breast cancer EMT
+(`beyond_calcium`).
+
+**Brakes**: TRPV1 Ca2+ inactivates neighbouring ORAI1 (CDI) in astrocytes; S100A14 lowers
+ORAI1/STIM1 in gastric cancer; Btk keeps ORAI1 up in LPS-injured endothelium.
 
 **Next session:** `queue next 50 --tier 0 --primary`.

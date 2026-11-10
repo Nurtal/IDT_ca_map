@@ -1321,6 +1321,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "0dde9b0f4816",
+  "interaction_id": "96119c1145f2",
+  "source_kind": "intact",
+  "ref": "EBI-25640688",
+  "cited_pmid": "29176668",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Zhang et al.",
+  "sentence": "SERCA2 strategically suppresses Piezo1 via acting on a 14-residue-constituted intracellular linker connecting the pore-module and mechanotransduction-module.",
+  "sentence_verified": "true",
+  "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "0de903a69ff2",
   "interaction_id": "7aa95731fc93",
   "source_kind": "intact",
@@ -3389,6 +3404,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Infos sur interaction avec STIM1: SARAF C-domain (aa196-339) inhibited SOCE and interacts with STIM1 | Localisation: ER protein | Type de protéine: TMEM66 | Protéine: Store-Operated Calcium Entry Associated Regulatory Factor",
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 66"
+ },
+ {
+  "evidence_id": "230d7e92cc4f",
+  "interaction_id": "18b6a916c730",
+  "source_kind": "pmc",
+  "ref": "PMC7205425",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Onopiuk M",
+  "sentence": "In the presence of mutant TRPC1alphaF689A, spermine activation of CaSR induced less intracellular Ca2+ accumulation than PTH-C1 cells coexpressing CaSR and WT TRPC1alpha (Figure 3F).",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "23215f4bcca4",
@@ -5667,6 +5697,21 @@ window.CAMAP.evidence = [
   "sentence": "BACKGROUND AND OBJECTIVES: Darier disease (DD) and Hailey-Hailey disease (HHD) are rare disorders caused by mutations in the ATPase, Sarcoplasmic/Endoplasmic Reticulum Ca2+ Transporting 2 (ATP2A2) and ATPase Ca2+ Transporting Type 2C, Member 1 (ATP2C1) gene, respectively, which lead to a disturbance of calcium metabolism in keratinocytes. RESULTS: DD patients consistently showed a cytoplasmic STIM1 expression while patients with HHD revealed a membrane-associated staining pattern.",
   "sentence_verified": "true",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "38ce815243c8",
+  "interaction_id": "0382078c0b66",
+  "source_kind": "pubmed",
+  "ref": "PMID:42105690",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2026",
+  "first_author": "Yeoh CS",
+  "sentence": "Mechanistically, CASK is associated with STIM1 to facilitate Orai1 clustering, thereby enhancing SOCE activity.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -8731,6 +8776,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "5abd9953be29",
+  "interaction_id": "9753b250da57",
+  "source_kind": "pubmed",
+  "ref": "PMID:38354960",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Liu H",
+  "sentence": "The increase in intracellular Ca2+ mediated by PIEZO1 further increased the activation of SGK1 and ORAI1/STIM1, leading to intracellular Ca2+ peaks.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "5acf2aa53325",
   "interaction_id": "033b9213428d",
   "source_kind": "omnipath",
@@ -9282,6 +9342,21 @@ window.CAMAP.evidence = [
   "sentence": "In vascular smooth muscle cells, the effect of hyperphosphatemia on ORAI1/STIM1 expression and SOCE is suppressed by Mg2+ and the calcium-sensing receptor (CaSR) agonist Gd3+. As a result, Mg2+ and Gd3+ upregulated CaSR and blunted or virtually abolished the phosphate-induced upregulation of NFAT5, SGK1, ORAI1,2,3, STIM1,2 and SOCE in megakaryocytes.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "62032abf3af2",
+  "interaction_id": "00fe3fb1d473",
+  "source_kind": "pmc",
+  "ref": "PMC5107933",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Ahn MK",
+  "sentence": "The PRY-SPRY region of MG53 binds to Orai1, and MG53 and Orai1 are co-localized in the plasma membrane of skeletal myotubes.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -13351,6 +13426,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "8abeee8cd486",
+  "interaction_id": "a80c0e87853f",
+  "source_kind": "pmc",
+  "ref": "PMC5550849",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Zhu M",
+  "sentence": "These data indicated that S100A14 might block the store-operated Ca2+ entry by downregulating Orai1 and STIM1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "8ad7c90a4bd1",
   "interaction_id": "0b8491c44360",
   "source_kind": "signor",
@@ -16786,6 +16876,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "abed9027e941",
+  "interaction_id": "9ae5146b7c19",
+  "source_kind": "pubmed",
+  "ref": "PMID:38354960",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Liu H",
+  "sentence": "The increase in intracellular Ca2+ mediated by PIEZO1 further increased the activation of SGK1 and ORAI1/STIM1, leading to intracellular Ca2+ peaks.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "ac31099e2507",
   "interaction_id": "512400e0abf8",
   "source_kind": "intact",
@@ -17611,6 +17716,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "b3a01196fd51",
+  "interaction_id": "d6fb0b9a6143",
+  "source_kind": "pmc",
+  "ref": "PMC5107933",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Ahn MK",
+  "sentence": "MG53-Orai1 interaction enhances extracellular Ca2+ entry via a store-operated Ca2+ entry (SOCE) mechanism in skeletal myotubes.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "b3a72d3a2a90",
   "interaction_id": "fce1fbf93c64",
   "source_kind": "intact",
@@ -17922,6 +18042,21 @@ window.CAMAP.evidence = [
   "sentence": "Our results demonstrate that STIM1 interacts with FLNA on calcium store depletion in human platelets. In platelets, attenuation of FLNA expression using siRNA resulted in enhanced association of STIM1 with the cytoskeleton, greater STIM1-Orai1 interaction, and SOCE.",
   "sentence_verified": "true",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "b6c6f3bf314b",
+  "interaction_id": "68e3f9571c82",
+  "source_kind": "pubmed",
+  "ref": "PMID:25666946",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2015",
+  "first_author": "Stewart TA",
+  "sentence": "However, the calcium permeable ion channel transient receptor potential cation channel, subfamily C, member 1 (TRPC1) appears to contribute to the regulation of both basal and EGF-induced ABCC3 mRNA.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -20071,6 +20206,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "cd1c5a5a5869",
+  "interaction_id": "cb7507c1e7f5",
+  "source_kind": "pmc",
+  "ref": "PMC7205425",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Onopiuk M",
+  "sentence": "Ex vivo and in vitro studies revealed that TRPC1 serves a necessary and sufficient mediator to suppress PTH secretion from parathyroid glands (PTGs) downstream of CaSR in response to high extracellular Ca2+ concentration.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "cd493cfb0dcd",
   "interaction_id": "6c01c111de0c",
   "source_kind": "pubmed",
@@ -20532,6 +20682,21 @@ window.CAMAP.evidence = [
   "sentence": "Together, we provide evidence that TRPC1 suppresses Cav1.3 activity by providing an STIM1-based scaffold, which is essential for DA neuron survival.",
   "sentence_verified": "true",
   "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "d2027d9f2568",
+  "interaction_id": "d1bcb17ff382",
+  "source_kind": "pubmed",
+  "ref": "PMID:33127334",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Qiu X",
+  "sentence": "Knockdown of Btk markedly inhibited the expressions of Orai 1 and its downstream molecule IP3R but not that of TRPC1 in LPS-induced HUVEC.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -23206,6 +23371,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 28"
  },
  {
+  "evidence_id": "ed4baac8be6b",
+  "interaction_id": "2f9b2336f3b5",
+  "source_kind": "pmc",
+  "ref": "PMC7205425",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Onopiuk M",
+  "sentence": "Galpha11 physically interacted with both the N- and C-termini of TRPC1 and enhanced CaSR-induced TRPC1 activity in transfected cells.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "ed62eda4fa86",
   "interaction_id": "a3443361d7dd",
   "source_kind": "intact",
@@ -24061,6 +24241,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "f6d85035bcee",
+  "interaction_id": "8f2173ce8f85",
+  "source_kind": "pmc",
+  "ref": "PMC5550849",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Zhu M",
+  "sentence": "These data indicated that S100A14 might block the store-operated Ca2+ entry by downregulating Orai1 and STIM1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "f6e2e99a21ce",
   "interaction_id": "1eeb580a01b0",
   "source_kind": "curated",
@@ -24147,6 +24342,21 @@ window.CAMAP.evidence = [
   "sentence": "Silencing of HIF-1alpha abrogated the increases in TRPCs and Orail and reversed the increases in basal [Ca2+]i and SOCE.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "f72ea7ca3f2f",
+  "interaction_id": "b027a6dc1d5d",
+  "source_kind": "pmc",
+  "ref": "PMC6399350",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Bastián-Eugenio CE",
+  "sentence": "We show that TRPV1 is an important modulator of Orai1 channel activity in cortical astrocytes by controlling CDI in this channel and thus reducing the amount of Ca2+ entering to the cell when TRPV1 and Orai1 are simultaneously or sequentially activated.",
+  "sentence_verified": "true",
+  "species_context": "rat",
   "curator_note": "",
   "supp_source": ""
  },
@@ -24357,6 +24567,21 @@ window.CAMAP.evidence = [
   "sentence": "In conclusion, we have demonstrated for the first time that the lysosomal cysteine protease, CTSS, plays an important role in mediating Ca2+ homeostasis by regulating STIM1 trafficking, which leads to the suppression of cell migration and invasion.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "fa422fa7f7cd",
+  "interaction_id": "6ca15490009c",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:CALM1>TRPV1",
+  "cited_pmid": "12808128",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
   "curator_note": "",
   "supp_source": ""
  },
@@ -24687,6 +24912,21 @@ window.CAMAP.evidence = [
   "sentence": "TRPV4, TRPC1, and TRPP2 assemble to form a flow-sensitive heteromeric channel.",
   "sentence_verified": "true",
   "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "fe809ffdf567",
+  "interaction_id": "62eef78f83a4",
+  "source_kind": "pubmed",
+  "ref": "PMID:42105690",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2026",
+  "first_author": "Yeoh CS",
+  "sentence": "Mechanistically, CASK is associated with STIM1 to facilitate Orai1 clustering, thereby enhancing SOCE activity.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
