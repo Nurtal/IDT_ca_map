@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1719 done, 11640 pending, 159 skipped, 2 error.
+13520 articles in queue: 1779 done, 11580 pending, 159 skipped, 2 error.
 
-- tier 0: 1727/3801 processed
+- tier 0: 1787/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1543,3 +1543,17 @@ cells; TGF-beta -> WT1 -| STIM1 in breast cancer (opposite sign to airway smooth
 context-dependent); further sources for SPLUNC1/NEDD4L and KCNN4-ORAI1.
 
 **Dropped**: `RMDN3 (PTPIP51) - STIM1` binding: no calcium term in the sentence naming it.
+
+## 2026-11-10 — triage block 4 (ranks 131-190)
+
+16 records in `data/raw/lit_20261110_b41.jsonl`, two dropped. Map: 475 nodes, 1297 interactions,
+1820 evidence rows.
+
+**New**: STIM1 binds and activates AC5 (and drives AC6) in polycystin-2-defective cholangiocytes;
+TMEM203 binds STIM1; exosomal STIMATE boosts STIM1-ORAI1 puncta in alveolar macrophages; TRAIL ->
+ORAI1; TRH and LHRH -> ORAI1 in pituitary; IL-4 -> TRPC1 -> MUC5AC (`beyond_calcium`); TRPC1 ->
+TMEM16a in salivary glands; ORAI1 -> GluA1 insertion in spines; active STIM1 mutants -> TFEB/MITF
+nuclear entry.
+
+**Dropped**: `ORAI1 -> SPP1` and `GZMB -| STIM1`: no calcium term in the sentence and no GO calcium
+annotation on the partner.
