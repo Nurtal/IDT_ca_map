@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1629 done, 11730 pending, 159 skipped, 2 error.
+13520 articles in queue: 1669 done, 11690 pending, 159 skipped, 2 error.
 
-- tier 0: 1637/3801 processed
+- tier 0: 1677/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1518,3 +1518,14 @@ levels; ORMDL3 raises ORAI1 in airway muscle; P2Y6/P2Y12 -> ORAI1 in microglia (
 -> GRP78 in tauopathy; CHOP lowers TRPC1.
 
 **Next session:** next block from `pipeline/state/triage/tri.txt` (score order, skip done PMIDs).
+
+## 2026-11-10 — triage block 2 (ranks 41-80)
+
+15 records in `data/raw/lit_20261110_b39.jsonl`, none dropped. Map: 463 nodes, 1267 interactions,
+1782 evidence rows.
+
+**New**: VAMP2 exocytosis of ORAI1 under insulin in podocytes; PKCdelta gates store-operated TRPC1
+(rat VSMC); BMPRII binds Trpc1, which then opens CaV1.2 (Xenopus neural induction); Cdo-ERK
+phosphorylates STIM1 S575; NCLX protects ORAI1 from Cys195 oxidation; long MYLK builds ER-PM
+junctions for STIM1; FGF19/FGFR4 -> STIM1 puncta; VMP1 -> STIM1; Kindlin-2 and Sec61alpha keep
+STIM1/ORAI1 levels; LRRK2 G2019S and TRPV2 lower them; STIM1 -> NFATC2 in osteoclastogenesis.

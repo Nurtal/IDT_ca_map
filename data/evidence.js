@@ -91,6 +91,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "00d6428cafb0",
+  "interaction_id": "9bfa3ba7af03",
+  "source_kind": "pmc",
+  "ref": "PMC9372629",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Johnson MT",
+  "sentence": "NCLX inhibition causes mitochondrial Ca2+ overload, enhanced mitochondrial oxidant production, and inhibition of SOCE through oxidation of cysteine 195 on Orai1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "00f602d05f82",
   "interaction_id": "1e07723383dd",
   "source_kind": "pmc",
@@ -691,6 +706,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "0693600e1f53",
+  "interaction_id": "adcef730f9a1",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:PRKCD>TRPC1",
+  "cited_pmid": "32627185",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "069e05e6d4f1",
   "interaction_id": "76717ecfcf81",
   "source_kind": "pubmed",
@@ -762,6 +792,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "07fa1ec5c7e8",
+  "interaction_id": "19a438b9988e",
+  "source_kind": "pmc",
+  "ref": "PMC10060355",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Liu Y",
+  "sentence": "The small Ca2+ influx induced by WT VMP1 was completely inhibited by STIM1 deficiency or CM4620 (Fig.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -2101,6 +2146,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 50"
  },
  {
+  "evidence_id": "14e221c0ec76",
+  "interaction_id": "e7e011d0c277",
+  "source_kind": "intact",
+  "ref": "EBI-9515510",
+  "cited_pmid": "24725412",
+  "doi": "",
+  "year": "2014",
+  "first_author": "Martin et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "1620bf8711be",
   "interaction_id": "058a4f26cd6c",
   "source_kind": "pmc",
@@ -2971,6 +3031,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "1db80e13fec9",
+  "interaction_id": "4cdc430d570d",
+  "source_kind": "pmc",
+  "ref": "PMC6831629",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Néant I",
+  "sentence": "Together, our results demonstrate for the first time that during neural induction, Ca2+ entry through the CaV1.2 channel results from the noggin-induced interaction between Trpc1 and BMPRII.",
+  "sentence_verified": "true",
+  "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "1e2ad821e72d",
   "interaction_id": "78995b1f77d2",
   "source_kind": "pmc",
@@ -3282,6 +3357,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "21577be102af",
+  "interaction_id": "0c6312204338",
+  "source_kind": "pmc",
+  "ref": "PMC8586150",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Kim JH",
+  "sentence": "Here, we demonstrated that insulin stimulates SOCE by VAMP2-dependent Orai1 trafficking to the plasma membrane.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -5635,6 +5725,21 @@ window.CAMAP.evidence = [
   "year": "2021",
   "first_author": "Prabakaran T",
   "sentence": "Collectively, ISD017 blocks STING at the ER level through a mechanism dependent on STIM1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "36875325e191",
+  "interaction_id": "711b52b20398",
+  "source_kind": "pmc",
+  "ref": "PMC7388407",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Huang Y",
+  "sentence": "STIM1 controls calcineurin/Akt/mTOR/NFATC2-mediated osteoclastogenesis induced by RANKL/M-CSF",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -8911,6 +9016,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "5710c698901c",
+  "interaction_id": "86e183f63d36",
+  "source_kind": "intact",
+  "ref": "EBI-32722168",
+  "cited_pmid": "35384245",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Salokas et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "571d08315ca3",
   "interaction_id": "d4c2f9cbecf2",
   "source_kind": "signor",
@@ -11446,6 +11566,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "718898064119",
+  "interaction_id": "7ff3d1a3ec19",
+  "source_kind": "pmc",
+  "ref": "PMC7978301",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Wang J",
+  "sentence": "Herein, we sought to assess the effect of FGF19/FGFR4 signaling on STIM1-mediated SOCE and the self-renewal of LCSCs in vitro and in vivo.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "71b9c1fd5983",
   "interaction_id": "97c294f04324",
   "source_kind": "intact",
@@ -12331,6 +12466,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "79bd2e7c88cf",
+  "interaction_id": "8631c11a3ab4",
+  "source_kind": "pmc",
+  "ref": "PMC12632602",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2025",
+  "first_author": "Katona M",
+  "sentence": "Interestingly, TRPV2 knockdown also upregulated STIM1/2 and ORAI2 (Supplementary Fig.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "79bebc7d974e",
   "interaction_id": "5b8a80a62dd7",
   "source_kind": "curated",
@@ -12657,6 +12807,21 @@ window.CAMAP.evidence = [
   "sentence": "Furthermore, blockade of SOCE significantly suppressed Orai1, STIM1, Bax, and caspase3 expression both in vivo and in vitro.",
   "sentence_verified": "true",
   "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "7c2211692193",
+  "interaction_id": "e305cea72156",
+  "source_kind": "pmc",
+  "ref": "PMC7255029",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "He X",
+  "sentence": "Mechanistically, loss of Kindlin-2 decreases Ca2+ influx in primary vascular smooth muscle cells (PVSMC) by downregulating the expression of calcium-binding protein S100A14 and STIM1.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -15931,6 +16096,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STING.xlsx/interactors/row 53"
  },
  {
+  "evidence_id": "9a42ffa4979b",
+  "interaction_id": "adcef730f9a1",
+  "source_kind": "pmc",
+  "ref": "PMC7656825",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Martín-Aragón Baudel MAS",
+  "sentence": "Obligatory role for PKCdelta in PIP2-mediated activation of store-operated TRPC1 channels in vascular smooth muscle cells",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "9a5f8ac35e00",
   "interaction_id": "cc2142cdaee7",
   "source_kind": "curated",
@@ -16441,6 +16621,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "9fa873481128",
+  "interaction_id": "218e7c750eae",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:IKBKE>FERMT2",
+  "cited_pmid": "32104508",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "9fd5372d415c",
   "interaction_id": "852ecf23d90a",
   "source_kind": "intact",
@@ -16512,6 +16707,21 @@ window.CAMAP.evidence = [
   "sentence": "TRPV4, TRPC1, and TRPP2 assemble to form a flow-sensitive heteromeric channel.",
   "sentence_verified": "true",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "a158790e4362",
+  "interaction_id": "bf662ae2c3f3",
+  "source_kind": "pmc",
+  "ref": "PMC7978301",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Wang J",
+  "sentence": "Herein, we sought to assess the effect of FGF19/FGFR4 signaling on STIM1-mediated SOCE and the self-renewal of LCSCs in vitro and in vivo.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -20566,6 +20776,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "c4c1798ba707",
+  "interaction_id": "cc541b2034f2",
+  "source_kind": "pmc",
+  "ref": "PMC3315807",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2012",
+  "first_author": "Lee HJ",
+  "sentence": "Phosphorylation of Stim1 at serine 575 via netrin-2/Cdo-activated ERK1/2 is critical for the promyogenic function of Stim1",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "c4f1f7d1a58f",
   "interaction_id": "ae0f57e46807",
   "source_kind": "intact",
@@ -22111,6 +22336,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "d4b4aa4e4013",
+  "interaction_id": "c4de48e4b397",
+  "source_kind": "pmc",
+  "ref": "PMC8807872",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Sicking M",
+  "sentence": "Thus, in assaying the protein abundance landscape of the ADTKD-SEC61A1 cells, we identified reduced levels of crucial regulators of calcium homeostasis like Orai1 and SERCA2 in the presence of the dominant Sec61alpha-V67G or T185A mutation.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "d4bbd5e3ec2e",
   "interaction_id": "01a48759f830",
   "source_kind": "pmc",
@@ -22906,6 +23146,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "ddc6ac655e72",
+  "interaction_id": "86e183f63d36",
+  "source_kind": "intact",
+  "ref": "EBI-32718547",
+  "cited_pmid": "35384245",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Salokas et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "ddcc5c53bcf7",
   "interaction_id": "e6826c48a26d",
   "source_kind": "pmc",
@@ -23157,6 +23412,21 @@ window.CAMAP.evidence = [
   "sentence": "TRPV4, TRPC1, and TRPP2 assemble to form a flow-sensitive heteromeric channel.",
   "sentence_verified": "true",
   "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "e0792b6a66fd",
+  "interaction_id": "d43317ab9127",
+  "source_kind": "pmc",
+  "ref": "PMC6335600",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Korecka JA",
+  "sentence": "We found a significant 46% decrease in the expression of the ER Ca2+ sensor STIM1 (p = 0.005, t = 4.316, df = 6), a 40% decrease in membrane receptor TRPC1 (p = 0.0209, t = 3.107, df = 6), and a 23% decrease in the Ca2+ release-activated Ca2+ membrane channel ORAI1 (p = 0.0038, t = 4.571, df = 6) in the LRRK2 G2019S iPSC neurons",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -24856,6 +25126,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 74"
  },
  {
+  "evidence_id": "f03b5ee0db0c",
+  "interaction_id": "1de7d9e3c398",
+  "source_kind": "signor",
+  "ref": "SIGNOR-279559",
+  "cited_pmid": "32627185",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "Taken together, these results indicate that store depletion induces interactions between TRPC1 and PKC\\u03b4 in VSMCs, and that these interactions cause PKC\\u03b4\\u2010dependent phosphorylation of TRPC1.",
+  "sentence_verified": "false",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "f0647223ed1d",
   "interaction_id": "e428ac2eda9c",
   "source_kind": "intact",
@@ -25405,6 +25690,21 @@ window.CAMAP.evidence = [
   "year": "2019",
   "first_author": "Abdelazeem KNM",
   "sentence": "In conclusion, PlGF upregulates expression of both, Orai1 and STIM1 thus enhancing store-operated Ca2+-entry with subsequent upregulation of HIF1alpha.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "f60b9e509486",
+  "interaction_id": "0e9acee5fb9b",
+  "source_kind": "pmc",
+  "ref": "PMC7496663",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Srivastava N",
+  "sentence": "We show that thapsigargin and thrombin-induced SOCE was markedly reduced in Mylk-L -/- endothelial cells (EC) or MYLK-L-depleted human EC.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -25992,6 +26292,21 @@ window.CAMAP.evidence = [
   "sentence": "Interestingly, although STING activation is generally considered a downstream event of mitochondrial calcium overload and injury, our results show that knocking down STING can alleviate obesity-induced mitochondrial calcium overload and mitigate mitochondrial damage.",
   "sentence_verified": "true",
   "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "fc8b9e5aadd9",
+  "interaction_id": "871c2f83a221",
+  "source_kind": "pmc",
+  "ref": "PMC6831629",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Néant I",
+  "sentence": "This interaction leads to the activation of Trpc1 channels and to an influx of cations, which depolarizes the plasma membrane up to a threshold sufficient to activate Cav1.2.",
+  "sentence_verified": "true",
+  "species_context": "other",
   "curator_note": "",
   "supp_source": ""
  },
