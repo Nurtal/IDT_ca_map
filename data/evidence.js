@@ -1546,6 +1546,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 6"
  },
  {
+  "evidence_id": "105dfb89a44e",
+  "interaction_id": "1b4052b816fa",
+  "source_kind": "pubmed",
+  "ref": "PMID:23108404",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2013",
+  "first_author": "Peng H",
+  "sentence": "The endoplasmic reticulum Ca(2+) sensor, stromal interaction molecule 1 (STIM1), was upregulated in Tsc2-deficient cells, and was suppressed by mTORC1 inhibitor rapamycin.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "106b71a9c152",
   "interaction_id": "f2d2e44bdb20",
   "source_kind": "curated",
@@ -5746,6 +5761,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "3842b05c4679",
+  "interaction_id": "e8a2b7d53bd5",
+  "source_kind": "pubmed",
+  "ref": "PMID:32056202",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Heo W",
+  "sentence": "Ca2+ channel function and biochemical analysis revealed that CD20 is an Orai1- and stromal interaction molecule (STIM1)-dependent Ca2+ pore.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "388610a5f85a",
   "interaction_id": "8a7041af421e",
   "source_kind": "intact",
@@ -8356,6 +8386,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "534b29d10f6c",
+  "interaction_id": "a036dae7b665",
+  "source_kind": "pmc",
+  "ref": "PMC9988264",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Luan H",
+  "sentence": "Mechanistically, we link these roles of EHD2 to store-operated calcium entry (SOCE), with EHD2-dependent stabilization of plasma membrane caveolae ensuring high cell surface expression of the SOCE-linked calcium channel Orai1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "534ccdf8e6f3",
   "interaction_id": "98c5474e3ee1",
   "source_kind": "pubmed",
@@ -10501,6 +10546,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "6d2a01253688",
+  "interaction_id": "914391177aef",
+  "source_kind": "pmc",
+  "ref": "PMC8435239",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Wu B",
+  "sentence": "NKD2 mediates stimulation-dependent ORAI1 trafficking to augment Ca2+ entry in T cells",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "6d3517a5714e",
   "interaction_id": "8c3c347730d9",
   "source_kind": "omnipath",
@@ -11517,6 +11577,21 @@ window.CAMAP.evidence = [
   "sentence": "Activation of STAT6 by STING is critical for antiviral innate immunity.",
   "sentence_verified": "true",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "75a033de64a2",
+  "interaction_id": "fc5cd4aa1940",
+  "source_kind": "pubmed",
+  "ref": "PMID:23108404",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2013",
+  "first_author": "Peng H",
+  "sentence": "The endoplasmic reticulum Ca(2+) sensor, stromal interaction molecule 1 (STIM1), was upregulated in Tsc2-deficient cells, and was suppressed by mTORC1 inhibitor rapamycin.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },

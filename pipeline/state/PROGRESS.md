@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1489 done, 11870 pending, 159 skipped, 2 error.
+13520 articles in queue: 1539 done, 11820 pending, 159 skipped, 2 error.
 
-- tier 0: 1497/3801 processed
+- tier 0: 1547/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1460,5 +1460,19 @@ irradiation; ORAI1 -> IL-6 secretion in cervical cancer.
 **Left out**: miR-195 / HuR (ELAVL1) on Stim1 mRNA stability (PMID 23804758) and miR-223, miR-150,
 AGO2 on STIM1 (PMID 31506588): no calcium term in any sentence naming the regulator and no GO
 calcium annotation, so the build would drop them.
+
+**Next session:** `queue next 50 --tier 0 --primary`.
+
+## 2026-11-10 — batch 32 (tier 0, primary)
+
+50 articles read (low yield: reviews, inhibitor screens, models), 5 records in
+`data/raw/lit_20261110_b36.jsonl`, none dropped. Map: 444 nodes, 1215 interactions, 1717 evidence rows.
+
+**New**: EHD2 stabilizes caveolae and keeps ORAI1 at the surface in TNBC (PMID 36625722); NKD2
+inserts ORAI1+ vesicles into the plasma membrane after TCR stimulation (PMID 34433025); CD20
+(MS4A1) acts as a STIM1/ORAI1-dependent Ca2+ pore; TSC2 -> mTORC1 -> STIM1 abundance.
+
+**Left out**: GRAMD2a pre-marking STIM1 recruitment sites (PMID 29469807): no calcium term in the
+sentences naming it.
 
 **Next session:** `queue next 50 --tier 0 --primary`.
