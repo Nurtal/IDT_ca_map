@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1779 done, 11580 pending, 159 skipped, 2 error.
+13520 articles in queue: 1846 done, 11513 pending, 159 skipped, 2 error.
 
-- tier 0: 1787/3801 processed
+- tier 0: 1854/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1557,3 +1557,14 @@ nuclear entry.
 
 **Dropped**: `ORAI1 -> SPP1` and `GZMB -| STIM1`: no calcium term in the sentence and no GO calcium
 annotation on the partner.
+
+## 2026-11-10 — triage block 5 (ranks 191-257)
+
+11 records in `data/raw/lit_20261110_b42.jsonl`, none dropped. Map: 479 nodes, 1304 interactions,
+1831 evidence rows. All 257 score >= 1 articles of the triaged 400 are now read (blocks 1-5: 83
+records from 257 articles).
+
+**New**: STIM1 binds and drives reverse-mode NCX1 (SLC8A1) in neurons, airway and vascular muscle
+(three sources); PMCA4 binds STIM1 and, via POST, boosts ORAI1 by clearing near-membrane Ca2+;
+RANK -> STIM1 -> NFATC1 in colorectal cancer; HMGB1 -> STIM1 in endothelium; urocortin-2 lowers
+ORAI1; store depletion moves TRPV4-TRPC1 heteromers to the membrane; Cav1-ORAI1 binding.

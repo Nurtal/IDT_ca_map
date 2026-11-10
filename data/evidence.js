@@ -10846,6 +10846,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "6959818fe130",
+  "interaction_id": "c71d217b155d",
+  "source_kind": "pmc",
+  "ref": "PMC5972809",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2018",
+  "first_author": "Zhang B",
+  "sentence": "This study showed for the first time that TRPC6-TRPC4 heteromultimerization mediated store depletion-activated NCX1 reversal in proliferative VSMCs and that heteromultimerization required STIM1.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "69c32b579a07",
   "interaction_id": "f03d22ae88f1",
   "source_kind": "intact",
@@ -10904,6 +10919,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Effet: interacts with the STING and TBK1 complexes upon DNA activation - Sec5 likely mediates the association between STING and TBK1 | Infos dans SLE: :10.1038/nature08476",
   "supp_source": "interactome STING.xlsx/modulators/row 15"
+ },
+ {
+  "evidence_id": "6a6fea7c39c0",
+  "interaction_id": "c7ba327b39e4",
+  "source_kind": "pubmed",
+  "ref": "PMID:31594854",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Go CK",
+  "sentence": "These observations reveal an unexpected role for POST in coupling PMCA4 to Orai1 to promote Ca2+ entry during T cell activation through Ca2+ disinhibition.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "6a906f030505",
@@ -12012,6 +12042,21 @@ window.CAMAP.evidence = [
   "sentence": "Here we demonstrated that voltage-gated calcium (VGC) entry and store-operated calcium (SOC) entry regulated by calcium sensors of intracellular calcium stores STIM proteins are affected in hippocampal neurons of the 5xFAD transgenic mouse model. We observed excessive SOC entry in 5xFAD mouse neurons, mediated by STIM1 and STIM2 proteins with increased STIM1 contribution.",
   "sentence_verified": "true",
   "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "7302530bbbc9",
+  "interaction_id": "c8d3e86b9715",
+  "source_kind": "pubmed",
+  "ref": "PMID:28919480",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Bohórquez-Hernández A",
+  "sentence": "Furthermore, Cav1 and Orai1 associate upon SOCE activation as revealed by FRET and coimmunoprecipitation assays.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
   "curator_note": "",
   "supp_source": ""
  },
@@ -13319,6 +13364,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Effet de l'interaction: facilitating STING ubiquitination and degradation. - terminating STING signaling",
   "supp_source": "interactome STING.xlsx/interactors/row 65"
+ },
+ {
+  "evidence_id": "7fe96b97e3da",
+  "interaction_id": "4b4e621aaf9a",
+  "source_kind": "pubmed",
+  "ref": "PMID:20705915",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2010",
+  "first_author": "Ma X",
+  "sentence": "Experiments using total internal fluorescence reflection microscopy and biotin surface labeling show that Ca(2+) store depletion enhanced TRPV4-C1 translocation into the plasma membrane in human embryonic kidney 293 cells that were coexpressed with TRPV4 and canonical transient receptor potential 1 (TRPC1).",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "7ff11fc4c3c0",
@@ -15194,6 +15254,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Infos sur interaction avec STIM1: Colocalization of STIM1 and SERCA2b /l interaction between SERCA and STIM1 (FRET IP IF) | Effet de l'interaction: interaction sTIM1/SERCA increased after store depletion | Localisation: ER membrane | Protéine: sarcoplasmic/endoplasmic reticulum Ca2+-ATPase 2b, SERCA2b",
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 9"
+ },
+ {
+  "evidence_id": "8fc7a4bb04d8",
+  "interaction_id": "892665d8ce19",
+  "source_kind": "pmc",
+  "ref": "PMC8016848",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Liang Q",
+  "sentence": "RANK activated calcineurin/NFATC1 axis by STIM1-mediated Ca2+ influx.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "8fd5f28fd514",
@@ -17896,6 +17971,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "a7ae9f0d1733",
+  "interaction_id": "7daf1377a4cc",
+  "source_kind": "pmc",
+  "ref": "PMC6037857",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2018",
+  "first_author": "Domínguez-Rodríguez A",
+  "sentence": "Ucn-2 also improves the handling of [Ca2+]i abnormalities caused by I/R and attenuates SOCE through downregulation of TRPC5 and Orai1.",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "a7cfb7c9815d",
   "interaction_id": "416511dabedc",
   "source_kind": "intact",
@@ -19036,6 +19126,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "b1f5d946baac",
+  "interaction_id": "c71d217b155d",
+  "source_kind": "pmc",
+  "ref": "PMC3012663",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2010",
+  "first_author": "Liu B",
+  "sentence": "Taken together, these data demonstrate a potentially important role for NCX1 in control of Ca2+ homeostasis and link store depletion via STIM1 directly with NCX activation.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "b1f798bf04c5",
   "interaction_id": "d7a220c81d65",
   "source_kind": "omnipath",
@@ -19182,6 +19287,21 @@ window.CAMAP.evidence = [
   "sentence": "Moreover, TMEM66 overexpression reduced the increased expression of Stim1 and Orai1 and PDGF-BB treatment-enhanced [Ca2+]i.",
   "sentence_verified": "true",
   "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "b2f6e782442c",
+  "interaction_id": "eb0d70389984",
+  "source_kind": "pmc",
+  "ref": "PMC4401536",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2015",
+  "first_author": "Zou M",
+  "sentence": "Knockdown of STIM1 reduced HMGB1-induced Ca2+ influx, permeability and Src activation",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -24196,6 +24316,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "e39ad9926545",
+  "interaction_id": "c71d217b155d",
+  "source_kind": "pubmed",
+  "ref": "PMID:34995919",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Tedeschi V",
+  "sentence": "Na+/Ca2+ exchanger isoform 1 (NCX1) and canonical transient receptor potential channel 6 (TRPC6) are recruited by STIM1 to mediate Store-Operated Calcium Entry in primary cortical neurons.",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "e3a1ba33cc1b",
   "interaction_id": "97ffc40e214a",
   "source_kind": "intact",
@@ -25681,6 +25816,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "f0e52f2dc230",
+  "interaction_id": "ad81c6ceb960",
+  "source_kind": "pubmed",
+  "ref": "PMID:34995919",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Tedeschi V",
+  "sentence": "Accordingly, NCX1 and STIM1 co-immunoprecipitated and functionally interacted each other during ischemic preconditioning, a phenomenon inducing ischemic tolerance.",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "f0e716f25508",
   "interaction_id": "5d4cd7525b71",
   "source_kind": "pubmed",
@@ -26787,6 +26937,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "fba881ee5b64",
+  "interaction_id": "f959e4bd72df",
+  "source_kind": "pubmed",
+  "ref": "PMID:31594854",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Go CK",
+  "sentence": "No PMCA4 splice variant dependence in STIM1 association was observed, whereas partner of STIM1 (POST) preferentially associated with PMCA4b over PMCA4a, which enhanced, rather than inhibited, PMCA4 function.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
