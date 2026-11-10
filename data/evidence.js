@@ -3166,6 +3166,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "212300b8f2a7",
+  "interaction_id": "1d8d76c8992d",
+  "source_kind": "pmc",
+  "ref": "PMC10723426",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Lee CC",
+  "sentence": "However, only the expression of Stim1 was also reduced by IL-1beta (Figure 5B), suggesting that NaB-mediated upregulation of Stim1 expression could benefit SOCE and overall beta cell function.",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "214f5b302f67",
   "interaction_id": "2f669fad8377",
   "source_kind": "intact",
@@ -3254,6 +3269,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Infos sur interaction avec STIM1: STIM1 polybasic C-terminus (aa667-685) binds calmodulin | Localisation: Cytosol | Protéine: Myelin Basic Protein; Golli-MBP",
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 48"
+ },
+ {
+  "evidence_id": "224470140531",
+  "interaction_id": "7d06547cddc2",
+  "source_kind": "pmc",
+  "ref": "PMC6047677",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2018",
+  "first_author": "Bhattacharya A",
+  "sentence": "We also demonstrated that the calcium channel protein ORAI3 and the stromal interaction molecule 1 (STIM1) are required for TGF-beta dependent Snai1 transcription.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "225920befbd2",
@@ -5626,6 +5656,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "37deb78bc723",
+  "interaction_id": "c482eead352b",
+  "source_kind": "pmc",
+  "ref": "PMC10403854",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Zhou Q",
+  "sentence": "We identified that STIM1 directly interacted with TSPAN18, and TSPAN18 competitively inhibited E3 ligase tripartite motif containing 32 (TRIM32)-mediated STIM1 ubiquitination and degradation, leading to increasing STIM1 protein stability.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "381c98285ce2",
   "interaction_id": "97196e5e4094",
   "source_kind": "pmc",
@@ -6252,6 +6297,21 @@ window.CAMAP.evidence = [
   "sentence": "Ca2+ entry via Ca2+ release-activated Ca2+ (CRAC) channels is a predominant mechanism of intracellular Ca2+ elevation in immune cells. Inhibition of both Orai1 and Orai2 through therapeutic 5D or genetically engineered double knock-out mice leads to a significant downregulation in proliferation and cytokine production, including IL-5, IL-13, GM-CSF, IL-9 and IL-6.",
   "sentence_verified": "true",
   "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "3ff02ffdf798",
+  "interaction_id": "9b6cad74ad4f",
+  "source_kind": "pmc",
+  "ref": "PMC7072192",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Yue L",
+  "sentence": "Further, results showed that the diminished SOCE was caused by NEDD4L-mediated ubiquitination of Orai1 protein.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -11911,6 +11971,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "7b386fdfaa3a",
+  "interaction_id": "b01889fd74f2",
+  "source_kind": "pmc",
+  "ref": "PMC10861617",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Zhou J",
+  "sentence": "Mechanistically, Nupr1 regulated the opening of the SOC calcium pathway, composed of STIM1/Orai1, by upregulating the expression of STIM1, leading to calcium influx and thus mediating the occurrence of METH-PH.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "7b9979a1ecd6",
   "interaction_id": "2229ebd97d8b",
   "source_kind": "intact",
@@ -14532,6 +14607,21 @@ window.CAMAP.evidence = [
   "sentence": "The effect of vasopressin on store-operated Ca2+ entry as well as on transcript levels of CBFA1, MSX2, SOX9 and ALPL was virtually abrogated by MRS1845 and GSK-650394.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "93e411a824e1",
+  "interaction_id": "e0f5fa4880fc",
+  "source_kind": "pubmed",
+  "ref": "PMID:23452113",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2013",
+  "first_author": "Gao YD",
+  "sentence": "TGF-beta1 slightly increased the expression of Orai1 and STIM1, two important molecules involved in the molecule component and regulation of SOC channels, in the presence of 10% fetal bovine serum (FBS).",
+  "sentence_verified": "true",
+  "species_context": "rat",
   "curator_note": "",
   "supp_source": ""
  },
@@ -17761,6 +17851,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "b3f786a96900",
+  "interaction_id": "99f29ebfd352",
+  "source_kind": "pubmed",
+  "ref": "PMID:30951783",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Malette J",
+  "sentence": "Our study provides novel evidence that MURC regulates SOCE by interacting with STIM1 in cardiomyocytes.",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "b40d6c9f7103",
   "interaction_id": "d4c2f9cbecf2",
   "source_kind": "signor",
@@ -18631,6 +18736,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "bd0058edaa96",
+  "interaction_id": "b80a90842b01",
+  "source_kind": "pmc",
+  "ref": "PMC10403854",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Zhou Q",
+  "sentence": "We identified that STIM1 directly interacted with TSPAN18, and TSPAN18 competitively inhibited E3 ligase tripartite motif containing 32 (TRIM32)-mediated STIM1 ubiquitination and degradation, leading to increasing STIM1 protein stability.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "bd19fc08c892",
   "interaction_id": "71274b1e545d",
   "source_kind": "pubmed",
@@ -18762,6 +18882,36 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "bdbf3432b978",
+  "interaction_id": "5a62bf7eba6d",
+  "source_kind": "pmc",
+  "ref": "PMC10403854",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Zhou Q",
+  "sentence": "Furthermore, TSPAN18 significantly stimulated Ca2+ influx in an STIM1-dependent manner, and then markedly accelerated PCa cells migration and invasion in vitro and bone metastasis in vivo.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "bdf39d04c14d",
+  "interaction_id": "cfecf19ac23e",
+  "source_kind": "pmc",
+  "ref": "PMC7072192",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Yue L",
+  "sentence": "Our results showed that the expression of IP3R3 correlated with the rate of ER Ca2+ leakage and refilling, and that IP3R3 affected SOCE by regulating NEDD4L (neural precursor cell expressed developmentally downregulated gene 4-like)-mediated ubiquitination of Orai1 protein.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -19411,6 +19561,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "c33772909bf6",
+  "interaction_id": "f0d309624889",
+  "source_kind": "pmc",
+  "ref": "PMC7589959",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Cantonero C",
+  "sentence": "Therefore, our findings indicate that the P4-evoked Ca2+ entry course through a novel pathway where STIM2, Orai1, and TRPC1 are involved.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "c34303011d79",
   "interaction_id": "a3443361d7dd",
   "source_kind": "intact",
@@ -19812,6 +19977,21 @@ window.CAMAP.evidence = [
   "sentence": "Toll/il-1 receptor domain-containing adaptor inducing ifn-beta (trif) associates with tnf receptor-associated factor 6 and tank-binding kinase 1, and activates two distinct transcription factors, nf-kappa b and ifn-regulatory factor-3, in the toll-like receptor signaling",
   "sentence_verified": "true",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "c8e6deee2132",
+  "interaction_id": "c3435d83f0d7",
+  "source_kind": "pmc",
+  "ref": "PMC10747475",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Son GY",
+  "sentence": "These data demonstrate an important role of ORAI1 in oral cancer progression and pain, potentially by controlling MMP1 abundance.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -21179,6 +21359,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "",
   "supp_source": "interactome STING.xlsx/interactors/row 35"
+ },
+ {
+  "evidence_id": "d7ef2e11727a",
+  "interaction_id": "b9c4166ae1ac",
+  "source_kind": "pubmed",
+  "ref": "PMID:23452113",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2013",
+  "first_author": "Gao YD",
+  "sentence": "TGF-beta1 slightly increased the expression of Orai1 and STIM1, two important molecules involved in the molecule component and regulation of SOC channels, in the presence of 10% fetal bovine serum (FBS).",
+  "sentence_verified": "true",
+  "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "d80acc72da68",

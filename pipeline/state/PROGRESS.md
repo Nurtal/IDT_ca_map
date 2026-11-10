@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1339 done, 12020 pending, 159 skipped, 2 error.
+13520 articles in queue: 1389 done, 11970 pending, 159 skipped, 2 error.
 
-- tier 0: 1347/3801 processed
+- tier 0: 1397/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1403,5 +1403,25 @@ secretion; Trpc1-null mice mimic FHH (PMID 32213715). TRPC1 also drives ABCC3 in
 
 **Brakes**: TRPV1 Ca2+ inactivates neighbouring ORAI1 (CDI) in astrocytes; S100A14 lowers
 ORAI1/STIM1 in gastric cancer; Btk keeps ORAI1 up in LPS-injured endothelium.
+
+**Next session:** `queue next 50 --tier 0 --primary`.
+
+## 2026-11-10 — batch 29 (tier 0, primary)
+
+50 articles read (one off-topic HIV paper), 13 records in `data/raw/lit_20261110_b33.jsonl`, none
+dropped. Map: 434 nodes, 1196 interactions, 1692 evidence rows.
+
+**STIM1 and ORAI1 stability**: TSPAN18 binds STIM1 and shields it from the E3 ligase TRIM32
+(prostate cancer bone metastasis, PMID 37542345); IP3R3 keeps ORAI1 protein up by restraining
+NEDD4L ubiquitination, independent of Ca2+ release (PMID 31979185).
+
+**Partners and inputs**: MURC/Cavin-4 binds STIM1 in cardiomyocytes; Nupr1 upregulates STIM1 in
+methamphetamine pulmonary hypertension; IL-1beta lowers Stim1 in beta cells; TGF-beta1 raises
+ORAI1/STIM1 in airway smooth muscle; STIM2 gates TRPC1 in progesterone-evoked entry.
+
+**Outputs**: ORAI1 -> MMP1 in oral cancer pain (`beyond_calcium`); STIM1 (with ORAI3) -> Snai1 under
+TGF-beta.
+
+**Push note**: `git push` hung for batch 28 (local commit 81640ca); retried with this batch.
 
 **Next session:** `queue next 50 --tier 0 --primary`.
