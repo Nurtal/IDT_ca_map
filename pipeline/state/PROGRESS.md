@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 2109 done, 11250 pending, 159 skipped, 2 error.
+13520 articles in queue: 2389 done, 10970 pending, 159 skipped, 2 error.
 
-- tier 0: 2117/3801 processed
+- tier 0: 2397/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1590,3 +1590,19 @@ junctions gate ANO1 via cAMP/PKA; PTEN -| ORAI1 via AKT; POSH (SH3RF1) lowers su
 Kv10.1 -> ORAI1 with SPCA2 (and SPCA2 traffics ORAI1); ANO3 dystonia variants lower surface ORAI1;
 CD20-ORAI1 binding in myoblasts; FUNDC1 and SHH raise STIM1; IL-13 -> ORAI1 via H19; ORAI1 ->
 STAT3 (bovine); mHTT-dependent HTT-STIM1 binding in striatum.
+
+## 2026-11-10 — second triaged 400, block 3 and score-0 group
+
+Block 3 (ranks 121-240): 14 records in `data/raw/lit_20261110_b44.jsonl`, none dropped
+(`FUNDC1 -> STIM1` from block 2 was dropped: no calcium term). The 160 score-0 articles were
+skimmed by title and the leads grepped; no record. Second 400 done: 31 records.
+Map: 492 nodes, 1331 interactions, 1875 evidence rows.
+
+**New**: PLXND1 binds and restrains ORAI1 in endocardial endothelium; Cav1 binds and activates
+TRPC1; TMEM20/POST (SLC35G1) and PGRMC1 bind STIM1; CLMN polarizes STIM1 to focal adhesions;
+TMEM41B ER release -> STIM1; Mertk -> STIM1-ORAI1 in efferocytosis; IKCa -> TRPC1; ORAI1-BKCa
+complex; TRPV4-TRPC1 heteromers (rabbit); BNIP3 sets STIM1 S660 phosphorylation; PSG1 -> ORAI1.
+
+**Next session:** fetch the next 400 (`fetch-texts --next 400 --tier 0 --primary`), run
+`pipeline/state/triage/triage.py 400`, and read in score order. Long gene-list papers
+(panels, signatures) inflate scores: skip them on sight.

@@ -2566,6 +2566,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "17e0e4a2aacb",
+  "interaction_id": "b11c309e0617",
+  "source_kind": "pmc",
+  "ref": "PMC4255804",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2014",
+  "first_author": "Rathor N",
+  "sentence": "In cultured IECs, Cav1 directly interacted with TRPC1 and formed Cav1/TRPC1 complex as measured by immunoprecipitation assays.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "17fd6a9c865a",
   "interaction_id": "c00db043ea19",
   "source_kind": "pubmed",
@@ -3162,6 +3177,21 @@ window.CAMAP.evidence = [
   "sentence": "Together, our results demonstrate for the first time that during neural induction, Ca2+ entry through the CaV1.2 channel results from the noggin-induced interaction between Trpc1 and BMPRII.",
   "sentence_verified": "true",
   "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "1de2664ab1c4",
+  "interaction_id": "cf54883ed838",
+  "source_kind": "pmc",
+  "ref": "PMC5453935",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Kim TD",
+  "sentence": "The Ca2+-regulating activity of STIM1 is mediated by the formation of a complex with transmembrane protein 20 (TMEM20), followed by the translocation of the complex to the adjacent side of the plasma membrane",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -5221,6 +5251,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 54"
  },
  {
+  "evidence_id": "30282b772837",
+  "interaction_id": "852ecf23d90a",
+  "source_kind": "pmc",
+  "ref": "PMC5614111",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Greenberg HZE",
+  "sentence": "Immunocytochemical and proximity ligation assays showed that TRPV4 and TRPC1 proteins were expressed and co-localised at the plasma membrane of freshly isolated endothelial cells (ECs).",
+  "sentence_verified": "true",
+  "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "305475bf139d",
   "interaction_id": "dff346897927",
   "source_kind": "intact",
@@ -6901,6 +6946,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "4029b642a258",
+  "interaction_id": "b43d3c4c255a",
+  "source_kind": "pmc",
+  "ref": "PMC4255804",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2014",
+  "first_author": "Rathor N",
+  "sentence": "Here, we showed that Cav1 plays an important role in the regulation of mucosal restitution by activating TRPC1-mediated Ca2+ signaling.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "402fd64d941b",
   "interaction_id": "828cdeb0abb5",
   "source_kind": "omnipath",
@@ -7381,6 +7441,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "444317865712",
+  "interaction_id": "d7e92aa76031",
+  "source_kind": "pmc",
+  "ref": "PMC4760400",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Chen M",
+  "sentence": "Orai1 forms a signal complex with BKC a channel in mesenteric artery smooth muscle cells",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "445e50f2d591",
   "interaction_id": "9e179e556d70",
   "source_kind": "pubmed",
@@ -7631,6 +7706,21 @@ window.CAMAP.evidence = [
   "first_author": "",
   "sentence": "The present study reveals that myristoylated alanine-rich C kinase substrate (MARCKS) protein coordinates activation of TRPC1 channels by PKC and PI(4,5)P2.",
   "sentence_verified": "true",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "477e7d18b2b8",
+  "interaction_id": "3412477272ab",
+  "source_kind": "intact",
+  "ref": "EBI-32723870",
+  "cited_pmid": "35384245",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Salokas et al.",
+  "sentence": "",
+  "sentence_verified": "",
   "species_context": "human",
   "curator_note": "",
   "supp_source": ""
@@ -8071,6 +8161,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 5"
  },
  {
+  "evidence_id": "4b62260d2b62",
+  "interaction_id": "08383439f7bb",
+  "source_kind": "pmc",
+  "ref": "PMC9395636",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Sun M",
+  "sentence": "PLXND1 served as a scaffold protein to bind with ORAI1 and further decreased ORAI1-mediated calcium influx.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "4b6ed1abf1f5",
   "interaction_id": "d1a294c17abc",
   "source_kind": "signor",
@@ -8399,6 +8504,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "",
   "supp_source": "interactome STING.xlsx/modulators/row 19"
+ },
+ {
+  "evidence_id": "4ea2b612ad51",
+  "interaction_id": "5381ce0b48b6",
+  "source_kind": "pmc",
+  "ref": "PMC9395636",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Sun M",
+  "sentence": "PLXND1 served as a scaffold protein to bind with ORAI1 and further decreased ORAI1-mediated calcium influx.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "4ecf9486a6bf",
@@ -9254,6 +9374,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Infos sur interaction avec STIM1: STIM1 interacts and retains STING at the ER | Effet de l'interaction: STIM1 interacts with STING N-terminal domain through the transmembrane domain | Localisation: ER protein | Protéine: Stimulator Of Interferon Response CGAMP Interactor 1, STING 1",
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 74"
+ },
+ {
+  "evidence_id": "55f6e95bdcda",
+  "interaction_id": "16f6a17ad39e",
+  "source_kind": "pmc",
+  "ref": "PMC10313764",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Yang S",
+  "sentence": "Upon binding of PS on apoptotic cells to Mertk, PLCgamma1 and IP3R are sequentially activated, leading to release of calcium from the endoplasmic reticulum and induction of the Orai1-Stim1 interaction, which pr",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "55fea810084d",
@@ -12001,6 +12136,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "70d984bf701b",
+  "interaction_id": "1ee48968a81d",
+  "source_kind": "pmc",
+  "ref": "PMC10968057",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Wang Q",
+  "sentence": "This study investigated the effect of PSG1 on Orai1-mediated store-operated calcium entry (SOCE) and the Akt signaling pathway in human trophoblast cell migration.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "70f068f64897",
   "interaction_id": "96f73c5c8734",
   "source_kind": "pmc",
@@ -13516,6 +13666,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 79"
  },
  {
+  "evidence_id": "7dfc582a23c6",
+  "interaction_id": "b2a5bea7ac7b",
+  "source_kind": "pmc",
+  "ref": "PMC10068941",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Jia X",
+  "sentence": "Our results demonstrated that activation of the IKCa channel promotes Ca2+ entry through the TRPC1 channel, leading to an increase in [Ca2+]i and subsequent activation of ERK1/2 to promote VSMC proliferation.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "7e247976196f",
   "interaction_id": "13c75853b18b",
   "source_kind": "pmc",
@@ -14206,6 +14371,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "84a0f640055f",
+  "interaction_id": "acc326443dcb",
+  "source_kind": "pmc",
+  "ref": "PMC11880246",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2025",
+  "first_author": "Ma Y",
+  "sentence": "Ca2+ influx induced by TMEM41B overexpression was abolished in STIM1- or ORAI1-deficient HEK293T cells, while TMEM41B-K4A-induced Ca2+ influx remained unaffected (Fig.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "84d1b1d5d94d",
   "interaction_id": "7d487f526e00",
   "source_kind": "pmc",
@@ -14215,6 +14395,21 @@ window.CAMAP.evidence = [
   "year": "2021",
   "first_author": "Asghar MY",
   "sentence": "Knock-down of STIM1 or ORAI1 attenuated SOCE, reduced invasion, and the expression of promigratory sphingosine 1-phosphate and vascular endothelial growth factor-2 receptors in thyroid cancer ML-1 cells.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "84d5510a4485",
+  "interaction_id": "2902fd7d383b",
+  "source_kind": "pmc",
+  "ref": "PMC12416146",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2025",
+  "first_author": "Merta H",
+  "sentence": "We also find that CLMN-depleted cells exhibit defects in local calcium dynamics at adhesion sites and that CLMN loss impacts the surface polarization of STIM1, a key calcium regulation ER factor.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -16557,6 +16752,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "9842e01da555",
+  "interaction_id": "12ca57078e56",
+  "source_kind": "pmc",
+  "ref": "PMC9105187",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Chaanine AH",
+  "sentence": "Interestingly, the phosphoproteomic data suggest that BNIP3 modulated the phosphorylation of the sodium/calcium exchanger 1 (NCX1 or SLC8A1) and the stromal interaction molecule 1 (STIM1).",
+  "sentence_verified": "true",
+  "species_context": "unknown",
   "curator_note": "",
   "supp_source": ""
  },
@@ -20446,6 +20656,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "baf1a2b850bb",
+  "interaction_id": "efba8289801c",
+  "source_kind": "pmc",
+  "ref": "PMC10685313",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Gunaratne GS",
+  "sentence": "PGRMC1, and PGRMC1[Y113F], translocate on Ca2+ store depletion through association with the coiled-coil domain of STIM1 to interact with Orai1 channels at ER-plasma membrane junctions.",
+  "sentence_verified": "true",
+  "species_context": "unknown",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "bb152755db7b",
   "interaction_id": "f94ad770b72c",
   "source_kind": "omnipath",
@@ -24012,6 +24237,21 @@ window.CAMAP.evidence = [
   "sentence": "Silencing TRPC1, STIM1, or Orai1 with the corresponding siRNA significantly reduced the Ca(2+) signaling through SOCE channels, decreased cell proliferation and migration, and reduced expression of cyclin D1, cyclin E, and/or p-Akt.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "dd24c2fa0787",
+  "interaction_id": "3412477272ab",
+  "source_kind": "intact",
+  "ref": "EBI-32719029",
+  "cited_pmid": "35384245",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Salokas et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
   "curator_note": "",
   "supp_source": ""
  },
