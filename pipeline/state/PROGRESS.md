@@ -5,9 +5,9 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 1589 done, 11770 pending, 159 skipped, 2 error.
+13520 articles in queue: 1629 done, 11730 pending, 159 skipped, 2 error.
 
-- tier 0: 1597/3801 processed
+- tier 0: 1637/3801 processed
 - tier 1: 150/3812 processed
 - tier 2: 3/5907 processed
 
@@ -1503,3 +1503,18 @@ marked skipped yet.
 
 **Next session:** read the score >= 1 articles in descending score order
 (`candidates <pmids> --strong`), then decide whether the score-0 group is skimmed by title or skipped.
+
+## 2026-11-10 — triage block 1 (top 40 of the 400 triaged tier-0 articles)
+
+23 records in `data/raw/lit_20261110_b38.jsonl`, none dropped. Map: 456 nodes, 1248 interactions,
+1761 evidence rows. The triage filter works: 23 records from 40 articles, against 4-12 per 50 in
+batches 30-33.
+
+**New**: MITF drives STIM1 transcription in melanocytes (PMID 36356899); thrombospondin-1, TSP-4 and
+COMP bind STIM1; DRAM1 binds STIM1 and tethers lysosomes to the ER; RAC1 and cortactin move ORAI1 to
+the leading edge; ORAI1 -> IQSec1 -> Arf5 for focal-adhesion turnover; Rap1A and TPC2 set ORAI1
+levels; ORMDL3 raises ORAI1 in airway muscle; P2Y6/P2Y12 -> ORAI1 in microglia (-> IL-6); ORAI1/STIM1
+-> IL-4 in TH2 cells; STIM1 -> PKG in the heart; STIM1 restrains Cav1.2 (CACNA1C); C/EBPbeta -> TRPC1
+-> GRP78 in tauopathy; CHOP lowers TRPC1.
+
+**Next session:** next block from `pipeline/state/triage/tri.txt` (score order, skip done PMIDs).

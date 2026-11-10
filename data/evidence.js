@@ -1966,6 +1966,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "13eab38982f6",
+  "interaction_id": "a056074cd427",
+  "source_kind": "pmc",
+  "ref": "PMC11495542",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Kosuru R",
+  "sentence": "Rap1A notably limits Orai1 channel expression and activity, thus acting as a rheostat by dampening endothelial Ca2+ signaling and preventing excessive NFAT activation and subsequent inflammation.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "13f54658d46b",
   "interaction_id": "15367ec703cd",
   "source_kind": "pmc",
@@ -2577,6 +2592,21 @@ window.CAMAP.evidence = [
   "sentence": "In addition, we found a reduction of calcium influx through a decrease in STIM1 protein after HSP27 was abolished.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "1a5e782cd857",
+  "interaction_id": "3cf1c8509e0a",
+  "source_kind": "pmc",
+  "ref": "PMC9544339",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Wang YH",
+  "sentence": "Stimulation of TH2 cells with anti-CD3/CD28 resulted in the production of IL-4 and IL-13 protein, which was significantly impaired in Orai1-deficient TH2 cells (fig.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -3496,6 +3526,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "231dd42ec18a",
+  "interaction_id": "38fd8ae7c6fc",
+  "source_kind": "pmc",
+  "ref": "PMC7171199",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Lopez-Guerrero AM",
+  "sentence": "ORAI1-CTTN co-precipitation was sensitive to the inhibition of the small GTPase RAC1, an upstream activator of the WRC.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "23215f4bcca4",
   "interaction_id": "74ec9975a4ff",
   "source_kind": "omnipath",
@@ -4231,6 +4276,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "2ab643e0e117",
+  "interaction_id": "71005ffafc04",
+  "source_kind": "intact",
+  "ref": "EBI-11910501",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Boldt et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "2ab6964fa375",
   "interaction_id": "fbc96dc4007a",
   "source_kind": "pubmed",
@@ -4589,6 +4649,21 @@ window.CAMAP.evidence = [
   "species_context": "unknown",
   "curator_note": "Effet de l'interaction: ARMH3 interacted with STING at the Golgi -recruit PI4KB to synthesize PI4P, which directed STING Golgi-to-endosome trafficking via PI4P-binding proteins AP-1 and GGA2. ARMH3 bridges STING and PIK4B",
   "supp_source": "interactome STING.xlsx/interactors/row 5"
+ },
+ {
+  "evidence_id": "2dfdebfc2eb1",
+  "interaction_id": "325299a88c3a",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:CALM1>RAC1",
+  "cited_pmid": "9813038",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
  },
  {
   "evidence_id": "2e0e7fd3c70b",
@@ -5461,6 +5536,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "35f77cede850",
+  "interaction_id": "f2b5e6e1c49b",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:CAMK2D>CEBPB",
+  "cited_pmid": "1314426",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "360f15e6ea9c",
   "interaction_id": "e6d5a5d69e73",
   "source_kind": "pmc",
@@ -5709,6 +5799,21 @@ window.CAMAP.evidence = [
   "doi": "",
   "year": "2020",
   "first_author": "Buljan et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "379f7ee6aa21",
+  "interaction_id": "c0ad6c152c29",
+  "source_kind": "intact",
+  "ref": "EBI-54573850",
+  "cited_pmid": "33961781",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Huttlin et al.",
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
@@ -6646,6 +6751,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "416ec77f4aff",
+  "interaction_id": "08bdbc5a2043",
+  "source_kind": "pmc",
+  "ref": "PMC8855923",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Collins HE",
+  "sentence": "Specifically, in the present study, we show that lack of STIM1 in cardiomyocytes results in a reduction in the phosphorylation of key Ca2+-dependent kinases (PKC/PKG) and phosphatases that are associated with changes in cardiac electrophysiology.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "41a87a6a0e17",
   "interaction_id": "3fef7b06386d",
   "source_kind": "pubmed",
@@ -6781,6 +6901,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "43535d43c39f",
+  "interaction_id": "636e15465ff6",
+  "source_kind": "pmc",
+  "ref": "PMC6524637",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Sukumaran P",
+  "sentence": "Furthermore, our data provided the mechanism where ER stress-induced expression of CHOP modulates TRPC1 expression, which further inhibits Ca2+ homeostasis and inhibits autophagy that increases apoptosis in human salivary cells.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "4392b48331b5",
   "interaction_id": "a045d5c21000",
   "source_kind": "intact",
@@ -6806,6 +6941,21 @@ window.CAMAP.evidence = [
   "first_author": "Lu M",
   "sentence": "The increase in intracellular Ca(2)(+) caused by thapsigargin is attenuated by 2-aminoethoxydiphenyl borate, a blocker of store-operated Ca(2)(+) entry (SOCE). Furthermore, co-immunoprecipitation experiments demonstrated a ternary complex of TRPC1-Orai1-STIM1, supporting a physical interaction between these molecules in human parathyroid.",
   "sentence_verified": "true",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "43c2cb7eb0f1",
+  "interaction_id": "c7ceb1009646",
+  "source_kind": "intact",
+  "ref": "EBI-25824192",
+  "cited_pmid": "27577074",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Péant et al.",
+  "sentence": "",
+  "sentence_verified": "",
   "species_context": "human",
   "curator_note": "",
   "supp_source": ""
@@ -7681,6 +7831,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "4cdbde9c15fe",
+  "interaction_id": "0517eab69a3d",
+  "source_kind": "intact",
+  "ref": "EBI-22422936",
+  "cited_pmid": "32296183",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Luck et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "4cf0480ceba5",
   "interaction_id": "ab9fe5cd5ab4",
   "source_kind": "pubmed",
@@ -8041,6 +8206,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "512c53921ebd",
+  "interaction_id": "fe32f442bc1d",
+  "source_kind": "intact",
+  "ref": "EBI-364216",
+  "cited_pmid": "14743216",
+  "doi": "",
+  "year": "2004",
+  "first_author": "Bouwmeester et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "513f77d6b280",
   "interaction_id": "b14d8a799884",
   "source_kind": "pmc",
@@ -8172,6 +8352,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "517326b5525f",
+  "interaction_id": "83d67df130d9",
+  "source_kind": "pmc",
+  "ref": "PMC9883051",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Tsujikawa S",
+  "sentence": "Similarly, deletion of Orai1 also strongly impaired IL-6 and TNFalpha production from primary spinal microglia stimulated with TG + PDBu to directly activate SOCE (Fig.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -10096,6 +10291,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 58"
  },
  {
+  "evidence_id": "6634b0c9ed67",
+  "interaction_id": "63759e5a228a",
+  "source_kind": "intact",
+  "ref": "EBI-21262943",
+  "cited_pmid": "30833792",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Hubel et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "663fc07fa344",
   "interaction_id": "9740c19c0c25",
   "source_kind": "pubmed",
@@ -10105,6 +10315,21 @@ window.CAMAP.evidence = [
   "year": "2021",
   "first_author": "Zhu X",
   "sentence": "In conclusion, vasopressin stimulates expression of ORAI1/STIM1, thus augmenting store-operated Ca2+ entry and osteogenic signalling.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "664d9cab6d9f",
+  "interaction_id": "1a821b861d09",
+  "source_kind": "pmc",
+  "ref": "PMC4502920",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2014",
+  "first_author": "Duquette M",
+  "sentence": "We have identified a novel interaction of the members of the TSP gene family with stromal interaction molecule 1 (STIM1).",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -10420,6 +10645,21 @@ window.CAMAP.evidence = [
   "year": "2011",
   "first_author": "Steinckwich N",
   "sentence": "Then phagosomal ROS production requires extracellular Ca(2+) entry mediated by Orai1/STIM1 and relayed by S100A8-A9 as Ca(2+) sensor.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "6bc3dc680800",
+  "interaction_id": "b6fcf03834d5",
+  "source_kind": "pmc",
+  "ref": "PMC9723939",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Tanwar J",
+  "sentence": "By performing knockdown and overexpression studies, we corroborated that MITF regulates STIM1 expression and SOCE.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -10811,6 +11051,21 @@ window.CAMAP.evidence = [
   "first_author": "",
   "sentence": "Mechanistically, the progesterone-PGR axis activates SRC, which then mediates phosphorylation of IRF3 at Y107.|Taken together, these results suggest that P4 induces PGR-dependent activation of SRC, which promotes virus-triggered activation of IRF3 as well as induction of downstream antiviral genes.In the above experiments, we noticed that SeV-induced phosphorylation of IRF3S386 but not phosphorylation of TBK1S172 (p-TBK1S172, a hallmark for TBK1 activation) was increased by P4 treatment (Fig. 4g) or decreased by knockout of PGR (Fig. 4h).",
   "sentence_verified": "true",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "6f4484ee2f0d",
+  "interaction_id": "0517eab69a3d",
+  "source_kind": "intact",
+  "ref": "EBI-22880080",
+  "cited_pmid": "32296183",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Luck et al.",
+  "sentence": "",
+  "sentence_verified": "",
   "species_context": "human",
   "curator_note": "",
   "supp_source": ""
@@ -11296,6 +11551,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "724f0ba9a11b",
+  "interaction_id": "f839839190e3",
+  "source_kind": "pmc",
+  "ref": "PMC7511862",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Ye J",
+  "sentence": "Finally, an increased CCAAT-enhancer-binding protein (C/EBPbeta) activity was observed in hTau-overexpressing cells and the hippocampus of the AD patients, while downregulating C/EBPbeta by siRNA abolished the hTau-induced TRPC1 upregulation.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "7266bcc6f66d",
   "interaction_id": "846705515120",
   "source_kind": "intact",
@@ -11727,6 +11997,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "766bd6147274",
+  "interaction_id": "c324bc656cb0",
+  "source_kind": "pmc",
+  "ref": "PMC7564716",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "D'Amore A",
+  "sentence": "Expression levels of ORAI1, a component of store-operated Ca2+ entry (SOCE), and PKC-betaII, part of the HIPPO pathway that negatively regulates YAP/TAZ activity, were reduced by TPC2 KO and RNA interference knockdown.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -12571,6 +12856,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "7f6de7a3fefc",
+  "interaction_id": "75015342e937",
+  "source_kind": "pmc",
+  "ref": "PMC9544339",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2022",
+  "first_author": "Wang YH",
+  "sentence": "By contrast, ectopic expression of STIM1 or STIM2 elevated IL-4 production in murine CD4+ T cells in vitro.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "7fadd207a737",
   "interaction_id": "e3271d570ada",
   "source_kind": "pmc",
@@ -12790,6 +13090,21 @@ window.CAMAP.evidence = [
   "year": "2022",
   "first_author": "Gu C",
   "sentence": "Our findings reveal a novel activation mechanism of Orai1 via direct interaction with NCL, which may lead to calcium homeostasis imbalance and promote the proliferation of breast cancer cells.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "81f5e642be00",
+  "interaction_id": "3cc1ba1c4e4c",
+  "source_kind": "pmc",
+  "ref": "PMC11441506",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Wang X",
+  "sentence": "Mechanistically, DRAM1 interacts with stromal interacting molecule 1 (STIM1) to tether lysosomes to the ER and perturb STIM1 function in maintaining intracellular calcium homeostasis.",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
   "curator_note": "",
@@ -14131,6 +14446,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "8d81f8bac46d",
+  "interaction_id": "86b7d693e1c3",
+  "source_kind": "pmc",
+  "ref": "PMC9883051",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Tsujikawa S",
+  "sentence": "Together, these results indicate that CRAC channels composed of Orai1 are essential for the SOCE that is activated by stimulation of P2Y6 and P2Y12 receptors in spinal microglia.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "8d891dec933f",
   "interaction_id": "eb98215d006c",
   "source_kind": "intact",
@@ -14352,6 +14682,21 @@ window.CAMAP.evidence = [
   "sentence": "Here, we identified the BAR domain superfamily member bridging integrator 2 (BIN2) as an interaction partner of STIM1 and IP3R in platelets.",
   "sentence_verified": "true",
   "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "8f4be133c723",
+  "interaction_id": "e56361de9ecc",
+  "source_kind": "pmc",
+  "ref": "PMC7159923",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "D'Souza RS",
+  "sentence": "Here, we show that Ca2+ influx via STIM1/Orai1 calcium channels, which cluster near FAs, leads to activation of the GTPase Arf5 via the Ca2+-activated GEF IQSec1, and that both IQSec1 and Arf5 activation are essential for adhesion disassembly.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -14817,6 +15162,21 @@ window.CAMAP.evidence = [
   "sentence": "Orai1/STIM1-mediated SOCE then triggers FGF23 production.",
   "sentence_verified": "true",
   "species_context": "rat",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "934933420259",
+  "interaction_id": "c0ad6c152c29",
+  "source_kind": "intact",
+  "ref": "EBI-21614520",
+  "cited_pmid": "28514442",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Huttlin et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
   "curator_note": "",
   "supp_source": ""
  },
@@ -16051,6 +16411,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "9f77478222a3",
+  "interaction_id": "ab2ae6242f9c",
+  "source_kind": "intact",
+  "ref": "EBI-25375986",
+  "cited_pmid": "31980649",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Kennedy et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "9f7b4a130ff4",
   "interaction_id": "2229ebd97d8b",
   "source_kind": "intact",
@@ -16726,6 +17101,21 @@ window.CAMAP.evidence = [
   "supp_source": "interactome STIM1 bis.xlsx/STIM1/row 46"
  },
  {
+  "evidence_id": "a565b1352b64",
+  "interaction_id": "0bc9ebf812c2",
+  "source_kind": "intact",
+  "ref": "EBI-21271805",
+  "cited_pmid": "30833792",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Hubel et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "a571523315f0",
   "interaction_id": "cf279302a1c8",
   "source_kind": "pmc",
@@ -16951,6 +17341,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "a7f158e63cd6",
+  "interaction_id": "71005ffafc04",
+  "source_kind": "intact",
+  "ref": "EBI-12451898",
+  "cited_pmid": "27173435",
+  "doi": "",
+  "year": "2016",
+  "first_author": "Boldt et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "a81de69f1dec",
   "interaction_id": "823df466635c",
   "source_kind": "pubmed",
@@ -17131,6 +17536,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "a9dcba84e9e5",
+  "interaction_id": "ace71864e5c8",
+  "source_kind": "pmc",
+  "ref": "PMC7171199",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Lopez-Guerrero AM",
+  "sentence": "RAC1-Dependent ORAI1 Translocation to the Leading Edge Supports Lamellipodia Formation and Directional Persistence",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "a9ff36d58a6c",
   "interaction_id": "4d4ea758009e",
   "source_kind": "intact",
@@ -17281,6 +17701,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "ab8d61218f74",
+  "interaction_id": "aa10e4d9523a",
+  "source_kind": "pmc",
+  "ref": "PMC11441506",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2024",
+  "first_author": "Wang X",
+  "sentence": "Much of the detrimental effects of excess DRAM1 could be mitigated by the overexpression of STIM1.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "abb8d3287630",
   "interaction_id": "7b4693c768f2",
   "source_kind": "intact",
@@ -17397,6 +17832,21 @@ window.CAMAP.evidence = [
   "sentence": "ORAI3 but not ORAI1 silencing significantly reduced hypoxia-induced increases in EGFR phosphorylation, although ORAI1 silencing was close to significance (p value of 0.0546) (Figure 4C).",
   "sentence_verified": "true",
   "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "ace345d65da6",
+  "interaction_id": "0bc9ebf812c2",
+  "source_kind": "intact",
+  "ref": "EBI-21262943",
+  "cited_pmid": "30833792",
+  "doi": "",
+  "year": "2019",
+  "first_author": "Hubel et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
   "curator_note": "",
   "supp_source": ""
  },
@@ -17761,6 +18211,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "b036e3f0f7d7",
+  "interaction_id": "490321b1518d",
+  "source_kind": "pmc",
+  "ref": "PMC7511862",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "Ye J",
+  "sentence": "Consistent with the in vitro results, overexpressing TRPC1 in mouse hippocampi also remarkably increased the levels of GRP78 and p-PERK (Thr980) with minor effect on IRE1 and ATF6 (Figure 2h,i).",
+  "sentence_verified": "true",
+  "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "b04ad3fd53de",
   "interaction_id": "2d5ab0fed0fc",
   "source_kind": "intact",
@@ -17787,6 +18252,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "b0c5e424e6d6",
+  "interaction_id": "9a165845426f",
+  "source_kind": "pmc",
+  "ref": "PMC9883051",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2023",
+  "first_author": "Tsujikawa S",
+  "sentence": "Together, these results indicate that CRAC channels composed of Orai1 are essential for the SOCE that is activated by stimulation of P2Y6 and P2Y12 receptors in spinal microglia.",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
@@ -19036,6 +19516,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "bc1407f11cc9",
+  "interaction_id": "db969130628d",
+  "source_kind": "signor",
+  "ref": "SIGNOR-250617",
+  "cited_pmid": "1314426",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "These studies implicate Ser276 of CIEBPP as the major in vim phosphorylation site for CaMKII.  | Phosphorylation of serine at position 276 within the leucine zipper of C/EBP beta appeared to confer calcium-regulated transcriptional stimulation of a promoter that contained binding sites for C/EBP beta.",
+  "sentence_verified": "unverifiable",
+  "species_context": "other",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "bc663c438718",
   "interaction_id": "d9aa1f89c0ec",
   "source_kind": "pmc",
@@ -19392,6 +19887,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "bf65f9a5837b",
+  "interaction_id": "1d2b5b611357",
+  "source_kind": "pmc",
+  "ref": "PMC4502920",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2014",
+  "first_author": "Duquette M",
+  "sentence": "We have also found that STIM1 co-immunoprecipitates with TSP-4 and cartilage oligomeric matrix protein (COMP), and that a recombinant version of the N-terminal domain of STIM1 binds to the signature domain of TSP-1 and COMP.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -20206,6 +20716,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "c756f861e817",
+  "interaction_id": "e344acba1c69",
+  "source_kind": "pmc",
+  "ref": "PMC4502920",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2014",
+  "first_author": "Duquette M",
+  "sentence": "We have also found that STIM1 co-immunoprecipitates with TSP-4 and cartilage oligomeric matrix protein (COMP), and that a recombinant version of the N-terminal domain of STIM1 binds to the signature domain of TSP-1 and COMP.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "c75d93f4d13f",
   "interaction_id": "45bfb9c9aee6",
   "source_kind": "pubmed",
@@ -20611,6 +21136,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "cb87aa121c43",
+  "interaction_id": "878b110fd48e",
+  "source_kind": "pmc",
+  "ref": "PMC7159923",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2020",
+  "first_author": "D'Souza RS",
+  "sentence": "Here, we show that Ca2+ influx via STIM1/Orai1 calcium channels, which cluster near FAs, leads to activation of the GTPase Arf5 via the Ca2+-activated GEF IQSec1, and that both IQSec1 and Arf5 activation are essential for adhesion disassembly.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "cbb5bb6aea13",
   "interaction_id": "a8c09a15dcc7",
   "source_kind": "intact",
@@ -20787,6 +21327,36 @@ window.CAMAP.evidence = [
   "sentence": "Ex vivo and in vitro studies revealed that TRPC1 serves a necessary and sufficient mediator to suppress PTH secretion from parathyroid glands (PTGs) downstream of CaSR in response to high extracellular Ca2+ concentration.",
   "sentence_verified": "true",
   "species_context": "mouse",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "cd30cabe3ad1",
+  "interaction_id": "1a91b995f5ad",
+  "source_kind": "omnipath",
+  "ref": "OmniPath:CAMK2A>CEBPB",
+  "cited_pmid": "1314426",
+  "doi": "",
+  "year": "",
+  "first_author": "",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "cd395ae44f45",
+  "interaction_id": "cd504e3dab01",
+  "source_kind": "pmc",
+  "ref": "PMC6133163",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2018",
+  "first_author": "Pascual-Caro C",
+  "sentence": "The stable knocking-down of CACNA1C transcripts restored mitochondrial function, increased mitochondrial Ca2+ levels, and dropped senescence to basal levels, demonstrating the essential role of the upregulation of voltage-operated Ca2+ entry through Cav1.2 channels in STIM1-deficient SH-SY5Y cell death.",
+  "sentence_verified": "true",
+  "species_context": "in_vitro_human_cells",
   "curator_note": "",
   "supp_source": ""
  },
@@ -22966,6 +23536,21 @@ window.CAMAP.evidence = [
   "supp_source": ""
  },
  {
+  "evidence_id": "e402793dc99a",
+  "interaction_id": "0517eab69a3d",
+  "source_kind": "intact",
+  "ref": "EBI-24341901",
+  "cited_pmid": "32296183",
+  "doi": "",
+  "year": "2017",
+  "first_author": "Luck et al.",
+  "sentence": "",
+  "sentence_verified": "",
+  "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
   "evidence_id": "e412013d6da3",
   "interaction_id": "943ce1e4ea64",
   "source_kind": "signor",
@@ -25047,6 +25632,21 @@ window.CAMAP.evidence = [
   "sentence": "",
   "sentence_verified": "",
   "species_context": "human",
+  "curator_note": "",
+  "supp_source": ""
+ },
+ {
+  "evidence_id": "f86ff8240337",
+  "interaction_id": "53bc3556b2be",
+  "source_kind": "pmc",
+  "ref": "PMC8119187",
+  "cited_pmid": "",
+  "doi": "",
+  "year": "2021",
+  "first_author": "Pham AK",
+  "sentence": "These studies demonstrated that ORMDL3 expression in ASM derived from hORMDL3Myh11eGFP-cre mice had significantly increased levels of the Orai1 cell surface Ca2+ channel, which mediates Ca2+ influx into the cytoplasm (P < 0.05) (Figure 7A).",
+  "sentence_verified": "true",
+  "species_context": "mouse",
   "curator_note": "",
   "supp_source": ""
  },
