@@ -1,0 +1,20 @@
+{"pmid": "22298426", "kept": 7, "rejected": 0, "seconds": 51.3, "n_sentences": 40, "prompt_tokens": 3111, "output_tokens": 1745}
+{"pmid": "31793167", "kept": 0, "rejected": 0, "seconds": 29.7, "n_sentences": 7, "prompt_tokens": 1766, "output_tokens": 6}
+{"pmid": "30088035", "kept": 3, "rejected": 0, "seconds": 108.0, "n_sentences": 40, "prompt_tokens": 3425, "output_tokens": 3631}
+{"pmid": "37478155", "kept": 0, "rejected": 0, "seconds": 30.8, "n_sentences": 16, "prompt_tokens": 2140, "output_tokens": 6}
+{"pmid": "32627185", "kept": 6, "rejected": 0, "seconds": 46.7, "n_sentences": 40, "prompt_tokens": 3411, "output_tokens": 905}
+{"pmid": "40204782", "kept": 1, "rejected": 1, "seconds": 39.7, "n_sentences": 26, "prompt_tokens": 2881, "output_tokens": 398}
+{"pmid": "28919480", "kept": 1, "rejected": 0, "seconds": 34.1, "n_sentences": 5, "prompt_tokens": 1211, "output_tokens": 185}
+{"pmid": "20705915", "kept": 0, "rejected": 0, "seconds": 29.6, "n_sentences": 3, "prompt_tokens": 1104, "output_tokens": 6}
+{"pmid": "38540713", "kept": 3, "rejected": 0, "seconds": 41.4, "n_sentences": 24, "prompt_tokens": 2306, "output_tokens": 564}
+{"pmid": "27826057", "kept": 0, "rejected": 0, "seconds": 30.6, "n_sentences": 2, "prompt_tokens": 1327, "output_tokens": 6}
+{"pmid": "32483447", "kept": 3, "rejected": 2, "seconds": 45.5, "n_sentences": 9, "prompt_tokens": 1751, "output_tokens": 877}
+{"pmid": "24845346", "kept": 5, "rejected": 0, "seconds": 46.9, "n_sentences": 40, "prompt_tokens": 3183, "output_tokens": 832}
+{"pmid": "40954205", "kept": 0, "rejected": 0, "seconds": 31.7, "n_sentences": 10, "prompt_tokens": 1718, "output_tokens": 6}
+{"pmid": "35147077", "kept": 0, "rejected": 0, "seconds": 355.6, "error": "JSONDecodeError('Unterminated string starting at: line 12 column 24 (char 382)')"}
+{"pmid": "41710751", "kept": 0, "rejected": 0, "seconds": 21.5, "n_sentences": 6, "prompt_tokens": 1756, "output_tokens": 6}
+{"pmid": "38550530", "kept": 0, "rejected": 0, "seconds": 3.4, "n_sentences": 7, "prompt_tokens": 1933, "output_tokens": 6}
+{"pmid": "35021309", "kept": 3, "rejected": 0, "seconds": 20.9, "n_sentences": 4, "prompt_tokens": 1448, "output_tokens": 844}
+{"pmid": "29717981", "kept": 1, "rejected": 1, "seconds": 15.9, "n_sentences": 5, "prompt_tokens": 1514, "output_tokens": 577}
+{"pmid": "28220825", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "34149438", "kept": 0, "rejected": 0, "seconds": 2.6, "n_sentences": 2, "prompt_tokens": 1672, "output_tokens": 6}

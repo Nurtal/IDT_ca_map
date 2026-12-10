@@ -1,0 +1,1647 @@
+{"pmid": "27189372", "kept": 0, "rejected": 0, "seconds": 35.3, "n_sentences": 8, "prompt_tokens": 2004, "output_tokens": 1419}
+{"pmid": "35839071", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "34288827", "kept": 0, "rejected": 0, "seconds": 13.4, "n_sentences": 3, "prompt_tokens": 1414, "output_tokens": 610}
+{"pmid": "36513635", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "36090090", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "35001887", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "37959410", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "35529857", "kept": 0, "rejected": 0, "seconds": 9.4, "n_sentences": 1, "prompt_tokens": 1465, "output_tokens": 368}
+{"pmid": "39859365", "kept": 0, "rejected": 0, "seconds": 14.9, "n_sentences": 1, "prompt_tokens": 1317, "output_tokens": 674}
+{"pmid": "41605875", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "35877578", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "41840107", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "33824316", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "31181116", "kept": 0, "rejected": 0, "seconds": 28.0, "n_sentences": 3, "prompt_tokens": 1482, "output_tokens": 1347}
+{"pmid": "18225953", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "28928438", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "32392822", "kept": 0, "rejected": 0, "seconds": 22.9, "n_sentences": 2, "prompt_tokens": 1630, "output_tokens": 1088}
+{"pmid": "21343359", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "26445441", "kept": 1, "rejected": 0, "seconds": 32.3, "n_sentences": 4, "prompt_tokens": 1285, "output_tokens": 1541}
+{"pmid": "19887627", "kept": 1, "rejected": 0, "seconds": 38.5, "n_sentences": 5, "prompt_tokens": 1067, "output_tokens": 1796}
+{"pmid": "41172596", "kept": 6, "rejected": 0, "seconds": 79.3, "n_sentences": 6, "prompt_tokens": 1327, "output_tokens": 4302}
+{"pmid": "28978262", "kept": 2, "rejected": 0, "seconds": 40.0, "n_sentences": 5, "prompt_tokens": 1129, "output_tokens": 1985}
+{"pmid": "30659848", "kept": 0, "rejected": 0, "seconds": 17.0, "n_sentences": 2, "prompt_tokens": 1085, "output_tokens": 749}
+{"pmid": "12766172", "kept": 1, "rejected": 0, "seconds": 73.6, "n_sentences": 8, "prompt_tokens": 1359, "output_tokens": 3612}
+{"pmid": "39601147", "kept": 1, "rejected": 0, "seconds": 36.5, "n_sentences": 1, "prompt_tokens": 1332, "output_tokens": 1650}
+{"pmid": "38062782", "kept": 1, "rejected": 0, "seconds": 20.6, "n_sentences": 1, "prompt_tokens": 1066, "output_tokens": 904}
+{"pmid": "42685564", "kept": 0, "rejected": 0, "seconds": 35.7, "n_sentences": 1, "prompt_tokens": 1381, "output_tokens": 1645}
+{"pmid": "39978573", "kept": 0, "rejected": 0, "seconds": 20.1, "n_sentences": 3, "prompt_tokens": 1348, "output_tokens": 958}
+{"pmid": "33086068", "kept": 1, "rejected": 0, "seconds": 52.5, "n_sentences": 2, "prompt_tokens": 974, "output_tokens": 2484}
+{"pmid": "42521040", "kept": 0, "rejected": 0, "seconds": 18.1, "n_sentences": 1, "prompt_tokens": 1064, "output_tokens": 855}
+{"pmid": "33864571", "kept": 1, "rejected": 0, "seconds": 53.2, "n_sentences": 2, "prompt_tokens": 1385, "output_tokens": 2479}
+{"pmid": "42028393", "kept": 0, "rejected": 0, "seconds": 17.4, "n_sentences": 3, "prompt_tokens": 1126, "output_tokens": 784}
+{"pmid": "20801505", "kept": 0, "rejected": 0, "seconds": 26.9, "n_sentences": 7, "prompt_tokens": 1255, "output_tokens": 1260}
+{"pmid": "15878845", "kept": 2, "rejected": 0, "seconds": 40.3, "n_sentences": 4, "prompt_tokens": 1111, "output_tokens": 1929}
+{"pmid": "14505576", "kept": 0, "rejected": 0, "seconds": 26.7, "n_sentences": 4, "prompt_tokens": 1012, "output_tokens": 1243}
+{"pmid": "41218499", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "41704299", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "37554263", "kept": 0, "rejected": 0, "seconds": 41.1, "n_sentences": 33, "prompt_tokens": 3022, "output_tokens": 1792}
+{"pmid": "42157202", "kept": 0, "rejected": 0, "seconds": 35.5, "n_sentences": 3, "prompt_tokens": 1551, "output_tokens": 1591}
+{"pmid": "42043227", "kept": 0, "rejected": 0, "seconds": 34.8, "n_sentences": 4, "prompt_tokens": 1286, "output_tokens": 1589}
+{"pmid": "37714480", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40844200", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "42410595", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "31493399", "kept": 1, "rejected": 0, "seconds": 30.9, "n_sentences": 3, "prompt_tokens": 1407, "output_tokens": 1364}
+{"pmid": "36804912", "kept": 0, "rejected": 0, "seconds": 22.2, "n_sentences": 1, "prompt_tokens": 749, "output_tokens": 1076}
+{"pmid": "41826727", "kept": 0, "rejected": 0, "seconds": 40.6, "n_sentences": 2, "prompt_tokens": 1020, "output_tokens": 1788}
+{"pmid": "11983166", "kept": 2, "rejected": 0, "seconds": 53.8, "n_sentences": 5, "prompt_tokens": 1138, "output_tokens": 2458}
+{"pmid": "10377243", "kept": 0, "rejected": 0, "seconds": 25.7, "n_sentences": 2, "prompt_tokens": 1249, "output_tokens": 1115}
+{"pmid": "34931127", "kept": 1, "rejected": 0, "seconds": 51.0, "n_sentences": 5, "prompt_tokens": 1707, "output_tokens": 2285}
+{"pmid": "18215135", "kept": 2, "rejected": 0, "seconds": 48.7, "n_sentences": 2, "prompt_tokens": 1167, "output_tokens": 2231}
+{"pmid": "28759028", "kept": 1, "rejected": 0, "seconds": 64.7, "n_sentences": 20, "prompt_tokens": 2318, "output_tokens": 2889}
+{"pmid": "26893169", "kept": 0, "rejected": 0, "seconds": 90.7, "n_sentences": 48, "prompt_tokens": 3285, "output_tokens": 3961}
+{"pmid": "40086872", "kept": 2, "rejected": 0, "seconds": 82.6, "n_sentences": 8, "prompt_tokens": 1754, "output_tokens": 3703}
+{"pmid": "38307626", "kept": 1, "rejected": 0, "seconds": 95.9, "n_sentences": 40, "prompt_tokens": 3200, "output_tokens": 4239}
+{"pmid": "39505144", "kept": 0, "rejected": 0, "seconds": 28.3, "n_sentences": 1, "prompt_tokens": 1218, "output_tokens": 1210}
+{"pmid": "15920022", "kept": 0, "rejected": 0, "seconds": 68.5, "n_sentences": 4, "prompt_tokens": 1278, "output_tokens": 3125}
+{"pmid": "29347889", "kept": 1, "rejected": 0, "seconds": 60.4, "n_sentences": 5, "prompt_tokens": 1085, "output_tokens": 2532}
+{"pmid": "38009491", "kept": 3, "rejected": 0, "seconds": 136.0, "n_sentences": 37, "prompt_tokens": 3929, "output_tokens": 5946}
+{"pmid": "42112904", "kept": 0, "rejected": 2, "seconds": 68.9, "n_sentences": 4, "prompt_tokens": 1448, "output_tokens": 3100}
+{"pmid": "29298342", "kept": 0, "rejected": 0, "seconds": 53.2, "n_sentences": 42, "prompt_tokens": 3675, "output_tokens": 2172}
+{"pmid": "35121178", "kept": 2, "rejected": 0, "seconds": 35.5, "n_sentences": 1, "prompt_tokens": 934, "output_tokens": 1525}
+{"pmid": "39013225", "kept": 0, "rejected": 0, "seconds": 24.3, "n_sentences": 1, "prompt_tokens": 1013, "output_tokens": 1046}
+{"pmid": "35322803", "kept": 0, "rejected": 0, "seconds": 58.2, "n_sentences": 18, "prompt_tokens": 2377, "output_tokens": 2566}
+{"pmid": "37193698", "kept": 0, "rejected": 0, "seconds": 62.7, "n_sentences": 40, "prompt_tokens": 3654, "output_tokens": 2581}
+{"pmid": "42074107", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "22948152", "kept": 1, "rejected": 0, "seconds": 44.8, "n_sentences": 2, "prompt_tokens": 1211, "output_tokens": 1866}
+{"pmid": "30347942", "kept": 0, "rejected": 0, "seconds": 32.7, "n_sentences": 11, "prompt_tokens": 2025, "output_tokens": 1450}
+{"pmid": "42750211", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "42196298", "kept": 0, "rejected": 0, "seconds": 20.6, "n_sentences": 1, "prompt_tokens": 1047, "output_tokens": 808}
+{"pmid": "41631347", "kept": 0, "rejected": 0, "seconds": 14.1, "n_sentences": 1, "prompt_tokens": 1090, "output_tokens": 575}
+{"pmid": "15654973", "kept": 1, "rejected": 0, "seconds": 45.5, "n_sentences": 3, "prompt_tokens": 1182, "output_tokens": 1872}
+{"pmid": "40193045", "kept": 2, "rejected": 0, "seconds": 52.4, "n_sentences": 5, "prompt_tokens": 1123, "output_tokens": 2178}
+{"pmid": "32283527", "kept": 1, "rejected": 0, "seconds": 82.4, "n_sentences": 10, "prompt_tokens": 1760, "output_tokens": 3477}
+{"pmid": "42662367", "kept": 0, "rejected": 0, "seconds": 12.4, "n_sentences": 1, "prompt_tokens": 1068, "output_tokens": 502}
+{"pmid": "41529337", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "28186168", "kept": 5, "rejected": 0, "seconds": 147.5, "n_sentences": 48, "prompt_tokens": 3370, "output_tokens": 6863}
+{"pmid": "36606611", "kept": 0, "rejected": 0, "seconds": 40.3, "n_sentences": 11, "prompt_tokens": 1984, "output_tokens": 1778}
+{"pmid": "20818184", "kept": 1, "rejected": 0, "seconds": 32.4, "n_sentences": 2, "prompt_tokens": 1142, "output_tokens": 1281}
+{"pmid": "35877778", "kept": 6, "rejected": 0, "seconds": 162.1, "n_sentences": 32, "prompt_tokens": 2679, "output_tokens": 7553}
+{"pmid": "33191912", "kept": 0, "rejected": 0, "seconds": 21.8, "n_sentences": 10, "prompt_tokens": 1802, "output_tokens": 910}
+{"pmid": "37786436", "kept": 3, "rejected": 0, "seconds": 115.8, "n_sentences": 22, "prompt_tokens": 2609, "output_tokens": 5313}
+{"pmid": "36514984", "kept": 0, "rejected": 0, "seconds": 96.3, "n_sentences": 42, "prompt_tokens": 2947, "output_tokens": 4163}
+{"pmid": "28827286", "kept": 0, "rejected": 0, "seconds": 13.6, "n_sentences": 1, "prompt_tokens": 1068, "output_tokens": 507}
+{"pmid": "32896813", "kept": 0, "rejected": 0, "seconds": 18.3, "n_sentences": 8, "prompt_tokens": 1362, "output_tokens": 800}
+{"pmid": "18484746", "kept": 2, "rejected": 0, "seconds": 32.9, "n_sentences": 3, "prompt_tokens": 948, "output_tokens": 1461}
+{"pmid": "26817842", "kept": 2, "rejected": 0, "seconds": 53.6, "n_sentences": 3, "prompt_tokens": 1045, "output_tokens": 2338}
+{"pmid": "26745455", "kept": 3, "rejected": 0, "seconds": 85.6, "n_sentences": 9, "prompt_tokens": 1823, "output_tokens": 3703}
+{"pmid": "27428429", "kept": 0, "rejected": 0, "seconds": 36.4, "n_sentences": 8, "prompt_tokens": 1728, "output_tokens": 1551}
+{"pmid": "35506586", "kept": 1, "rejected": 0, "seconds": 28.8, "n_sentences": 1, "prompt_tokens": 1083, "output_tokens": 1191}
+{"pmid": "32929002", "kept": 1, "rejected": 0, "seconds": 41.3, "n_sentences": 5, "prompt_tokens": 1239, "output_tokens": 1603}
+{"pmid": "21061435", "kept": 0, "rejected": 0, "seconds": 15.8, "n_sentences": 4, "prompt_tokens": 1120, "output_tokens": 665}
+{"pmid": "36620209", "kept": 1, "rejected": 0, "seconds": 51.4, "n_sentences": 40, "prompt_tokens": 3132, "output_tokens": 2067}
+{"pmid": "24321771", "kept": 0, "rejected": 0, "seconds": 17.7, "n_sentences": 6, "prompt_tokens": 1272, "output_tokens": 725}
+{"pmid": "27393042", "kept": 2, "rejected": 0, "seconds": 41.2, "n_sentences": 9, "prompt_tokens": 1440, "output_tokens": 1752}
+{"pmid": "26236206", "kept": 0, "rejected": 0, "seconds": 66.7, "n_sentences": 40, "prompt_tokens": 3553, "output_tokens": 2802}
+{"pmid": "11336651", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "30728498", "kept": 0, "rejected": 0, "seconds": 52.6, "n_sentences": 9, "prompt_tokens": 2114, "output_tokens": 2311}
+{"pmid": "42191733", "kept": 0, "rejected": 0, "seconds": 21.3, "n_sentences": 1, "prompt_tokens": 985, "output_tokens": 937}
+{"pmid": "38260344", "kept": 0, "rejected": 0, "seconds": 34.4, "n_sentences": 2, "prompt_tokens": 1497, "output_tokens": 1405}
+{"pmid": "31539404", "kept": 4, "rejected": 0, "seconds": 170.0, "n_sentences": 42, "prompt_tokens": 3359, "output_tokens": 7457}
+{"pmid": "40947651", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "38709246", "kept": 0, "rejected": 0, "seconds": 9.2, "n_sentences": 2, "prompt_tokens": 1058, "output_tokens": 308}
+{"pmid": "38228027", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "28724541", "kept": 0, "rejected": 0, "seconds": 25.2, "n_sentences": 7, "prompt_tokens": 1237, "output_tokens": 1077}
+{"pmid": "41363777", "kept": 0, "rejected": 0, "seconds": 12.2, "n_sentences": 1, "prompt_tokens": 1017, "output_tokens": 440}
+{"pmid": "39986274", "kept": 0, "rejected": 0, "seconds": 21.1, "n_sentences": 3, "prompt_tokens": 1053, "output_tokens": 788}
+{"pmid": "41025594", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40534273", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "28479254", "kept": 0, "rejected": 0, "seconds": 19.1, "n_sentences": 7, "prompt_tokens": 1216, "output_tokens": 832}
+{"pmid": "24954132", "kept": 1, "rejected": 0, "seconds": 21.4, "n_sentences": 1, "prompt_tokens": 850, "output_tokens": 808}
+{"pmid": "18327260", "kept": 0, "rejected": 0, "seconds": 24.2, "n_sentences": 5, "prompt_tokens": 1043, "output_tokens": 1051}
+{"pmid": "34173958", "kept": 0, "rejected": 0, "seconds": 13.4, "n_sentences": 4, "prompt_tokens": 1138, "output_tokens": 524}
+{"pmid": "24022404", "kept": 2, "rejected": 0, "seconds": 68.4, "n_sentences": 9, "prompt_tokens": 1498, "output_tokens": 2894}
+{"pmid": "41368326", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40344208", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "33115500", "kept": 4, "rejected": 0, "seconds": 116.3, "n_sentences": 20, "prompt_tokens": 2314, "output_tokens": 5289}
+{"pmid": "40401399", "kept": 0, "rejected": 0, "seconds": 15.1, "n_sentences": 1, "prompt_tokens": 1052, "output_tokens": 601}
+{"pmid": "42576991", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "30003689", "kept": 1, "rejected": 0, "seconds": 38.1, "n_sentences": 1, "prompt_tokens": 1236, "output_tokens": 1588}
+{"pmid": "30967512", "kept": 0, "rejected": 0, "seconds": 26.6, "n_sentences": 7, "prompt_tokens": 1209, "output_tokens": 1077}
+{"pmid": "35045565", "kept": 0, "rejected": 0, "seconds": 78.9, "n_sentences": 21, "prompt_tokens": 2296, "output_tokens": 3389}
+{"pmid": "41189670", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "24472175", "kept": 1, "rejected": 0, "seconds": 52.2, "n_sentences": 7, "prompt_tokens": 1167, "output_tokens": 2081}
+{"pmid": "19433064", "kept": 0, "rejected": 0, "seconds": 36.4, "n_sentences": 7, "prompt_tokens": 1367, "output_tokens": 1600}
+{"pmid": "33359601", "kept": 0, "rejected": 0, "seconds": 18.8, "n_sentences": 3, "prompt_tokens": 1229, "output_tokens": 754}
+{"pmid": "28273161", "kept": 0, "rejected": 0, "seconds": 51.5, "n_sentences": 13, "prompt_tokens": 2066, "output_tokens": 2361}
+{"pmid": "10766822", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "35887266", "kept": 8, "rejected": 0, "seconds": 123.1, "n_sentences": 50, "prompt_tokens": 3624, "output_tokens": 5630}
+{"pmid": "16529812", "kept": 0, "rejected": 0, "seconds": 30.4, "n_sentences": 4, "prompt_tokens": 1301, "output_tokens": 1243}
+{"pmid": "22842488", "kept": 0, "rejected": 0, "seconds": 27.7, "n_sentences": 12, "prompt_tokens": 1700, "output_tokens": 1192}
+{"pmid": "35280696", "kept": 0, "rejected": 0, "seconds": 83.9, "n_sentences": 41, "prompt_tokens": 3192, "output_tokens": 3502}
+{"pmid": "40993450", "kept": 0, "rejected": 0, "seconds": 17.1, "n_sentences": 2, "prompt_tokens": 1060, "output_tokens": 690}
+{"pmid": "22904194", "kept": 0, "rejected": 0, "seconds": 15.6, "n_sentences": 4, "prompt_tokens": 1155, "output_tokens": 612}
+{"pmid": "40107132", "kept": 0, "rejected": 0, "seconds": 21.5, "n_sentences": 3, "prompt_tokens": 1042, "output_tokens": 900}
+{"pmid": "21217057", "kept": 0, "rejected": 0, "seconds": 19.2, "n_sentences": 3, "prompt_tokens": 1122, "output_tokens": 761}
+{"pmid": "29024298", "kept": 2, "rejected": 0, "seconds": 38.4, "n_sentences": 1, "prompt_tokens": 948, "output_tokens": 1574}
+{"pmid": "34620163", "kept": 0, "rejected": 0, "seconds": 58.7, "n_sentences": 16, "prompt_tokens": 2281, "output_tokens": 2566}
+{"pmid": "25483577", "kept": 0, "rejected": 0, "seconds": 15.8, "n_sentences": 1, "prompt_tokens": 934, "output_tokens": 635}
+{"pmid": "38709251", "kept": 0, "rejected": 0, "seconds": 19.4, "n_sentences": 5, "prompt_tokens": 1256, "output_tokens": 814}
+{"pmid": "17046820", "kept": 0, "rejected": 0, "seconds": 23.2, "n_sentences": 4, "prompt_tokens": 1216, "output_tokens": 972}
+{"pmid": "18289524", "kept": 0, "rejected": 0, "seconds": 25.2, "n_sentences": 3, "prompt_tokens": 1218, "output_tokens": 1076}
+{"pmid": "21901608", "kept": 2, "rejected": 0, "seconds": 32.4, "n_sentences": 2, "prompt_tokens": 1060, "output_tokens": 1308}
+{"pmid": "21170271", "kept": 1, "rejected": 0, "seconds": 89.6, "n_sentences": 33, "prompt_tokens": 2622, "output_tokens": 3950}
+{"pmid": "36572679", "kept": 0, "rejected": 0, "seconds": 52.8, "n_sentences": 13, "prompt_tokens": 2083, "output_tokens": 2190}
+{"pmid": "32508804", "kept": 0, "rejected": 0, "seconds": 19.5, "n_sentences": 1, "prompt_tokens": 1482, "output_tokens": 744}
+{"pmid": "42581031", "kept": 2, "rejected": 0, "seconds": 57.9, "n_sentences": 7, "prompt_tokens": 1386, "output_tokens": 2592}
+{"pmid": "33767434", "kept": 0, "rejected": 0, "seconds": 21.8, "n_sentences": 4, "prompt_tokens": 1503, "output_tokens": 912}
+{"pmid": "31166814", "kept": 0, "rejected": 0, "seconds": 23.1, "n_sentences": 3, "prompt_tokens": 1193, "output_tokens": 1012}
+{"pmid": "19019825", "kept": 0, "rejected": 0, "seconds": 16.5, "n_sentences": 3, "prompt_tokens": 1078, "output_tokens": 656}
+{"pmid": "20048759", "kept": 0, "rejected": 0, "seconds": 22.9, "n_sentences": 3, "prompt_tokens": 1004, "output_tokens": 853}
+{"pmid": "27572320", "kept": 0, "rejected": 0, "seconds": 40.2, "n_sentences": 38, "prompt_tokens": 3104, "output_tokens": 1657}
+{"pmid": "35973990", "kept": 5, "rejected": 0, "seconds": 154.7, "n_sentences": 50, "prompt_tokens": 3347, "output_tokens": 6900}
+{"pmid": "28263185", "kept": 1, "rejected": 0, "seconds": 49.7, "n_sentences": 3, "prompt_tokens": 1130, "output_tokens": 2055}
+{"pmid": "21530328", "kept": 0, "rejected": 0, "seconds": 14.9, "n_sentences": 2, "prompt_tokens": 942, "output_tokens": 626}
+{"pmid": "26956485", "kept": 0, "rejected": 0, "seconds": 24.6, "n_sentences": 3, "prompt_tokens": 1039, "output_tokens": 1047}
+{"pmid": "33201170", "kept": 1, "rejected": 0, "seconds": 65.5, "n_sentences": 37, "prompt_tokens": 3208, "output_tokens": 2743}
+{"pmid": "36755096", "kept": 2, "rejected": 0, "seconds": 59.7, "n_sentences": 3, "prompt_tokens": 1775, "output_tokens": 2557}
+{"pmid": "16987424", "kept": 0, "rejected": 0, "seconds": 34.3, "n_sentences": 40, "prompt_tokens": 3201, "output_tokens": 1253}
+{"pmid": "36372274", "kept": 0, "rejected": 0, "seconds": 43.1, "n_sentences": 5, "prompt_tokens": 1259, "output_tokens": 1893}
+{"pmid": "36936901", "kept": 1, "rejected": 0, "seconds": 85.1, "n_sentences": 4, "prompt_tokens": 1562, "output_tokens": 3482}
+{"pmid": "32474700", "kept": 0, "rejected": 0, "seconds": 161.3, "n_sentences": 13, "prompt_tokens": 2322, "output_tokens": 6928}
+{"pmid": "35395520", "kept": 0, "rejected": 0, "seconds": 9.7, "n_sentences": 2, "prompt_tokens": 846, "output_tokens": 349}
+{"pmid": "33202881", "kept": 0, "rejected": 0, "seconds": 97.8, "n_sentences": 20, "prompt_tokens": 2352, "output_tokens": 4312}
+{"pmid": "37720090", "kept": 1, "rejected": 0, "seconds": 74.6, "n_sentences": 28, "prompt_tokens": 2683, "output_tokens": 3131}
+{"pmid": "37735446", "kept": 3, "rejected": 0, "seconds": 107.3, "n_sentences": 25, "prompt_tokens": 2722, "output_tokens": 4726}
+{"pmid": "40966085", "kept": 0, "rejected": 0, "seconds": 11.6, "n_sentences": 3, "prompt_tokens": 977, "output_tokens": 463}
+{"pmid": "33072095", "kept": 1, "rejected": 0, "seconds": 84.8, "n_sentences": 7, "prompt_tokens": 1700, "output_tokens": 3575}
+{"pmid": "31941397", "kept": 3, "rejected": 0, "seconds": 111.3, "n_sentences": 20, "prompt_tokens": 2238, "output_tokens": 4876}
+{"pmid": "25540197", "kept": 1, "rejected": 0, "seconds": 56.7, "n_sentences": 2, "prompt_tokens": 1200, "output_tokens": 2411}
+{"pmid": "25815785", "kept": 3, "rejected": 0, "seconds": 84.1, "n_sentences": 50, "prompt_tokens": 3515, "output_tokens": 3601}
+{"pmid": "39877286", "kept": 0, "rejected": 0, "seconds": 93.6, "n_sentences": 40, "prompt_tokens": 2935, "output_tokens": 3940}
+{"pmid": "25888318", "kept": 2, "rejected": 0, "seconds": 43.4, "n_sentences": 3, "prompt_tokens": 1557, "output_tokens": 1790}
+{"pmid": "29163766", "kept": 3, "rejected": 0, "seconds": 109.4, "n_sentences": 35, "prompt_tokens": 3449, "output_tokens": 4967}
+{"pmid": "2077019", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "25044118", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "25804362", "kept": 0, "rejected": 0, "seconds": 8.9, "n_sentences": 2, "prompt_tokens": 1102, "output_tokens": 289}
+{"pmid": "40568493", "kept": 0, "rejected": 0, "seconds": 19.4, "n_sentences": 3, "prompt_tokens": 1210, "output_tokens": 790}
+{"pmid": "31866997", "kept": 0, "rejected": 0, "seconds": 61.2, "n_sentences": 35, "prompt_tokens": 2973, "output_tokens": 2677}
+{"pmid": "19395668", "kept": 0, "rejected": 0, "seconds": 23.4, "n_sentences": 4, "prompt_tokens": 1593, "output_tokens": 946}
+{"pmid": "39677810", "kept": 0, "rejected": 0, "seconds": 75.0, "n_sentences": 9, "prompt_tokens": 1682, "output_tokens": 3177}
+{"pmid": "35712074", "kept": 1, "rejected": 0, "seconds": 111.6, "n_sentences": 35, "prompt_tokens": 3108, "output_tokens": 4709}
+{"pmid": "39589791", "kept": 0, "rejected": 0, "seconds": 97.4, "n_sentences": 41, "prompt_tokens": 3015, "output_tokens": 3892}
+{"pmid": "32116663", "kept": 0, "rejected": 0, "seconds": 28.0, "n_sentences": 7, "prompt_tokens": 1677, "output_tokens": 1197}
+{"pmid": "16905188", "kept": 1, "rejected": 0, "seconds": 31.1, "n_sentences": 2, "prompt_tokens": 1042, "output_tokens": 1194}
+{"pmid": "29030458", "kept": 3, "rejected": 0, "seconds": 61.1, "n_sentences": 17, "prompt_tokens": 2122, "output_tokens": 2739}
+{"pmid": "23499491", "kept": 0, "rejected": 0, "seconds": 18.8, "n_sentences": 2, "prompt_tokens": 1075, "output_tokens": 818}
+{"pmid": "36911381", "kept": 0, "rejected": 0, "seconds": 39.4, "n_sentences": 30, "prompt_tokens": 3421, "output_tokens": 1521}
+{"pmid": "20354224", "kept": 0, "rejected": 0, "seconds": 11.8, "n_sentences": 2, "prompt_tokens": 1065, "output_tokens": 416}
+{"pmid": "39693412", "kept": 0, "rejected": 0, "seconds": 27.4, "n_sentences": 2, "prompt_tokens": 1106, "output_tokens": 1107}
+{"pmid": "26300487", "kept": 0, "rejected": 0, "seconds": 15.0, "n_sentences": 3, "prompt_tokens": 1069, "output_tokens": 647}
+{"pmid": "36091334", "kept": 2, "rejected": 0, "seconds": 109.8, "n_sentences": 32, "prompt_tokens": 3174, "output_tokens": 4712}
+{"pmid": "36924231", "kept": 3, "rejected": 0, "seconds": 93.6, "n_sentences": 4, "prompt_tokens": 1574, "output_tokens": 4194}
+{"pmid": "35936778", "kept": 3, "rejected": 0, "seconds": 116.3, "n_sentences": 42, "prompt_tokens": 3797, "output_tokens": 4903}
+{"pmid": "28179072", "kept": 1, "rejected": 0, "seconds": 50.9, "n_sentences": 2, "prompt_tokens": 1151, "output_tokens": 2192}
+{"pmid": "19765994", "kept": 0, "rejected": 0, "seconds": 15.9, "n_sentences": 6, "prompt_tokens": 1117, "output_tokens": 664}
+{"pmid": "38645829", "kept": 0, "rejected": 0, "seconds": 49.2, "n_sentences": 9, "prompt_tokens": 2044, "output_tokens": 2080}
+{"pmid": "24630903", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "38872145", "kept": 0, "rejected": 0, "seconds": 61.4, "n_sentences": 26, "prompt_tokens": 2175, "output_tokens": 2649}
+{"pmid": "21053360", "kept": 3, "rejected": 3, "seconds": 56.7, "n_sentences": 4, "prompt_tokens": 1206, "output_tokens": 2609}
+{"pmid": "30475382", "kept": 0, "rejected": 0, "seconds": 11.0, "n_sentences": 2, "prompt_tokens": 1294, "output_tokens": 396}
+{"pmid": "20028655", "kept": 0, "rejected": 0, "seconds": 21.5, "n_sentences": 3, "prompt_tokens": 1195, "output_tokens": 446}
+{"pmid": "30910863", "kept": 0, "rejected": 0, "seconds": 12.1, "n_sentences": 1, "prompt_tokens": 965, "output_tokens": 495}
+{"pmid": "19111578", "kept": 0, "rejected": 0, "seconds": 28.8, "n_sentences": 2, "prompt_tokens": 1039, "output_tokens": 1256}
+{"pmid": "31541223", "kept": 1, "rejected": 0, "seconds": 43.6, "n_sentences": 3, "prompt_tokens": 1224, "output_tokens": 1745}
+{"pmid": "36745686", "kept": 5, "rejected": 0, "seconds": 115.5, "n_sentences": 41, "prompt_tokens": 3457, "output_tokens": 4993}
+{"pmid": "41411133", "kept": 10, "rejected": 0, "seconds": 235.8, "n_sentences": 50, "prompt_tokens": 3774, "output_tokens": 11051}
+{"pmid": "40554601", "kept": 0, "rejected": 0, "seconds": 17.2, "n_sentences": 3, "prompt_tokens": 1070, "output_tokens": 688}
+{"pmid": "29054597", "kept": 0, "rejected": 0, "seconds": 8.1, "n_sentences": 1, "prompt_tokens": 682, "output_tokens": 294}
+{"pmid": "35418597", "kept": 0, "rejected": 1, "seconds": 105.4, "n_sentences": 40, "prompt_tokens": 3537, "output_tokens": 4618}
+{"pmid": "33427940", "kept": 1, "rejected": 0, "seconds": 30.7, "n_sentences": 2, "prompt_tokens": 1137, "output_tokens": 1226}
+{"pmid": "28874755", "kept": 5, "rejected": 0, "seconds": 100.9, "n_sentences": 15, "prompt_tokens": 2219, "output_tokens": 4574}
+{"pmid": "16899508", "kept": 2, "rejected": 0, "seconds": 68.9, "n_sentences": 5, "prompt_tokens": 1265, "output_tokens": 2928}
+{"pmid": "40460736", "kept": 0, "rejected": 0, "seconds": 19.6, "n_sentences": 1, "prompt_tokens": 1037, "output_tokens": 838}
+{"pmid": "19843959", "kept": 0, "rejected": 0, "seconds": 15.1, "n_sentences": 2, "prompt_tokens": 1022, "output_tokens": 600}
+{"pmid": "35841499", "kept": 0, "rejected": 0, "seconds": 54.4, "n_sentences": 27, "prompt_tokens": 2863, "output_tokens": 2344}
+{"pmid": "41744906", "kept": 0, "rejected": 0, "seconds": 39.0, "n_sentences": 12, "prompt_tokens": 1755, "output_tokens": 1624}
+{"pmid": "33600488", "kept": 5, "rejected": 0, "seconds": 137.7, "n_sentences": 43, "prompt_tokens": 3354, "output_tokens": 6223}
+{"pmid": "37057408", "kept": 0, "rejected": 0, "seconds": 13.5, "n_sentences": 2, "prompt_tokens": 1367, "output_tokens": 464}
+{"pmid": "35503047", "kept": 0, "rejected": 0, "seconds": 15.5, "n_sentences": 1, "prompt_tokens": 1008, "output_tokens": 593}
+{"pmid": "19397815", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "40638086", "kept": 2, "rejected": 0, "seconds": 172.2, "n_sentences": 41, "prompt_tokens": 3192, "output_tokens": 7361}
+{"pmid": "41219880", "kept": 1, "rejected": 0, "seconds": 56.4, "n_sentences": 6, "prompt_tokens": 1797, "output_tokens": 2422}
+{"pmid": "34918526", "kept": 0, "rejected": 0, "seconds": 14.8, "n_sentences": 1, "prompt_tokens": 1008, "output_tokens": 593}
+{"pmid": "23296601", "kept": 0, "rejected": 0, "seconds": 11.6, "n_sentences": 1, "prompt_tokens": 931, "output_tokens": 479}
+{"pmid": "29604961", "kept": 0, "rejected": 0, "seconds": 14.0, "n_sentences": 1, "prompt_tokens": 1117, "output_tokens": 589}
+{"pmid": "40018367", "kept": 3, "rejected": 0, "seconds": 74.1, "n_sentences": 12, "prompt_tokens": 1818, "output_tokens": 3304}
+{"pmid": "36195535", "kept": 0, "rejected": 0, "seconds": 13.1, "n_sentences": 2, "prompt_tokens": 1392, "output_tokens": 507}
+{"pmid": "38688786", "kept": 0, "rejected": 0, "seconds": 106.7, "n_sentences": 17, "prompt_tokens": 2638, "output_tokens": 4597}
+{"pmid": "39921259", "kept": 1, "rejected": 0, "seconds": 61.7, "n_sentences": 11, "prompt_tokens": 2131, "output_tokens": 2614}
+{"pmid": "23349245", "kept": 3, "rejected": 0, "seconds": 34.8, "n_sentences": 4, "prompt_tokens": 1302, "output_tokens": 1448}
+{"pmid": "36743304", "kept": 0, "rejected": 0, "seconds": 32.4, "n_sentences": 11, "prompt_tokens": 2056, "output_tokens": 1475}
+{"pmid": "38833749", "kept": 0, "rejected": 0, "seconds": 17.1, "n_sentences": 3, "prompt_tokens": 1217, "output_tokens": 685}
+{"pmid": "31489123", "kept": 0, "rejected": 0, "seconds": 9.8, "n_sentences": 1, "prompt_tokens": 847, "output_tokens": 393}
+{"pmid": "42265285", "kept": 0, "rejected": 0, "seconds": 13.4, "n_sentences": 1, "prompt_tokens": 1135, "output_tokens": 511}
+{"pmid": "36980442", "kept": 1, "rejected": 0, "seconds": 38.4, "n_sentences": 9, "prompt_tokens": 1882, "output_tokens": 1645}
+{"pmid": "41474220", "kept": 2, "rejected": 0, "seconds": 65.7, "n_sentences": 41, "prompt_tokens": 3767, "output_tokens": 2696}
+{"pmid": "27235552", "kept": 0, "rejected": 0, "seconds": 11.4, "n_sentences": 1, "prompt_tokens": 1082, "output_tokens": 393}
+{"pmid": "38485343", "kept": 0, "rejected": 0, "seconds": 50.4, "n_sentences": 1, "prompt_tokens": 1133, "output_tokens": 2127}
+{"pmid": "36712922", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "41356195", "kept": 0, "rejected": 0, "seconds": 90.1, "n_sentences": 40, "prompt_tokens": 3054, "output_tokens": 3937}
+{"pmid": "32794568", "kept": 0, "rejected": 0, "seconds": 28.4, "n_sentences": 1, "prompt_tokens": 1099, "output_tokens": 1184}
+{"pmid": "26446257", "kept": 0, "rejected": 0, "seconds": 34.1, "n_sentences": 4, "prompt_tokens": 1287, "output_tokens": 1452}
+{"pmid": "19118160", "kept": 0, "rejected": 0, "seconds": 18.9, "n_sentences": 1, "prompt_tokens": 736, "output_tokens": 828}
+{"pmid": "39842955", "kept": 0, "rejected": 0, "seconds": 21.4, "n_sentences": 3, "prompt_tokens": 1268, "output_tokens": 857}
+{"pmid": "37794132", "kept": 0, "rejected": 0, "seconds": 48.1, "n_sentences": 25, "prompt_tokens": 3414, "output_tokens": 2218}
+{"pmid": "30191989", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40310883", "kept": 3, "rejected": 0, "seconds": 210.4, "n_sentences": 40, "prompt_tokens": 3162, "output_tokens": 9273}
+{"pmid": "39571105", "kept": 0, "rejected": 0, "seconds": 15.5, "n_sentences": 4, "prompt_tokens": 1125, "output_tokens": 608}
+{"pmid": "31970199", "kept": 0, "rejected": 0, "seconds": 99.2, "n_sentences": 30, "prompt_tokens": 2858, "output_tokens": 4451}
+{"pmid": "38816425", "kept": 2, "rejected": 0, "seconds": 46.7, "n_sentences": 3, "prompt_tokens": 1032, "output_tokens": 2003}
+{"pmid": "40239620", "kept": 2, "rejected": 0, "seconds": 113.9, "n_sentences": 45, "prompt_tokens": 4219, "output_tokens": 4923}
+{"pmid": "37645012", "kept": 0, "rejected": 0, "seconds": 41.9, "n_sentences": 16, "prompt_tokens": 3261, "output_tokens": 1673}
+{"pmid": "31107917", "kept": 0, "rejected": 0, "seconds": 71.8, "n_sentences": 44, "prompt_tokens": 3769, "output_tokens": 2877}
+{"pmid": "38741725", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "33959619", "kept": 0, "rejected": 0, "seconds": 8.2, "n_sentences": 1, "prompt_tokens": 785, "output_tokens": 288}
+{"pmid": "40144496", "kept": 0, "rejected": 0, "seconds": 16.3, "n_sentences": 5, "prompt_tokens": 1499, "output_tokens": 636}
+{"pmid": "34172567", "kept": 0, "rejected": 0, "seconds": 59.7, "n_sentences": 1, "prompt_tokens": 1037, "output_tokens": 2455}
+{"pmid": "31200000", "kept": 0, "rejected": 0, "seconds": 14.8, "n_sentences": 2, "prompt_tokens": 1039, "output_tokens": 556}
+{"pmid": "35967325", "kept": 0, "rejected": 0, "seconds": 53.4, "n_sentences": 11, "prompt_tokens": 1969, "output_tokens": 2325}
+{"pmid": "23890111", "kept": 0, "rejected": 0, "seconds": 16.6, "n_sentences": 1, "prompt_tokens": 962, "output_tokens": 658}
+{"pmid": "30806289", "kept": 0, "rejected": 0, "seconds": 26.5, "n_sentences": 2, "prompt_tokens": 1275, "output_tokens": 1080}
+{"pmid": "41801973", "kept": 0, "rejected": 0, "seconds": 34.0, "n_sentences": 3, "prompt_tokens": 1232, "output_tokens": 1420}
+{"pmid": "16005298", "kept": 0, "rejected": 0, "seconds": 18.6, "n_sentences": 3, "prompt_tokens": 1081, "output_tokens": 747}
+{"pmid": "27261277", "kept": 0, "rejected": 0, "seconds": 13.4, "n_sentences": 1, "prompt_tokens": 935, "output_tokens": 549}
+{"pmid": "38605949", "kept": 4, "rejected": 0, "seconds": 154.4, "n_sentences": 17, "prompt_tokens": 2373, "output_tokens": 6712}
+{"pmid": "21906591", "kept": 0, "rejected": 0, "seconds": 20.9, "n_sentences": 1, "prompt_tokens": 977, "output_tokens": 765}
+{"pmid": "40310867", "kept": 0, "rejected": 0, "seconds": 90.4, "n_sentences": 40, "prompt_tokens": 3057, "output_tokens": 3589}
+{"pmid": "37590563", "kept": 0, "rejected": 0, "seconds": 11.7, "n_sentences": 1, "prompt_tokens": 1001, "output_tokens": 434}
+{"pmid": "27916586", "kept": 0, "rejected": 0, "seconds": 15.1, "n_sentences": 2, "prompt_tokens": 1240, "output_tokens": 548}
+{"pmid": "38315064", "kept": 0, "rejected": 0, "seconds": 54.3, "n_sentences": 20, "prompt_tokens": 2672, "output_tokens": 2420}
+{"pmid": "30933476", "kept": 0, "rejected": 0, "seconds": 23.1, "n_sentences": 1, "prompt_tokens": 1133, "output_tokens": 875}
+{"pmid": "26419802", "kept": 0, "rejected": 0, "seconds": 16.3, "n_sentences": 1, "prompt_tokens": 723, "output_tokens": 571}
+{"pmid": "37544338", "kept": 0, "rejected": 0, "seconds": 10.7, "n_sentences": 1, "prompt_tokens": 1208, "output_tokens": 349}
+{"pmid": "39016938", "kept": 0, "rejected": 0, "seconds": 17.7, "n_sentences": 1, "prompt_tokens": 1065, "output_tokens": 732}
+{"pmid": "34058247", "kept": 0, "rejected": 0, "seconds": 20.2, "n_sentences": 1, "prompt_tokens": 1054, "output_tokens": 747}
+{"pmid": "39103908", "kept": 3, "rejected": 0, "seconds": 68.2, "n_sentences": 27, "prompt_tokens": 2515, "output_tokens": 3017}
+{"pmid": "39694708", "kept": 0, "rejected": 0, "seconds": 29.0, "n_sentences": 7, "prompt_tokens": 1664, "output_tokens": 1224}
+{"pmid": "37061706", "kept": 0, "rejected": 0, "seconds": 30.1, "n_sentences": 13, "prompt_tokens": 1604, "output_tokens": 1322}
+{"pmid": "41139159", "kept": 2, "rejected": 0, "seconds": 51.4, "n_sentences": 5, "prompt_tokens": 1566, "output_tokens": 2188}
+{"pmid": "37328804", "kept": 3, "rejected": 0, "seconds": 133.1, "n_sentences": 11, "prompt_tokens": 2229, "output_tokens": 5933}
+{"pmid": "35408954", "kept": 2, "rejected": 0, "seconds": 82.0, "n_sentences": 24, "prompt_tokens": 2531, "output_tokens": 3435}
+{"pmid": "30209404", "kept": 0, "rejected": 0, "seconds": 15.4, "n_sentences": 1, "prompt_tokens": 1063, "output_tokens": 585}
+{"pmid": "16343893", "kept": 0, "rejected": 0, "seconds": 27.4, "n_sentences": 1, "prompt_tokens": 959, "output_tokens": 1071}
+{"pmid": "28534493", "kept": 4, "rejected": 0, "seconds": 111.5, "n_sentences": 50, "prompt_tokens": 3815, "output_tokens": 4796}
+{"pmid": "37770901", "kept": 2, "rejected": 0, "seconds": 81.9, "n_sentences": 23, "prompt_tokens": 2478, "output_tokens": 3404}
+{"pmid": "38378748", "kept": 2, "rejected": 0, "seconds": 70.4, "n_sentences": 20, "prompt_tokens": 2917, "output_tokens": 3055}
+{"pmid": "38327798", "kept": 0, "rejected": 0, "seconds": 57.6, "n_sentences": 27, "prompt_tokens": 2535, "output_tokens": 2408}
+{"pmid": "39844196", "kept": 2, "rejected": 0, "seconds": 115.9, "n_sentences": 39, "prompt_tokens": 3294, "output_tokens": 4878}
+{"pmid": "39062821", "kept": 7, "rejected": 0, "seconds": 133.2, "n_sentences": 50, "prompt_tokens": 4053, "output_tokens": 5936}
+{"pmid": "37716231", "kept": 1, "rejected": 0, "seconds": 56.5, "n_sentences": 8, "prompt_tokens": 1994, "output_tokens": 2357}
+{"pmid": "36061341", "kept": 0, "rejected": 0, "seconds": 37.6, "n_sentences": 6, "prompt_tokens": 1551, "output_tokens": 1638}
+{"pmid": "40643531", "kept": 0, "rejected": 0, "seconds": 61.3, "n_sentences": 25, "prompt_tokens": 2628, "output_tokens": 2587}
+{"pmid": "35773394", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "32703954", "kept": 3, "rejected": 0, "seconds": 92.5, "n_sentences": 16, "prompt_tokens": 2748, "output_tokens": 3984}
+{"pmid": "30216788", "kept": 0, "rejected": 0, "seconds": 21.7, "n_sentences": 1, "prompt_tokens": 935, "output_tokens": 872}
+{"pmid": "40097395", "kept": 7, "rejected": 0, "seconds": 121.1, "n_sentences": 40, "prompt_tokens": 3120, "output_tokens": 5374}
+{"pmid": "33868310", "kept": 3, "rejected": 0, "seconds": 89.0, "n_sentences": 15, "prompt_tokens": 2018, "output_tokens": 3909}
+{"pmid": "41340917", "kept": 0, "rejected": 0, "seconds": 44.2, "n_sentences": 10, "prompt_tokens": 1881, "output_tokens": 1812}
+{"pmid": "28352661", "kept": 0, "rejected": 0, "seconds": 16.1, "n_sentences": 3, "prompt_tokens": 1095, "output_tokens": 608}
+{"pmid": "37217469", "kept": 0, "rejected": 0, "seconds": 60.4, "n_sentences": 27, "prompt_tokens": 2983, "output_tokens": 2366}
+{"pmid": "37237031", "kept": 0, "rejected": 0, "seconds": 63.1, "n_sentences": 32, "prompt_tokens": 2668, "output_tokens": 2654}
+{"pmid": "39739317", "kept": 0, "rejected": 0, "seconds": 9.4, "n_sentences": 2, "prompt_tokens": 1409, "output_tokens": 305}
+{"pmid": "35484149", "kept": 3, "rejected": 0, "seconds": 133.3, "n_sentences": 45, "prompt_tokens": 3565, "output_tokens": 5721}
+{"pmid": "38439028", "kept": 0, "rejected": 0, "seconds": 32.8, "n_sentences": 5, "prompt_tokens": 1751, "output_tokens": 1259}
+{"pmid": "39602277", "kept": 0, "rejected": 0, "seconds": 15.2, "n_sentences": 3, "prompt_tokens": 1696, "output_tokens": 561}
+{"pmid": "28807148", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "22509043", "kept": 0, "rejected": 0, "seconds": 26.3, "n_sentences": 1, "prompt_tokens": 943, "output_tokens": 993}
+{"pmid": "36724959", "kept": 2, "rejected": 0, "seconds": 35.4, "n_sentences": 1, "prompt_tokens": 1244, "output_tokens": 1443}
+{"pmid": "39100663", "kept": 4, "rejected": 0, "seconds": 115.1, "n_sentences": 41, "prompt_tokens": 3296, "output_tokens": 5162}
+{"pmid": "37132383", "kept": 2, "rejected": 0, "seconds": 115.5, "n_sentences": 32, "prompt_tokens": 2847, "output_tokens": 5087}
+{"pmid": "36334887", "kept": 4, "rejected": 0, "seconds": 145.6, "n_sentences": 45, "prompt_tokens": 2750, "output_tokens": 6417}
+{"pmid": "41427710", "kept": 0, "rejected": 0, "seconds": 50.1, "n_sentences": 14, "prompt_tokens": 1922, "output_tokens": 2146}
+{"pmid": "22728658", "kept": 3, "rejected": 0, "seconds": 92.0, "n_sentences": 41, "prompt_tokens": 2906, "output_tokens": 3928}
+{"pmid": "29797689", "kept": 0, "rejected": 0, "seconds": 7.3, "n_sentences": 1, "prompt_tokens": 1149, "output_tokens": 234}
+{"pmid": "36769337", "kept": 5, "rejected": 0, "seconds": 90.5, "n_sentences": 13, "prompt_tokens": 1931, "output_tokens": 4145}
+{"pmid": "38604814", "kept": 0, "rejected": 0, "seconds": 23.1, "n_sentences": 4, "prompt_tokens": 1290, "output_tokens": 948}
+{"pmid": "23275727", "kept": 0, "rejected": 0, "seconds": 25.7, "n_sentences": 2, "prompt_tokens": 1737, "output_tokens": 987}
+{"pmid": "32899998", "kept": 0, "rejected": 0, "seconds": 50.1, "n_sentences": 14, "prompt_tokens": 2013, "output_tokens": 2208}
+{"pmid": "35858339", "kept": 5, "rejected": 0, "seconds": 98.7, "n_sentences": 10, "prompt_tokens": 1705, "output_tokens": 4396}
+{"pmid": "35659309", "kept": 0, "rejected": 0, "seconds": 44.1, "n_sentences": 5, "prompt_tokens": 1325, "output_tokens": 1881}
+{"pmid": "19052258", "kept": 1, "rejected": 0, "seconds": 99.4, "n_sentences": 8, "prompt_tokens": 1661, "output_tokens": 4620}
+{"pmid": "39903054", "kept": 0, "rejected": 0, "seconds": 7.8, "n_sentences": 1, "prompt_tokens": 1051, "output_tokens": 263}
+{"pmid": "15866892", "kept": 0, "rejected": 0, "seconds": 20.7, "n_sentences": 9, "prompt_tokens": 1680, "output_tokens": 886}
+{"pmid": "35741025", "kept": 0, "rejected": 0, "seconds": 35.7, "n_sentences": 17, "prompt_tokens": 2455, "output_tokens": 1406}
+{"pmid": "33952323", "kept": 0, "rejected": 0, "seconds": 13.5, "n_sentences": 9, "prompt_tokens": 1398, "output_tokens": 509}
+{"pmid": "22993197", "kept": 0, "rejected": 0, "seconds": 26.0, "n_sentences": 2, "prompt_tokens": 1179, "output_tokens": 1131}
+{"pmid": "30943264", "kept": 5, "rejected": 0, "seconds": 155.8, "n_sentences": 45, "prompt_tokens": 3505, "output_tokens": 6990}
+{"pmid": "29949888", "kept": 0, "rejected": 0, "seconds": 23.8, "n_sentences": 6, "prompt_tokens": 1735, "output_tokens": 993}
+{"pmid": "39114869", "kept": 0, "rejected": 0, "seconds": 12.4, "n_sentences": 2, "prompt_tokens": 1004, "output_tokens": 493}
+{"pmid": "27293403", "kept": 0, "rejected": 0, "seconds": 9.5, "n_sentences": 2, "prompt_tokens": 1323, "output_tokens": 337}
+{"pmid": "38926422", "kept": 0, "rejected": 0, "seconds": 60.1, "n_sentences": 22, "prompt_tokens": 2476, "output_tokens": 2663}
+{"pmid": "38638003", "kept": 7, "rejected": 0, "seconds": 149.3, "n_sentences": 30, "prompt_tokens": 2670, "output_tokens": 6889}
+{"pmid": "41389541", "kept": 0, "rejected": 0, "seconds": 69.1, "n_sentences": 39, "prompt_tokens": 3760, "output_tokens": 2749}
+{"pmid": "39491710", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "31473989", "kept": 0, "rejected": 0, "seconds": 26.9, "n_sentences": 1, "prompt_tokens": 1149, "output_tokens": 1008}
+{"pmid": "33205822", "kept": 4, "rejected": 0, "seconds": 185.2, "n_sentences": 40, "prompt_tokens": 3402, "output_tokens": 8048}
+{"pmid": "36765043", "kept": 0, "rejected": 0, "seconds": 70.0, "n_sentences": 23, "prompt_tokens": 2113, "output_tokens": 2980}
+{"pmid": "42251040", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40229503", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 1, "prompt_tokens": 1319, "output_tokens": 999}
+{"pmid": "39226389", "kept": 0, "rejected": 0, "seconds": 33.8, "n_sentences": 7, "prompt_tokens": 1575, "output_tokens": 1433}
+{"pmid": "26719279", "kept": 0, "rejected": 0, "seconds": 18.3, "n_sentences": 1, "prompt_tokens": 1202, "output_tokens": 721}
+{"pmid": "38454028", "kept": 5, "rejected": 0, "seconds": 126.8, "n_sentences": 43, "prompt_tokens": 3256, "output_tokens": 5532}
+{"pmid": "39706184", "kept": 1, "rejected": 0, "seconds": 61.6, "n_sentences": 29, "prompt_tokens": 3269, "output_tokens": 2470}
+{"pmid": "41571298", "kept": 0, "rejected": 0, "seconds": 63.6, "n_sentences": 8, "prompt_tokens": 1591, "output_tokens": 2756}
+{"pmid": "39375263", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "40563638", "kept": 0, "rejected": 0, "seconds": 43.7, "n_sentences": 19, "prompt_tokens": 2306, "output_tokens": 1805}
+{"pmid": "32494729", "kept": 1, "rejected": 0, "seconds": 71.1, "n_sentences": 40, "prompt_tokens": 2919, "output_tokens": 2972}
+{"pmid": "32190822", "kept": 0, "rejected": 0, "seconds": 15.6, "n_sentences": 8, "prompt_tokens": 1326, "output_tokens": 619}
+{"pmid": "29030115", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "41208593", "kept": 0, "rejected": 0, "seconds": 18.7, "n_sentences": 1, "prompt_tokens": 1366, "output_tokens": 662}
+{"pmid": "41518326", "kept": 0, "rejected": 0, "seconds": 17.7, "n_sentences": 7, "prompt_tokens": 1787, "output_tokens": 611}
+{"pmid": "38796715", "kept": 0, "rejected": 0, "seconds": 41.5, "n_sentences": 2, "prompt_tokens": 1497, "output_tokens": 1710}
+{"pmid": "34204608", "kept": 4, "rejected": 0, "seconds": 117.1, "n_sentences": 22, "prompt_tokens": 2766, "output_tokens": 5096}
+{"pmid": "38067135", "kept": 0, "rejected": 0, "seconds": 92.5, "n_sentences": 35, "prompt_tokens": 3607, "output_tokens": 3955}
+{"pmid": "36574362", "kept": 3, "rejected": 0, "seconds": 68.7, "n_sentences": 14, "prompt_tokens": 2103, "output_tokens": 3167}
+{"pmid": "34161303", "kept": 0, "rejected": 0, "seconds": 32.0, "n_sentences": 2, "prompt_tokens": 1176, "output_tokens": 1329}
+{"pmid": "40521626", "kept": 0, "rejected": 0, "seconds": 33.3, "n_sentences": 1, "prompt_tokens": 1242, "output_tokens": 1257}
+{"pmid": "41559032", "kept": 0, "rejected": 0, "seconds": 15.3, "n_sentences": 3, "prompt_tokens": 1339, "output_tokens": 527}
+{"pmid": "38377037", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "33705894", "kept": 0, "rejected": 0, "seconds": 14.4, "n_sentences": 1, "prompt_tokens": 1206, "output_tokens": 572}
+{"pmid": "41766388", "kept": 0, "rejected": 0, "seconds": 15.8, "n_sentences": 1, "prompt_tokens": 998, "output_tokens": 635}
+{"pmid": "27835593", "kept": 0, "rejected": 0, "seconds": 28.0, "n_sentences": 7, "prompt_tokens": 1649, "output_tokens": 1176}
+{"pmid": "30626869", "kept": 0, "rejected": 0, "seconds": 52.3, "n_sentences": 11, "prompt_tokens": 2332, "output_tokens": 2194}
+{"pmid": "39803513", "kept": 0, "rejected": 0, "seconds": 43.1, "n_sentences": 21, "prompt_tokens": 2120, "output_tokens": 1786}
+{"pmid": "42784884", "kept": 0, "rejected": 0, "seconds": 17.9, "n_sentences": 1, "prompt_tokens": 1243, "output_tokens": 666}
+{"pmid": "37717824", "kept": 4, "rejected": 0, "seconds": 100.7, "n_sentences": 7, "prompt_tokens": 1339, "output_tokens": 4417}
+{"pmid": "40183386", "kept": 2, "rejected": 0, "seconds": 59.6, "n_sentences": 4, "prompt_tokens": 1704, "output_tokens": 2434}
+{"pmid": "31968013", "kept": 5, "rejected": 0, "seconds": 110.5, "n_sentences": 42, "prompt_tokens": 3390, "output_tokens": 4836}
+{"pmid": "41473684", "kept": 0, "rejected": 0, "seconds": 13.1, "n_sentences": 1, "prompt_tokens": 1015, "output_tokens": 441}
+{"pmid": "36564154", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "38934398", "kept": 0, "rejected": 0, "seconds": 23.0, "n_sentences": 2, "prompt_tokens": 1336, "output_tokens": 918}
+{"pmid": "37193132", "kept": 1, "rejected": 0, "seconds": 77.8, "n_sentences": 13, "prompt_tokens": 2022, "output_tokens": 3218}
+{"pmid": "38366606", "kept": 5, "rejected": 0, "seconds": 95.7, "n_sentences": 31, "prompt_tokens": 2902, "output_tokens": 4240}
+{"pmid": "33273464", "kept": 0, "rejected": 0, "seconds": 52.4, "n_sentences": 18, "prompt_tokens": 2400, "output_tokens": 2312}
+{"pmid": "35401675", "kept": 0, "rejected": 0, "seconds": 46.3, "n_sentences": 8, "prompt_tokens": 3932, "output_tokens": 1768}
+{"pmid": "40169585", "kept": 0, "rejected": 0, "seconds": 83.1, "n_sentences": 11, "prompt_tokens": 2120, "output_tokens": 3490}
+{"pmid": "38280852", "kept": 1, "rejected": 0, "seconds": 87.8, "n_sentences": 26, "prompt_tokens": 2721, "output_tokens": 3630}
+{"pmid": "39665042", "kept": 1, "rejected": 0, "seconds": 97.1, "n_sentences": 17, "prompt_tokens": 2508, "output_tokens": 4087}
+{"pmid": "33404366", "kept": 0, "rejected": 0, "seconds": 16.9, "n_sentences": 1, "prompt_tokens": 1089, "output_tokens": 616}
+{"pmid": "34067960", "kept": 1, "rejected": 0, "seconds": 30.4, "n_sentences": 3, "prompt_tokens": 1468, "output_tokens": 1251}
+{"pmid": "29247211", "kept": 0, "rejected": 1, "seconds": 151.7, "n_sentences": 15, "prompt_tokens": 1905, "output_tokens": 6425}
+{"pmid": "33640627", "kept": 0, "rejected": 0, "seconds": 11.5, "n_sentences": 3, "prompt_tokens": 850, "output_tokens": 426}
+{"pmid": "41387431", "kept": 1, "rejected": 0, "seconds": 79.1, "n_sentences": 11, "prompt_tokens": 1947, "output_tokens": 3292}
+{"pmid": "41603131", "kept": 0, "rejected": 0, "seconds": 48.6, "n_sentences": 10, "prompt_tokens": 1947, "output_tokens": 2096}
+{"pmid": "23238969", "kept": 0, "rejected": 0, "seconds": 30.3, "n_sentences": 1, "prompt_tokens": 995, "output_tokens": 1187}
+{"pmid": "23838183", "kept": 0, "rejected": 0, "seconds": 12.0, "n_sentences": 1, "prompt_tokens": 1005, "output_tokens": 439}
+{"pmid": "40240911", "kept": 0, "rejected": 0, "seconds": 53.2, "n_sentences": 38, "prompt_tokens": 3569, "output_tokens": 2092}
+{"pmid": "30878597", "kept": 1, "rejected": 0, "seconds": 109.2, "n_sentences": 45, "prompt_tokens": 2793, "output_tokens": 4401}
+{"pmid": "34790819", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40691137", "kept": 2, "rejected": 0, "seconds": 130.2, "n_sentences": 33, "prompt_tokens": 2968, "output_tokens": 5882}
+{"pmid": "36980907", "kept": 0, "rejected": 0, "seconds": 14.7, "n_sentences": 3, "prompt_tokens": 1455, "output_tokens": 552}
+{"pmid": "34707113", "kept": 0, "rejected": 0, "seconds": 139.4, "n_sentences": 26, "prompt_tokens": 2642, "output_tokens": 5999}
+{"pmid": "24471656", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "31770722", "kept": 0, "rejected": 0, "seconds": 12.1, "n_sentences": 1, "prompt_tokens": 1241, "output_tokens": 437}
+{"pmid": "28254948", "kept": 5, "rejected": 0, "seconds": 154.1, "n_sentences": 50, "prompt_tokens": 3256, "output_tokens": 6709}
+{"pmid": "41888107", "kept": 0, "rejected": 0, "seconds": 42.6, "n_sentences": 11, "prompt_tokens": 2679, "output_tokens": 1724}
+{"pmid": "37794597", "kept": 1, "rejected": 0, "seconds": 124.4, "n_sentences": 43, "prompt_tokens": 3469, "output_tokens": 5360}
+{"pmid": "36442744", "kept": 1, "rejected": 0, "seconds": 84.2, "n_sentences": 42, "prompt_tokens": 3509, "output_tokens": 3622}
+{"pmid": "39732796", "kept": 0, "rejected": 0, "seconds": 30.5, "n_sentences": 7, "prompt_tokens": 1641, "output_tokens": 1295}
+{"pmid": "40743845", "kept": 0, "rejected": 0, "seconds": 100.5, "n_sentences": 29, "prompt_tokens": 2694, "output_tokens": 4480}
+{"pmid": "32351706", "kept": 2, "rejected": 0, "seconds": 92.6, "n_sentences": 13, "prompt_tokens": 2224, "output_tokens": 3954}
+{"pmid": "25254379", "kept": 5, "rejected": 0, "seconds": 119.0, "n_sentences": 44, "prompt_tokens": 3128, "output_tokens": 5269}
+{"pmid": "26407194", "kept": 0, "rejected": 0, "seconds": 16.5, "n_sentences": 3, "prompt_tokens": 1526, "output_tokens": 641}
+{"pmid": "30135424", "kept": 0, "rejected": 0, "seconds": 64.4, "n_sentences": 6, "prompt_tokens": 1659, "output_tokens": 2412}
+{"pmid": "36252040", "kept": 3, "rejected": 0, "seconds": 133.0, "n_sentences": 13, "prompt_tokens": 2109, "output_tokens": 5741}
+{"pmid": "22932896", "kept": 3, "rejected": 0, "seconds": 82.9, "n_sentences": 50, "prompt_tokens": 3493, "output_tokens": 3599}
+{"pmid": "29176668", "kept": 0, "rejected": 0, "seconds": 23.7, "n_sentences": 1, "prompt_tokens": 1337, "output_tokens": 551}
+{"pmid": "28871090", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "34144503", "kept": 0, "rejected": 0, "seconds": 26.1, "n_sentences": 1, "prompt_tokens": 1034, "output_tokens": 900}
+{"pmid": "34949717", "kept": 5, "rejected": 0, "seconds": 184.0, "n_sentences": 41, "prompt_tokens": 3205, "output_tokens": 9784}
+{"pmid": "41542926", "kept": 0, "rejected": 0, "seconds": 15.0, "n_sentences": 2, "prompt_tokens": 1176, "output_tokens": 683}
+{"pmid": "27830700", "kept": 0, "rejected": 0, "seconds": 31.9, "n_sentences": 15, "prompt_tokens": 2254, "output_tokens": 1577}
+{"pmid": "42819575", "kept": 0, "rejected": 0, "seconds": 27.4, "n_sentences": 2, "prompt_tokens": 1307, "output_tokens": 1277}
+{"pmid": "31772693", "kept": 0, "rejected": 0, "seconds": 18.0, "n_sentences": 7, "prompt_tokens": 1667, "output_tokens": 871}
+{"pmid": "33072119", "kept": 2, "rejected": 0, "seconds": 74.2, "n_sentences": 26, "prompt_tokens": 2460, "output_tokens": 3783}
+{"pmid": "23045459", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "37225734", "kept": 5, "rejected": 0, "seconds": 161.0, "n_sentences": 35, "prompt_tokens": 3033, "output_tokens": 7855}
+{"pmid": "39379603", "kept": 0, "rejected": 0, "seconds": 30.6, "n_sentences": 4, "prompt_tokens": 1476, "output_tokens": 1319}
+{"pmid": "36699322", "kept": 0, "rejected": 0, "seconds": 13.3, "n_sentences": 4, "prompt_tokens": 2039, "output_tokens": 473}
+{"pmid": "41358758", "kept": 0, "rejected": 0, "seconds": 43.1, "n_sentences": 5, "prompt_tokens": 1577, "output_tokens": 1880}
+{"pmid": "36693106", "kept": 0, "rejected": 0, "seconds": 13.5, "n_sentences": 5, "prompt_tokens": 1606, "output_tokens": 588}
+{"pmid": "38790051", "kept": 0, "rejected": 0, "seconds": 37.5, "n_sentences": 6, "prompt_tokens": 1584, "output_tokens": 1704}
+{"pmid": "38344386", "kept": 1, "rejected": 0, "seconds": 117.6, "n_sentences": 50, "prompt_tokens": 3531, "output_tokens": 5380}
+{"pmid": "41508119", "kept": 1, "rejected": 0, "seconds": 90.9, "n_sentences": 41, "prompt_tokens": 3021, "output_tokens": 3993}
+{"pmid": "31604929", "kept": 1, "rejected": 0, "seconds": 74.8, "n_sentences": 10, "prompt_tokens": 1725, "output_tokens": 3135}
+{"pmid": "30321235", "kept": 6, "rejected": 0, "seconds": 145.3, "n_sentences": 43, "prompt_tokens": 3116, "output_tokens": 6612}
+{"pmid": "35052586", "kept": 2, "rejected": 0, "seconds": 45.9, "n_sentences": 4, "prompt_tokens": 1579, "output_tokens": 2023}
+{"pmid": "34445736", "kept": 2, "rejected": 0, "seconds": 66.9, "n_sentences": 6, "prompt_tokens": 1611, "output_tokens": 2813}
+{"pmid": "34387651", "kept": 0, "rejected": 0, "seconds": 81.4, "n_sentences": 13, "prompt_tokens": 2452, "output_tokens": 3456}
+{"pmid": "37467105", "kept": 6, "rejected": 0, "seconds": 223.2, "n_sentences": 39, "prompt_tokens": 2910, "output_tokens": 10308}
+{"pmid": "32315120", "kept": 0, "rejected": 0, "seconds": 17.4, "n_sentences": 2, "prompt_tokens": 1414, "output_tokens": 551}
+{"pmid": "41233214", "kept": 0, "rejected": 0, "seconds": 19.6, "n_sentences": 1, "prompt_tokens": 780, "output_tokens": 795}
+{"pmid": "38129386", "kept": 0, "rejected": 0, "seconds": 45.4, "n_sentences": 42, "prompt_tokens": 3357, "output_tokens": 1692}
+{"pmid": "36968217", "kept": 1, "rejected": 0, "seconds": 158.2, "n_sentences": 43, "prompt_tokens": 3795, "output_tokens": 6349}
+{"pmid": "37047790", "kept": 0, "rejected": 0, "seconds": 13.6, "n_sentences": 3, "prompt_tokens": 1390, "output_tokens": 454}
+{"pmid": "33646633", "kept": 0, "rejected": 0, "seconds": 38.3, "n_sentences": 5, "prompt_tokens": 1662, "output_tokens": 1565}
+{"pmid": "26478127", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "23348743", "kept": 1, "rejected": 0, "seconds": 92.3, "n_sentences": 5, "prompt_tokens": 1192, "output_tokens": 3736}
+{"pmid": "38328232", "kept": 0, "rejected": 0, "seconds": 46.2, "n_sentences": 5, "prompt_tokens": 1511, "output_tokens": 1769}
+{"pmid": "41527090", "kept": 0, "rejected": 0, "seconds": 60.7, "n_sentences": 27, "prompt_tokens": 2408, "output_tokens": 2581}
+{"pmid": "26275606", "kept": 0, "rejected": 0, "seconds": 42.2, "n_sentences": 7, "prompt_tokens": 1748, "output_tokens": 1614}
+{"pmid": "38352128", "kept": 0, "rejected": 0, "seconds": 13.2, "n_sentences": 1, "prompt_tokens": 1280, "output_tokens": 383}
+{"pmid": "40425583", "kept": 1, "rejected": 0, "seconds": 42.8, "n_sentences": 5, "prompt_tokens": 1698, "output_tokens": 1517}
+{"pmid": "39764412", "kept": 0, "rejected": 0, "seconds": 22.3, "n_sentences": 3, "prompt_tokens": 1355, "output_tokens": 796}
+{"pmid": "37366376", "kept": 0, "rejected": 0, "seconds": 14.3, "n_sentences": 1, "prompt_tokens": 1358, "output_tokens": 486}
+{"pmid": "41874365", "kept": 1, "rejected": 0, "seconds": 122.4, "n_sentences": 39, "prompt_tokens": 3056, "output_tokens": 4657}
+{"pmid": "37967220", "kept": 1, "rejected": 0, "seconds": 59.4, "n_sentences": 4, "prompt_tokens": 1511, "output_tokens": 2248}
+{"pmid": "37549299", "kept": 0, "rejected": 0, "seconds": 24.4, "n_sentences": 3, "prompt_tokens": 1419, "output_tokens": 890}
+{"pmid": "30182188", "kept": 0, "rejected": 0, "seconds": 19.9, "n_sentences": 2, "prompt_tokens": 1228, "output_tokens": 684}
+{"pmid": "32999945", "kept": 0, "rejected": 0, "seconds": 17.5, "n_sentences": 1, "prompt_tokens": 873, "output_tokens": 603}
+{"pmid": "37138100", "kept": 0, "rejected": 0, "seconds": 26.5, "n_sentences": 3, "prompt_tokens": 1485, "output_tokens": 758}
+{"pmid": "40211890", "kept": 3, "rejected": 0, "seconds": 214.5, "n_sentences": 31, "prompt_tokens": 2524, "output_tokens": 5645}
+{"pmid": "24065882", "kept": 0, "rejected": 0, "seconds": 31.0, "n_sentences": 1, "prompt_tokens": 1338, "output_tokens": 833}
+{"pmid": "41082338", "kept": 1, "rejected": 0, "seconds": 178.3, "n_sentences": 16, "prompt_tokens": 2270, "output_tokens": 7229}
+{"pmid": "35073751", "kept": 0, "rejected": 0, "seconds": 36.4, "n_sentences": 7, "prompt_tokens": 1556, "output_tokens": 1430}
+{"pmid": "39909217", "kept": 0, "rejected": 0, "seconds": 19.3, "n_sentences": 3, "prompt_tokens": 1284, "output_tokens": 710}
+{"pmid": "32004455", "kept": 0, "rejected": 0, "seconds": 9.9, "n_sentences": 1, "prompt_tokens": 879, "output_tokens": 329}
+{"pmid": "35788117", "kept": 2, "rejected": 0, "seconds": 148.7, "n_sentences": 33, "prompt_tokens": 3175, "output_tokens": 5907}
+{"pmid": "38853246", "kept": 4, "rejected": 0, "seconds": 78.1, "n_sentences": 6, "prompt_tokens": 1257, "output_tokens": 3322}
+{"pmid": "39905491", "kept": 0, "rejected": 0, "seconds": 20.2, "n_sentences": 2, "prompt_tokens": 1347, "output_tokens": 712}
+{"pmid": "38786014", "kept": 0, "rejected": 0, "seconds": 12.9, "n_sentences": 3, "prompt_tokens": 1284, "output_tokens": 448}
+{"pmid": "40171783", "kept": 0, "rejected": 0, "seconds": 59.8, "n_sentences": 6, "prompt_tokens": 1836, "output_tokens": 2491}
+{"pmid": "34193364", "kept": 0, "rejected": 0, "seconds": 50.6, "n_sentences": 17, "prompt_tokens": 2290, "output_tokens": 2182}
+{"pmid": "34877494", "kept": 2, "rejected": 0, "seconds": 100.9, "n_sentences": 42, "prompt_tokens": 3079, "output_tokens": 4058}
+{"pmid": "36449507", "kept": 14, "rejected": 1, "seconds": 182.4, "n_sentences": 43, "prompt_tokens": 3194, "output_tokens": 8220}
+{"pmid": "32715615", "kept": 0, "rejected": 0, "seconds": 93.7, "n_sentences": 10, "prompt_tokens": 2428, "output_tokens": 3832}
+{"pmid": "21674042", "kept": 0, "rejected": 0, "seconds": 37.1, "n_sentences": 21, "prompt_tokens": 2252, "output_tokens": 1318}
+{"pmid": "19824921", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "31779173", "kept": 0, "rejected": 0, "seconds": 27.5, "n_sentences": 6, "prompt_tokens": 1680, "output_tokens": 1088}
+{"pmid": "38344840", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "28707074", "kept": 0, "rejected": 0, "seconds": 19.9, "n_sentences": 1, "prompt_tokens": 1090, "output_tokens": 767}
+{"pmid": "40563965", "kept": 1, "rejected": 0, "seconds": 82.3, "n_sentences": 22, "prompt_tokens": 2343, "output_tokens": 3293}
+{"pmid": "40097724", "kept": 1, "rejected": 0, "seconds": 83.4, "n_sentences": 5, "prompt_tokens": 1663, "output_tokens": 2488}
+{"pmid": "39807855", "kept": 2, "rejected": 0, "seconds": 106.8, "n_sentences": 49, "prompt_tokens": 3281, "output_tokens": 2794}
+{"pmid": "34738042", "kept": 0, "rejected": 0, "seconds": 47.8, "n_sentences": 10, "prompt_tokens": 2659, "output_tokens": 1014}
+{"pmid": "33606763", "kept": 0, "rejected": 0, "seconds": 23.0, "n_sentences": 4, "prompt_tokens": 1522, "output_tokens": 514}
+{"pmid": "39381430", "kept": 0, "rejected": 0, "seconds": 29.9, "n_sentences": 2, "prompt_tokens": 1084, "output_tokens": 669}
+{"pmid": "12193412", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "39472584", "kept": 0, "rejected": 0, "seconds": 61.8, "n_sentences": 7, "prompt_tokens": 1705, "output_tokens": 1428}
+{"pmid": "37511120", "kept": 0, "rejected": 0, "seconds": 30.4, "n_sentences": 3, "prompt_tokens": 1406, "output_tokens": 555}
+{"pmid": "27239807", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "34204537", "kept": 0, "rejected": 0, "seconds": 65.2, "n_sentences": 12, "prompt_tokens": 2102, "output_tokens": 1515}
+{"pmid": "40633316", "kept": 9, "rejected": 0, "seconds": 235.8, "n_sentences": 14, "prompt_tokens": 3386, "output_tokens": 5849}
+{"pmid": "37046119", "kept": 1, "rejected": 0, "seconds": 149.9, "n_sentences": 25, "prompt_tokens": 2137, "output_tokens": 3472}
+{"pmid": "39707673", "kept": 1, "rejected": 0, "seconds": 89.0, "n_sentences": 5, "prompt_tokens": 1649, "output_tokens": 1876}
+{"pmid": "34047696", "kept": 0, "rejected": 0, "seconds": 32.0, "n_sentences": 4, "prompt_tokens": 1469, "output_tokens": 553}
+{"pmid": "32821879", "kept": 0, "rejected": 0, "seconds": 118.0, "n_sentences": 33, "prompt_tokens": 2315, "output_tokens": 2734}
+{"pmid": "28903338", "kept": 0, "rejected": 0, "seconds": 53.2, "n_sentences": 7, "prompt_tokens": 1737, "output_tokens": 1163}
+{"pmid": "37781042", "kept": 2, "rejected": 0, "seconds": 274.6, "n_sentences": 16, "prompt_tokens": 1958, "output_tokens": 6338}
+{"pmid": "35313074", "kept": 6, "rejected": 0, "seconds": 206.0, "n_sentences": 43, "prompt_tokens": 3387, "output_tokens": 4861}
+{"pmid": "10920270", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40041406", "kept": 0, "rejected": 0, "seconds": 13.3, "n_sentences": 1, "prompt_tokens": 1281, "output_tokens": 297}
+{"pmid": "35642042", "kept": 0, "rejected": 0, "seconds": 44.0, "n_sentences": 18, "prompt_tokens": 2190, "output_tokens": 1593}
+{"pmid": "32737651", "kept": 0, "rejected": 0, "seconds": 31.3, "n_sentences": 3, "prompt_tokens": 1429, "output_tokens": 915}
+{"pmid": "39833803", "kept": 0, "rejected": 0, "seconds": 97.2, "n_sentences": 7, "prompt_tokens": 1505, "output_tokens": 2258}
+{"pmid": "15135225", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "37657044", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "34521729", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "36912092", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "41571554", "kept": 0, "rejected": 0, "seconds": 27.9, "n_sentences": 4, "prompt_tokens": 1446, "output_tokens": 990}
+{"pmid": "42020715", "kept": 0, "rejected": 0, "seconds": 26.3, "n_sentences": 2, "prompt_tokens": 1097, "output_tokens": 1427}
+{"pmid": "33225714", "kept": 0, "rejected": 0, "seconds": 48.6, "n_sentences": 5, "prompt_tokens": 1607, "output_tokens": 2491}
+{"pmid": "32001695", "kept": 0, "rejected": 0, "seconds": 7.2, "n_sentences": 1, "prompt_tokens": 1310, "output_tokens": 293}
+{"pmid": "41466838", "kept": 0, "rejected": 0, "seconds": 43.7, "n_sentences": 6, "prompt_tokens": 1738, "output_tokens": 2113}
+{"pmid": "40319546", "kept": 1, "rejected": 0, "seconds": 25.5, "n_sentences": 3, "prompt_tokens": 1335, "output_tokens": 1219}
+{"pmid": "34155193", "kept": 1, "rejected": 0, "seconds": 81.8, "n_sentences": 40, "prompt_tokens": 3147, "output_tokens": 3962}
+{"pmid": "32839553", "kept": 0, "rejected": 0, "seconds": 51.8, "n_sentences": 7, "prompt_tokens": 1671, "output_tokens": 2622}
+{"pmid": "39537618", "kept": 1, "rejected": 0, "seconds": 72.7, "n_sentences": 48, "prompt_tokens": 3647, "output_tokens": 3261}
+{"pmid": "35450066", "kept": 1, "rejected": 0, "seconds": 70.8, "n_sentences": 41, "prompt_tokens": 3287, "output_tokens": 3155}
+{"pmid": "38347539", "kept": 0, "rejected": 0, "seconds": 16.8, "n_sentences": 3, "prompt_tokens": 1682, "output_tokens": 737}
+{"pmid": "26880576", "kept": 0, "rejected": 0, "seconds": 18.7, "n_sentences": 1, "prompt_tokens": 1411, "output_tokens": 805}
+{"pmid": "24129906", "kept": 0, "rejected": 0, "seconds": 25.3, "n_sentences": 1, "prompt_tokens": 1201, "output_tokens": 1100}
+{"pmid": "30828328", "kept": 0, "rejected": 0, "seconds": 15.8, "n_sentences": 2, "prompt_tokens": 1381, "output_tokens": 660}
+{"pmid": "34526097", "kept": 0, "rejected": 0, "seconds": 43.2, "n_sentences": 16, "prompt_tokens": 1897, "output_tokens": 2120}
+{"pmid": "35058562", "kept": 0, "rejected": 0, "seconds": 23.9, "n_sentences": 4, "prompt_tokens": 1980, "output_tokens": 1052}
+{"pmid": "40764304", "kept": 0, "rejected": 0, "seconds": 54.3, "n_sentences": 4, "prompt_tokens": 1582, "output_tokens": 2440}
+{"pmid": "40587242", "kept": 0, "rejected": 0, "seconds": 8.8, "n_sentences": 1, "prompt_tokens": 1317, "output_tokens": 335}
+{"pmid": "28183802", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "34986331", "kept": 3, "rejected": 0, "seconds": 134.8, "n_sentences": 50, "prompt_tokens": 3416, "output_tokens": 6433}
+{"pmid": "29124042", "kept": 2, "rejected": 0, "seconds": 59.9, "n_sentences": 9, "prompt_tokens": 1731, "output_tokens": 2674}
+{"pmid": "34016053", "kept": 3, "rejected": 0, "seconds": 90.0, "n_sentences": 36, "prompt_tokens": 2977, "output_tokens": 4139}
+{"pmid": "38272564", "kept": 0, "rejected": 0, "seconds": 30.0, "n_sentences": 5, "prompt_tokens": 1467, "output_tokens": 1308}
+{"pmid": "38020066", "kept": 1, "rejected": 0, "seconds": 47.7, "n_sentences": 47, "prompt_tokens": 3761, "output_tokens": 1967}
+{"pmid": "30333836", "kept": 0, "rejected": 0, "seconds": 15.3, "n_sentences": 1, "prompt_tokens": 1373, "output_tokens": 574}
+{"pmid": "36684418", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "37277149", "kept": 0, "rejected": 0, "seconds": 29.2, "n_sentences": 10, "prompt_tokens": 1799, "output_tokens": 1273}
+{"pmid": "41544444", "kept": 0, "rejected": 0, "seconds": 87.1, "n_sentences": 21, "prompt_tokens": 8339, "output_tokens": 3444}
+{"pmid": "30158636", "kept": 1, "rejected": 0, "seconds": 78.0, "n_sentences": 41, "prompt_tokens": 3284, "output_tokens": 3298}
+{"pmid": "37447273", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40539222", "kept": 0, "rejected": 0, "seconds": 37.9, "n_sentences": 2, "prompt_tokens": 1554, "output_tokens": 1655}
+{"pmid": "38292491", "kept": 0, "rejected": 0, "seconds": 25.7, "n_sentences": 5, "prompt_tokens": 1505, "output_tokens": 1059}
+{"pmid": "37426375", "kept": 1, "rejected": 0, "seconds": 36.6, "n_sentences": 1, "prompt_tokens": 1159, "output_tokens": 1531}
+{"pmid": "37223423", "kept": 0, "rejected": 0, "seconds": 15.8, "n_sentences": 6, "prompt_tokens": 1536, "output_tokens": 633}
+{"pmid": "33601339", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 5, "prompt_tokens": 1486, "output_tokens": 1008}
+{"pmid": "32294437", "kept": 0, "rejected": 0, "seconds": 13.5, "n_sentences": 3, "prompt_tokens": 1363, "output_tokens": 506}
+{"pmid": "40078969", "kept": 2, "rejected": 0, "seconds": 68.3, "n_sentences": 2, "prompt_tokens": 1429, "output_tokens": 3017}
+{"pmid": "26216125", "kept": 0, "rejected": 0, "seconds": 57.1, "n_sentences": 5, "prompt_tokens": 1709, "output_tokens": 2434}
+{"pmid": "38013279", "kept": 0, "rejected": 0, "seconds": 12.9, "n_sentences": 2, "prompt_tokens": 1341, "output_tokens": 458}
+{"pmid": "33139700", "kept": 3, "rejected": 0, "seconds": 107.6, "n_sentences": 42, "prompt_tokens": 3522, "output_tokens": 4894}
+{"pmid": "37244073", "kept": 0, "rejected": 0, "seconds": 22.9, "n_sentences": 1, "prompt_tokens": 1319, "output_tokens": 847}
+{"pmid": "30296477", "kept": 0, "rejected": 0, "seconds": 49.5, "n_sentences": 4, "prompt_tokens": 1275, "output_tokens": 2170}
+{"pmid": "33737343", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "25004162", "kept": 0, "rejected": 0, "seconds": 14.6, "n_sentences": 3, "prompt_tokens": 1424, "output_tokens": 516}
+{"pmid": "31304625", "kept": 0, "rejected": 0, "seconds": 19.1, "n_sentences": 3, "prompt_tokens": 1627, "output_tokens": 742}
+{"pmid": "35736649", "kept": 0, "rejected": 0, "seconds": 27.9, "n_sentences": 2, "prompt_tokens": 1367, "output_tokens": 1146}
+{"pmid": "37405015", "kept": 0, "rejected": 0, "seconds": 47.7, "n_sentences": 24, "prompt_tokens": 2151, "output_tokens": 2120}
+{"pmid": "37268977", "kept": 0, "rejected": 0, "seconds": 42.1, "n_sentences": 9, "prompt_tokens": 1779, "output_tokens": 1729}
+{"pmid": "35371008", "kept": 0, "rejected": 0, "seconds": 17.7, "n_sentences": 3, "prompt_tokens": 1548, "output_tokens": 686}
+{"pmid": "41495583", "kept": 0, "rejected": 0, "seconds": 38.7, "n_sentences": 7, "prompt_tokens": 1637, "output_tokens": 1600}
+{"pmid": "36834647", "kept": 0, "rejected": 0, "seconds": 19.8, "n_sentences": 1, "prompt_tokens": 1357, "output_tokens": 782}
+{"pmid": "36851515", "kept": 0, "rejected": 0, "seconds": 20.8, "n_sentences": 3, "prompt_tokens": 1365, "output_tokens": 839}
+{"pmid": "34594005", "kept": 2, "rejected": 0, "seconds": 87.9, "n_sentences": 25, "prompt_tokens": 2625, "output_tokens": 3571}
+{"pmid": "41065388", "kept": 0, "rejected": 0, "seconds": 51.4, "n_sentences": 44, "prompt_tokens": 3195, "output_tokens": 2028}
+{"pmid": "15856275", "kept": 0, "rejected": 0, "seconds": 15.4, "n_sentences": 1, "prompt_tokens": 1094, "output_tokens": 599}
+{"pmid": "38054032", "kept": 0, "rejected": 0, "seconds": 22.9, "n_sentences": 13, "prompt_tokens": 1991, "output_tokens": 869}
+{"pmid": "38431611", "kept": 0, "rejected": 0, "seconds": 12.8, "n_sentences": 1, "prompt_tokens": 1385, "output_tokens": 449}
+{"pmid": "38467629", "kept": 1, "rejected": 0, "seconds": 70.9, "n_sentences": 3, "prompt_tokens": 1457, "output_tokens": 2887}
+{"pmid": "25642965", "kept": 1, "rejected": 0, "seconds": 77.3, "n_sentences": 4, "prompt_tokens": 1501, "output_tokens": 3200}
+{"pmid": "37661814", "kept": 0, "rejected": 0, "seconds": 14.4, "n_sentences": 1, "prompt_tokens": 1376, "output_tokens": 519}
+{"pmid": "36928117", "kept": 1, "rejected": 0, "seconds": 79.5, "n_sentences": 12, "prompt_tokens": 1873, "output_tokens": 3342}
+{"pmid": "33785602", "kept": 4, "rejected": 0, "seconds": 159.8, "n_sentences": 40, "prompt_tokens": 3317, "output_tokens": 7027}
+{"pmid": "35769461", "kept": 0, "rejected": 0, "seconds": 68.9, "n_sentences": 30, "prompt_tokens": 2837, "output_tokens": 2887}
+{"pmid": "40312484", "kept": 0, "rejected": 0, "seconds": 43.0, "n_sentences": 4, "prompt_tokens": 1642, "output_tokens": 1769}
+{"pmid": "34457109", "kept": 0, "rejected": 0, "seconds": 21.0, "n_sentences": 1, "prompt_tokens": 1315, "output_tokens": 796}
+{"pmid": "35924249", "kept": 0, "rejected": 0, "seconds": 22.0, "n_sentences": 7, "prompt_tokens": 2131, "output_tokens": 755}
+{"pmid": "38443986", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "32393967", "kept": 0, "rejected": 0, "seconds": 41.5, "n_sentences": 7, "prompt_tokens": 1714, "output_tokens": 1658}
+{"pmid": "37404822", "kept": 0, "rejected": 0, "seconds": 15.8, "n_sentences": 2, "prompt_tokens": 1454, "output_tokens": 534}
+{"pmid": "21640379", "kept": 0, "rejected": 0, "seconds": 18.3, "n_sentences": 2, "prompt_tokens": 1137, "output_tokens": 687}
+{"pmid": "22566933", "kept": 2, "rejected": 0, "seconds": 45.4, "n_sentences": 5, "prompt_tokens": 1549, "output_tokens": 1843}
+{"pmid": "39027910", "kept": 0, "rejected": 0, "seconds": 57.1, "n_sentences": 36, "prompt_tokens": 2667, "output_tokens": 2206}
+{"pmid": "37333411", "kept": 1, "rejected": 0, "seconds": 67.7, "n_sentences": 40, "prompt_tokens": 3283, "output_tokens": 2594}
+{"pmid": "37128603", "kept": 10, "rejected": 2, "seconds": 219.2, "n_sentences": 36, "prompt_tokens": 2550, "output_tokens": 9219}
+{"pmid": "34166614", "kept": 0, "rejected": 0, "seconds": 45.5, "n_sentences": 17, "prompt_tokens": 1953, "output_tokens": 1728}
+{"pmid": "40305756", "kept": 2, "rejected": 0, "seconds": 81.5, "n_sentences": 13, "prompt_tokens": 2314, "output_tokens": 3094}
+{"pmid": "37795581", "kept": 0, "rejected": 0, "seconds": 14.7, "n_sentences": 1, "prompt_tokens": 1338, "output_tokens": 486}
+{"pmid": "38372470", "kept": 2, "rejected": 0, "seconds": 98.5, "n_sentences": 41, "prompt_tokens": 3213, "output_tokens": 3709}
+{"pmid": "33550279", "kept": 0, "rejected": 0, "seconds": 20.7, "n_sentences": 1, "prompt_tokens": 1371, "output_tokens": 686}
+{"pmid": "35244775", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "36575936", "kept": 0, "rejected": 0, "seconds": 33.3, "n_sentences": 2, "prompt_tokens": 1388, "output_tokens": 1038}
+{"pmid": "39662254", "kept": 0, "rejected": 0, "seconds": 28.0, "n_sentences": 3, "prompt_tokens": 1447, "output_tokens": 837}
+{"pmid": "35079728", "kept": 0, "rejected": 0, "seconds": 26.8, "n_sentences": 2, "prompt_tokens": 1396, "output_tokens": 868}
+{"pmid": "36581712", "kept": 0, "rejected": 0, "seconds": 23.6, "n_sentences": 4, "prompt_tokens": 1462, "output_tokens": 763}
+{"pmid": "35776543", "kept": 0, "rejected": 0, "seconds": 19.8, "n_sentences": 2, "prompt_tokens": 1405, "output_tokens": 554}
+{"pmid": "35393420", "kept": 0, "rejected": 0, "seconds": 16.6, "n_sentences": 1, "prompt_tokens": 1325, "output_tokens": 419}
+{"pmid": "39514658", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40211713", "kept": 0, "rejected": 0, "seconds": 71.3, "n_sentences": 12, "prompt_tokens": 2235, "output_tokens": 2327}
+{"pmid": "30996579", "kept": 0, "rejected": 0, "seconds": 19.5, "n_sentences": 3, "prompt_tokens": 1345, "output_tokens": 559}
+{"pmid": "38481432", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "35263317", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "38397403", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "31169182", "kept": 0, "rejected": 0, "seconds": 25.7, "n_sentences": 1, "prompt_tokens": 1301, "output_tokens": 699}
+{"pmid": "41656949", "kept": 2, "rejected": 0, "seconds": 188.4, "n_sentences": 15, "prompt_tokens": 2263, "output_tokens": 5646}
+{"pmid": "35588262", "kept": 0, "rejected": 0, "seconds": 61.6, "n_sentences": 6, "prompt_tokens": 1679, "output_tokens": 1436}
+{"pmid": "38990864", "kept": 0, "rejected": 0, "seconds": 81.9, "n_sentences": 38, "prompt_tokens": 2630, "output_tokens": 1866}
+{"pmid": "37724882", "kept": 0, "rejected": 0, "seconds": 21.3, "n_sentences": 2, "prompt_tokens": 1356, "output_tokens": 332}
+{"pmid": "38443455", "kept": 0, "rejected": 0, "seconds": 31.8, "n_sentences": 5, "prompt_tokens": 1451, "output_tokens": 662}
+{"pmid": "33510074", "kept": 5, "rejected": 0, "seconds": 131.5, "n_sentences": 6, "prompt_tokens": 1474, "output_tokens": 3292}
+{"pmid": "40932258", "kept": 0, "rejected": 0, "seconds": 25.5, "n_sentences": 1, "prompt_tokens": 1335, "output_tokens": 453}
+{"pmid": "33569478", "kept": 1, "rejected": 0, "seconds": 193.1, "n_sentences": 16, "prompt_tokens": 1988, "output_tokens": 4760}
+{"pmid": "31932809", "kept": 2, "rejected": 0, "seconds": 205.1, "n_sentences": 50, "prompt_tokens": 3287, "output_tokens": 4892}
+{"pmid": "41261285", "kept": 0, "rejected": 0, "seconds": 27.6, "n_sentences": 2, "prompt_tokens": 1470, "output_tokens": 497}
+{"pmid": "37468461", "kept": 0, "rejected": 0, "seconds": 33.5, "n_sentences": 2, "prompt_tokens": 1379, "output_tokens": 736}
+{"pmid": "38910965", "kept": 0, "rejected": 0, "seconds": 24.7, "n_sentences": 4, "prompt_tokens": 1376, "output_tokens": 480}
+{"pmid": "30068545", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "38356482", "kept": 1, "rejected": 0, "seconds": 133.0, "n_sentences": 6, "prompt_tokens": 1603, "output_tokens": 3249}
+{"pmid": "39661729", "kept": 0, "rejected": 0, "seconds": 39.7, "n_sentences": 4, "prompt_tokens": 1497, "output_tokens": 852}
+{"pmid": "35013224", "kept": 3, "rejected": 0, "seconds": 201.2, "n_sentences": 45, "prompt_tokens": 3306, "output_tokens": 5174}
+{"pmid": "37007714", "kept": 2, "rejected": 0, "seconds": 63.2, "n_sentences": 4, "prompt_tokens": 1445, "output_tokens": 1396}
+{"pmid": "36233180", "kept": 0, "rejected": 0, "seconds": 51.3, "n_sentences": 5, "prompt_tokens": 1586, "output_tokens": 1155}
+{"pmid": "33399536", "kept": 0, "rejected": 0, "seconds": 34.2, "n_sentences": 5, "prompt_tokens": 1569, "output_tokens": 705}
+{"pmid": "41135646", "kept": 0, "rejected": 0, "seconds": 30.4, "n_sentences": 2, "prompt_tokens": 1291, "output_tokens": 601}
+{"pmid": "35878025", "kept": 0, "rejected": 0, "seconds": 101.5, "n_sentences": 2, "prompt_tokens": 1400, "output_tokens": 2483}
+{"pmid": "38965803", "kept": 0, "rejected": 0, "seconds": 74.2, "n_sentences": 14, "prompt_tokens": 1611, "output_tokens": 1825}
+{"pmid": "40335763", "kept": 4, "rejected": 0, "seconds": 130.8, "n_sentences": 50, "prompt_tokens": 3207, "output_tokens": 3270}
+{"pmid": "39862711", "kept": 0, "rejected": 0, "seconds": 40.3, "n_sentences": 3, "prompt_tokens": 1490, "output_tokens": 858}
+{"pmid": "41634380", "kept": 4, "rejected": 0, "seconds": 124.4, "n_sentences": 5, "prompt_tokens": 1671, "output_tokens": 3152}
+{"pmid": "32541358", "kept": 0, "rejected": 0, "seconds": 64.1, "n_sentences": 4, "prompt_tokens": 1469, "output_tokens": 1503}
+{"pmid": "38643201", "kept": 0, "rejected": 0, "seconds": 30.5, "n_sentences": 4, "prompt_tokens": 1731, "output_tokens": 645}
+{"pmid": "37086853", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "39237909", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "37779442", "kept": 0, "rejected": 0, "seconds": 29.1, "n_sentences": 2, "prompt_tokens": 1328, "output_tokens": 569}
+{"pmid": "33833757", "kept": 2, "rejected": 0, "seconds": 128.7, "n_sentences": 35, "prompt_tokens": 3118, "output_tokens": 2983}
+{"pmid": "38396626", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "34594327", "kept": 0, "rejected": 0, "seconds": 20.2, "n_sentences": 1, "prompt_tokens": 1382, "output_tokens": 310}
+{"pmid": "41808121", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "32709741", "kept": 0, "rejected": 0, "seconds": 78.5, "n_sentences": 4, "prompt_tokens": 1561, "output_tokens": 1873}
+{"pmid": "40025162", "kept": 0, "rejected": 0, "seconds": 132.4, "n_sentences": 9, "prompt_tokens": 1774, "output_tokens": 3291}
+{"pmid": "39461948", "kept": 0, "rejected": 0, "seconds": 51.1, "n_sentences": 2, "prompt_tokens": 1367, "output_tokens": 1055}
+{"pmid": "35436994", "kept": 0, "rejected": 0, "seconds": 31.0, "n_sentences": 4, "prompt_tokens": 1438, "output_tokens": 674}
+{"pmid": "36853051", "kept": 0, "rejected": 0, "seconds": 102.8, "n_sentences": 49, "prompt_tokens": 3694, "output_tokens": 2394}
+{"pmid": "35089988", "kept": 0, "rejected": 0, "seconds": 27.8, "n_sentences": 2, "prompt_tokens": 1512, "output_tokens": 458}
+{"pmid": "30101190", "kept": 0, "rejected": 0, "seconds": 106.2, "n_sentences": 3, "prompt_tokens": 1654, "output_tokens": 2609}
+{"pmid": "41251948", "kept": 2, "rejected": 0, "seconds": 110.4, "n_sentences": 2, "prompt_tokens": 1187, "output_tokens": 2551}
+{"pmid": "40990218", "kept": 1, "rejected": 0, "seconds": 56.9, "n_sentences": 6, "prompt_tokens": 1692, "output_tokens": 1229}
+{"pmid": "37705516", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "33680910", "kept": 0, "rejected": 0, "seconds": 45.2, "n_sentences": 1, "prompt_tokens": 1384, "output_tokens": 1018}
+{"pmid": "40810525", "kept": 0, "rejected": 0, "seconds": 81.6, "n_sentences": 28, "prompt_tokens": 2652, "output_tokens": 1916}
+{"pmid": "35642672", "kept": 0, "rejected": 0, "seconds": 107.5, "n_sentences": 2, "prompt_tokens": 1396, "output_tokens": 2499}
+{"pmid": "37937831", "kept": 0, "rejected": 0, "seconds": 128.7, "n_sentences": 41, "prompt_tokens": 3411, "output_tokens": 3073}
+{"pmid": "28018864", "kept": 6, "rejected": 0, "seconds": 284.8, "n_sentences": 14, "prompt_tokens": 1995, "output_tokens": 7592}
+{"pmid": "34887391", "kept": 0, "rejected": 0, "seconds": 74.7, "n_sentences": 18, "prompt_tokens": 2025, "output_tokens": 1874}
+{"pmid": "38350390", "kept": 0, "rejected": 0, "seconds": 25.4, "n_sentences": 2, "prompt_tokens": 1346, "output_tokens": 423}
+{"pmid": "36178315", "kept": 0, "rejected": 0, "seconds": 39.8, "n_sentences": 1, "prompt_tokens": 1348, "output_tokens": 879}
+{"pmid": "36217001", "kept": 0, "rejected": 0, "seconds": 46.1, "n_sentences": 5, "prompt_tokens": 1853, "output_tokens": 1036}
+{"pmid": "34713375", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "36077343", "kept": 0, "rejected": 0, "seconds": 78.2, "n_sentences": 2, "prompt_tokens": 1395, "output_tokens": 1924}
+{"pmid": "36248614", "kept": 0, "rejected": 0, "seconds": 20.6, "n_sentences": 1, "prompt_tokens": 1360, "output_tokens": 340}
+{"pmid": "26759379", "kept": 0, "rejected": 0, "seconds": 82.6, "n_sentences": 15, "prompt_tokens": 2055, "output_tokens": 2090}
+{"pmid": "22969768", "kept": 0, "rejected": 0, "seconds": 44.0, "n_sentences": 1, "prompt_tokens": 1369, "output_tokens": 960}
+{"pmid": "41387722", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "36323660", "kept": 0, "rejected": 0, "seconds": 140.4, "n_sentences": 27, "prompt_tokens": 2624, "output_tokens": 3665}
+{"pmid": "35189637", "kept": 0, "rejected": 0, "seconds": 92.5, "n_sentences": 2, "prompt_tokens": 1516, "output_tokens": 2264}
+{"pmid": "39413183", "kept": 0, "rejected": 0, "seconds": 124.6, "n_sentences": 40, "prompt_tokens": 3010, "output_tokens": 2977}
+{"pmid": "19193215", "kept": 0, "rejected": 0, "seconds": 33.5, "n_sentences": 1, "prompt_tokens": 1341, "output_tokens": 660}
+{"pmid": "35278083", "kept": 0, "rejected": 0, "seconds": 169.3, "n_sentences": 4, "prompt_tokens": 1420, "output_tokens": 4223}
+{"pmid": "37379839", "kept": 0, "rejected": 0, "seconds": 91.8, "n_sentences": 33, "prompt_tokens": 3355, "output_tokens": 2020}
+{"pmid": "40191696", "kept": 0, "rejected": 0, "seconds": 72.4, "n_sentences": 32, "prompt_tokens": 3036, "output_tokens": 1649}
+{"pmid": "22277942", "kept": 1, "rejected": 0, "seconds": 88.7, "n_sentences": 2, "prompt_tokens": 1482, "output_tokens": 1991}
+{"pmid": "33553177", "kept": 0, "rejected": 0, "seconds": 35.1, "n_sentences": 3, "prompt_tokens": 1470, "output_tokens": 754}
+{"pmid": "41547848", "kept": 4, "rejected": 0, "seconds": 258.3, "n_sentences": 35, "prompt_tokens": 2562, "output_tokens": 6656}
+{"pmid": "38363679", "kept": 0, "rejected": 0, "seconds": 45.5, "n_sentences": 2, "prompt_tokens": 1372, "output_tokens": 933}
+{"pmid": "36499305", "kept": 0, "rejected": 0, "seconds": 139.5, "n_sentences": 7, "prompt_tokens": 2114, "output_tokens": 3408}
+{"pmid": "39599810", "kept": 0, "rejected": 0, "seconds": 37.7, "n_sentences": 2, "prompt_tokens": 1404, "output_tokens": 787}
+{"pmid": "38175694", "kept": 0, "rejected": 0, "seconds": 54.5, "n_sentences": 11, "prompt_tokens": 1840, "output_tokens": 1331}
+{"pmid": "41486731", "kept": 0, "rejected": 0, "seconds": 74.9, "n_sentences": 12, "prompt_tokens": 1960, "output_tokens": 1816}
+{"pmid": "29879808", "kept": 0, "rejected": 0, "seconds": 25.2, "n_sentences": 1, "prompt_tokens": 1835, "output_tokens": 415}
+{"pmid": "35725560", "kept": 0, "rejected": 0, "seconds": 55.0, "n_sentences": 1, "prompt_tokens": 1277, "output_tokens": 1214}
+{"pmid": "34557022", "kept": 0, "rejected": 0, "seconds": 52.1, "n_sentences": 2, "prompt_tokens": 1456, "output_tokens": 1243}
+{"pmid": "39545058", "kept": 2, "rejected": 0, "seconds": 86.5, "n_sentences": 1, "prompt_tokens": 1427, "output_tokens": 1980}
+{"pmid": "39532850", "kept": 0, "rejected": 0, "seconds": 31.3, "n_sentences": 2, "prompt_tokens": 1613, "output_tokens": 580}
+{"pmid": "39601593", "kept": 0, "rejected": 0, "seconds": 24.7, "n_sentences": 2, "prompt_tokens": 1479, "output_tokens": 486}
+{"pmid": "36644379", "kept": 9, "rejected": 0, "seconds": 216.6, "n_sentences": 18, "prompt_tokens": 2151, "output_tokens": 5787}
+{"pmid": "39466641", "kept": 1, "rejected": 0, "seconds": 179.4, "n_sentences": 40, "prompt_tokens": 3856, "output_tokens": 4287}
+{"pmid": "39607828", "kept": 0, "rejected": 0, "seconds": 66.9, "n_sentences": 3, "prompt_tokens": 1576, "output_tokens": 1521}
+{"pmid": "38459007", "kept": 13, "rejected": 0, "seconds": 352.3, "n_sentences": 42, "prompt_tokens": 3152, "output_tokens": 9416}
+{"pmid": "40015636", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "34809467", "kept": 0, "rejected": 0, "seconds": 43.3, "n_sentences": 6, "prompt_tokens": 1870, "output_tokens": 884}
+{"pmid": "26119739", "kept": 0, "rejected": 0, "seconds": 90.5, "n_sentences": 4, "prompt_tokens": 1440, "output_tokens": 2207}
+{"pmid": "39602262", "kept": 0, "rejected": 0, "seconds": 25.8, "n_sentences": 1, "prompt_tokens": 1310, "output_tokens": 461}
+{"pmid": "33849980", "kept": 0, "rejected": 0, "seconds": 41.1, "n_sentences": 2, "prompt_tokens": 1483, "output_tokens": 841}
+{"pmid": "30206189", "kept": 0, "rejected": 0, "seconds": 20.3, "n_sentences": 1, "prompt_tokens": 1413, "output_tokens": 340}
+{"pmid": "37592336", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "37721265", "kept": 0, "rejected": 0, "seconds": 17.4, "n_sentences": 1, "prompt_tokens": 1352, "output_tokens": 277}
+{"pmid": "36480167", "kept": 0, "rejected": 0, "seconds": 37.7, "n_sentences": 4, "prompt_tokens": 1408, "output_tokens": 827}
+{"pmid": "27840602", "kept": 0, "rejected": 0, "seconds": 50.7, "n_sentences": 5, "prompt_tokens": 1760, "output_tokens": 1157}
+{"pmid": "36319843", "kept": 0, "rejected": 0, "seconds": 34.5, "n_sentences": 1, "prompt_tokens": 1364, "output_tokens": 704}
+{"pmid": "40538765", "kept": 0, "rejected": 0, "seconds": 86.7, "n_sentences": 16, "prompt_tokens": 2026, "output_tokens": 2151}
+{"pmid": "26669264", "kept": 0, "rejected": 0, "seconds": 86.3, "n_sentences": 18, "prompt_tokens": 2192, "output_tokens": 2105}
+{"pmid": "36374856", "kept": 0, "rejected": 0, "seconds": 53.4, "n_sentences": 2, "prompt_tokens": 1409, "output_tokens": 1116}
+{"pmid": "30919591", "kept": 0, "rejected": 0, "seconds": 35.2, "n_sentences": 3, "prompt_tokens": 1298, "output_tokens": 770}
+{"pmid": "35359922", "kept": 1, "rejected": 0, "seconds": 64.2, "n_sentences": 2, "prompt_tokens": 1363, "output_tokens": 1338}
+{"pmid": "32393743", "kept": 0, "rejected": 0, "seconds": 19.6, "n_sentences": 1, "prompt_tokens": 1296, "output_tokens": 327}
+{"pmid": "36348405", "kept": 0, "rejected": 0, "seconds": 39.6, "n_sentences": 2, "prompt_tokens": 1438, "output_tokens": 857}
+{"pmid": "35349485", "kept": 0, "rejected": 0, "seconds": 47.6, "n_sentences": 1, "prompt_tokens": 1352, "output_tokens": 1064}
+{"pmid": "36278864", "kept": 0, "rejected": 0, "seconds": 88.9, "n_sentences": 24, "prompt_tokens": 2717, "output_tokens": 2087}
+{"pmid": "33585555", "kept": 0, "rejected": 0, "seconds": 21.3, "n_sentences": 1, "prompt_tokens": 1521, "output_tokens": 339}
+{"pmid": "20123962", "kept": 0, "rejected": 0, "seconds": 25.5, "n_sentences": 1, "prompt_tokens": 1437, "output_tokens": 499}
+{"pmid": "36793476", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "24505389", "kept": 0, "rejected": 0, "seconds": 37.7, "n_sentences": 2, "prompt_tokens": 1629, "output_tokens": 742}
+{"pmid": "39436864", "kept": 0, "rejected": 0, "seconds": 15.5, "n_sentences": 3, "prompt_tokens": 1796, "output_tokens": 366}
+{"pmid": "37090742", "kept": 0, "rejected": 0, "seconds": 35.5, "n_sentences": 1, "prompt_tokens": 1374, "output_tokens": 807}
+{"pmid": "38005886", "kept": 0, "rejected": 0, "seconds": 142.1, "n_sentences": 41, "prompt_tokens": 3072, "output_tokens": 3592}
+{"pmid": "25915405", "kept": 3, "rejected": 0, "seconds": 148.5, "n_sentences": 7, "prompt_tokens": 1686, "output_tokens": 3767}
+{"pmid": "39018756", "kept": 1, "rejected": 0, "seconds": 94.4, "n_sentences": 2, "prompt_tokens": 1120, "output_tokens": 2231}
+{"pmid": "29354237", "kept": 0, "rejected": 0, "seconds": 27.7, "n_sentences": 2, "prompt_tokens": 1908, "output_tokens": 520}
+{"pmid": "32512843", "kept": 0, "rejected": 0, "seconds": 33.7, "n_sentences": 1, "prompt_tokens": 1305, "output_tokens": 699}
+{"pmid": "32134180", "kept": 0, "rejected": 0, "seconds": 32.7, "n_sentences": 3, "prompt_tokens": 1484, "output_tokens": 698}
+{"pmid": "31313503", "kept": 0, "rejected": 0, "seconds": 35.0, "n_sentences": 2, "prompt_tokens": 1539, "output_tokens": 738}
+{"pmid": "34795807", "kept": 3, "rejected": 0, "seconds": 159.4, "n_sentences": 5, "prompt_tokens": 1550, "output_tokens": 4063}
+{"pmid": "35273168", "kept": 0, "rejected": 0, "seconds": 94.5, "n_sentences": 4, "prompt_tokens": 2185, "output_tokens": 2185}
+{"pmid": "29259162", "kept": 0, "rejected": 0, "seconds": 88.3, "n_sentences": 6, "prompt_tokens": 1819, "output_tokens": 2051}
+{"pmid": "38704692", "kept": 0, "rejected": 0, "seconds": 96.7, "n_sentences": 24, "prompt_tokens": 2454, "output_tokens": 2429}
+{"pmid": "39384697", "kept": 0, "rejected": 0, "seconds": 40.7, "n_sentences": 1, "prompt_tokens": 1407, "output_tokens": 852}
+{"pmid": "36216581", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "41297414", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "35474906", "kept": 0, "rejected": 0, "seconds": 51.7, "n_sentences": 5, "prompt_tokens": 1363, "output_tokens": 1233}
+{"pmid": "36246559", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "40410143", "kept": 0, "rejected": 0, "seconds": 127.7, "n_sentences": 33, "prompt_tokens": 2926, "output_tokens": 3183}
+{"pmid": "26440150", "kept": 0, "rejected": 0, "seconds": 62.5, "n_sentences": 4, "prompt_tokens": 1566, "output_tokens": 1437}
+{"pmid": "32992478", "kept": 2, "rejected": 0, "seconds": 76.0, "n_sentences": 2, "prompt_tokens": 1371, "output_tokens": 1794}
+{"pmid": "33593981", "kept": 0, "rejected": 0, "seconds": 23.0, "n_sentences": 1, "prompt_tokens": 1301, "output_tokens": 397}
+{"pmid": "37957902", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "39638799", "kept": 0, "rejected": 0, "seconds": 58.3, "n_sentences": 6, "prompt_tokens": 1513, "output_tokens": 1338}
+{"pmid": "36230930", "kept": 0, "rejected": 0, "seconds": 25.6, "n_sentences": 1, "prompt_tokens": 1361, "output_tokens": 454}
+{"pmid": "35766265", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "35819196", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "40336101", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "38410243", "kept": 0, "rejected": 0, "seconds": 35.7, "n_sentences": 1, "prompt_tokens": 1432, "output_tokens": 777}
+{"pmid": "25344812", "kept": 0, "rejected": 0, "seconds": 78.4, "n_sentences": 11, "prompt_tokens": 1810, "output_tokens": 1938}
+{"pmid": "28223986", "kept": 1, "rejected": 0, "seconds": 64.7, "n_sentences": 2, "prompt_tokens": 1466, "output_tokens": 1372}
+{"pmid": "40747213", "kept": 1, "rejected": 0, "seconds": 160.3, "n_sentences": 50, "prompt_tokens": 3233, "output_tokens": 3824}
+{"pmid": "37372417", "kept": 0, "rejected": 0, "seconds": 89.7, "n_sentences": 1, "prompt_tokens": 1301, "output_tokens": 2030}
+{"pmid": "31251788", "kept": 0, "rejected": 0, "seconds": 38.9, "n_sentences": 4, "prompt_tokens": 1738, "output_tokens": 811}
+{"pmid": "37056241", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "35885962", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "41271696", "kept": 0, "rejected": 0, "seconds": 21.7, "n_sentences": 2, "prompt_tokens": 1329, "output_tokens": 395}
+{"pmid": "34835333", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "22034612", "kept": 0, "rejected": 0, "seconds": 30.4, "n_sentences": 1, "prompt_tokens": 1527, "output_tokens": 611}
+{"pmid": "28273117", "kept": 0, "rejected": 0, "seconds": 26.8, "n_sentences": 1, "prompt_tokens": 1314, "output_tokens": 537}
+{"pmid": "39814799", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "41520142", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "41427371", "kept": 0, "rejected": 0, "seconds": 27.9, "n_sentences": 2, "prompt_tokens": 1263, "output_tokens": 550}
+{"pmid": "41284150", "kept": 1, "rejected": 0, "seconds": 59.8, "n_sentences": 1, "prompt_tokens": 1176, "output_tokens": 1298}
+{"pmid": "38303713", "kept": 1, "rejected": 0, "seconds": 148.8, "n_sentences": 40, "prompt_tokens": 3285, "output_tokens": 3680}
+{"pmid": "41313434", "kept": 0, "rejected": 0, "seconds": 117.4, "n_sentences": 2, "prompt_tokens": 1425, "output_tokens": 2803}
+{"pmid": "37384298", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "36429004", "kept": 0, "rejected": 0, "seconds": 25.6, "n_sentences": 1, "prompt_tokens": 1356, "output_tokens": 447}
+{"pmid": "37191809", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "40537002", "kept": 2, "rejected": 0, "seconds": 92.9, "n_sentences": 13, "prompt_tokens": 2422, "output_tokens": 2208}
+{"pmid": "35326404", "kept": 0, "rejected": 0, "seconds": 68.3, "n_sentences": 2, "prompt_tokens": 1457, "output_tokens": 1607}
+{"pmid": "36185996", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "34337382", "kept": 3, "rejected": 0, "seconds": 157.2, "n_sentences": 11, "prompt_tokens": 2014, "output_tokens": 4024}
+{"pmid": "41593707", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "36836134", "kept": 0, "rejected": 0, "seconds": 48.6, "n_sentences": 2, "prompt_tokens": 1387, "output_tokens": 997}
+{"pmid": "37998338", "kept": 0, "rejected": 0, "seconds": 43.5, "n_sentences": 1, "prompt_tokens": 1353, "output_tokens": 992}
+{"pmid": "35211119", "kept": 0, "rejected": 0, "seconds": 32.7, "n_sentences": 1, "prompt_tokens": 1390, "output_tokens": 691}
+{"pmid": "40196359", "kept": 0, "rejected": 0, "seconds": 41.9, "n_sentences": 1, "prompt_tokens": 1312, "output_tokens": 897}
+{"pmid": "33281142", "kept": 0, "rejected": 0, "seconds": 30.1, "n_sentences": 1, "prompt_tokens": 1351, "output_tokens": 608}
+{"pmid": "24899588", "kept": 1, "rejected": 0, "seconds": 72.6, "n_sentences": 3, "prompt_tokens": 1320, "output_tokens": 1553}
+{"pmid": "36103568", "kept": 0, "rejected": 0, "seconds": 72.0, "n_sentences": 4, "prompt_tokens": 1649, "output_tokens": 1754}
+{"pmid": "37729408", "kept": 0, "rejected": 0, "seconds": 21.4, "n_sentences": 1, "prompt_tokens": 1300, "output_tokens": 356}
+{"pmid": "35013136", "kept": 0, "rejected": 0, "seconds": 69.8, "n_sentences": 32, "prompt_tokens": 3118, "output_tokens": 1559}
+{"pmid": "40100101", "kept": 0, "rejected": 0, "seconds": 39.5, "n_sentences": 1, "prompt_tokens": 1334, "output_tokens": 781}
+{"pmid": "38027811", "kept": 0, "rejected": 0, "seconds": 43.5, "n_sentences": 1, "prompt_tokens": 1041, "output_tokens": 992}
+{"pmid": "39781458", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "40158257", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "37325650", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "35337341", "kept": 0, "rejected": 0, "seconds": 53.6, "n_sentences": 8, "prompt_tokens": 1521, "output_tokens": 1272}
+{"pmid": "37095396", "kept": 3, "rejected": 0, "seconds": 143.6, "n_sentences": 14, "prompt_tokens": 2272, "output_tokens": 3601}
+{"pmid": "37051019", "kept": 0, "rejected": 0, "seconds": 41.5, "n_sentences": 1, "prompt_tokens": 1523, "output_tokens": 836}
+{"pmid": "37181897", "kept": 4, "rejected": 0, "seconds": 162.6, "n_sentences": 10, "prompt_tokens": 1915, "output_tokens": 4087}
+{"pmid": "37888548", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "38405915", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "37107296", "kept": 0, "rejected": 0, "seconds": 100.3, "n_sentences": 5, "prompt_tokens": 1754, "output_tokens": 2429}
+{"pmid": "38001788", "kept": 0, "rejected": 0, "seconds": 62.3, "n_sentences": 1, "prompt_tokens": 1348, "output_tokens": 1442}
+{"pmid": "38004195", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "41345640", "kept": 3, "rejected": 0, "seconds": 103.0, "n_sentences": 10, "prompt_tokens": 1600, "output_tokens": 2496}
+{"pmid": "34490261", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "34209674", "kept": 1, "rejected": 0, "seconds": 142.6, "n_sentences": 8, "prompt_tokens": 1744, "output_tokens": 3494}
+{"pmid": "40410903", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "41708627", "kept": 1, "rejected": 0, "seconds": 242.1, "n_sentences": 41, "prompt_tokens": 3259, "output_tokens": 5959}
+{"pmid": "41663648", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "31666998", "kept": 0, "rejected": 0, "seconds": 48.0, "n_sentences": 2, "prompt_tokens": 1253, "output_tokens": 1005}
+{"pmid": "35732639", "kept": 0, "rejected": 0, "seconds": 19.7, "n_sentences": 1, "prompt_tokens": 1339, "output_tokens": 312}
+{"pmid": "32270034", "kept": 0, "rejected": 0, "seconds": 34.5, "n_sentences": 1, "prompt_tokens": 1333, "output_tokens": 749}
+{"pmid": "27350062", "kept": 0, "rejected": 0, "seconds": 36.7, "n_sentences": 3, "prompt_tokens": 1627, "output_tokens": 845}
+{"pmid": "29155878", "kept": 4, "rejected": 0, "seconds": 212.8, "n_sentences": 6, "prompt_tokens": 1615, "output_tokens": 5352}
+{"pmid": "36889081", "kept": 1, "rejected": 5, "seconds": 139.3, "n_sentences": 3, "prompt_tokens": 1594, "output_tokens": 3554}
+{"pmid": "35869556", "kept": 0, "rejected": 0, "seconds": 22.9, "n_sentences": 1, "prompt_tokens": 1352, "output_tokens": 359}
+{"pmid": "38004640", "kept": 0, "rejected": 0, "seconds": 41.6, "n_sentences": 1, "prompt_tokens": 1324, "output_tokens": 920}
+{"pmid": "39668245", "kept": 1, "rejected": 0, "seconds": 94.1, "n_sentences": 4, "prompt_tokens": 1525, "output_tokens": 2136}
+{"pmid": "35102208", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "39974584", "kept": 0, "rejected": 0, "seconds": 34.1, "n_sentences": 1, "prompt_tokens": 1290, "output_tokens": 643}
+{"pmid": "25299122", "kept": 0, "rejected": 0, "seconds": 40.7, "n_sentences": 2, "prompt_tokens": 1592, "output_tokens": 903}
+{"pmid": "39430538", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "35887297", "kept": 0, "rejected": 0, "seconds": 41.3, "n_sentences": 1, "prompt_tokens": 1417, "output_tokens": 919}
+{"pmid": "24940883", "kept": 0, "rejected": 0, "seconds": 42.8, "n_sentences": 9, "prompt_tokens": 1889, "output_tokens": 1012}
+{"pmid": "39730675", "kept": 0, "rejected": 0, "seconds": 36.3, "n_sentences": 1, "prompt_tokens": 1418, "output_tokens": 802}
+{"pmid": "38833034", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "37771774", "kept": 1, "rejected": 0, "seconds": 110.9, "n_sentences": 17, "prompt_tokens": 2319, "output_tokens": 2553}
+{"pmid": "37240354", "kept": 0, "rejected": 0, "seconds": 46.8, "n_sentences": 1, "prompt_tokens": 1358, "output_tokens": 1033}
+{"pmid": "28414768", "kept": 0, "rejected": 0, "seconds": 26.6, "n_sentences": 1, "prompt_tokens": 1346, "output_tokens": 545}
+{"pmid": "31125342", "kept": 0, "rejected": 0, "seconds": 26.7, "n_sentences": 2, "prompt_tokens": 1365, "output_tokens": 511}
+{"pmid": "28934360", "kept": 0, "rejected": 0, "seconds": 31.8, "n_sentences": 2, "prompt_tokens": 1447, "output_tokens": 636}
+{"pmid": "41639038", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "23536811", "kept": 0, "rejected": 0, "seconds": 30.3, "n_sentences": 2, "prompt_tokens": 1407, "output_tokens": 606}
+{"pmid": "24586553", "kept": 1, "rejected": 0, "seconds": 66.5, "n_sentences": 2, "prompt_tokens": 1377, "output_tokens": 1447}
+{"pmid": "37790484", "kept": 0, "rejected": 0, "seconds": 170.3, "n_sentences": 19, "prompt_tokens": 2488, "output_tokens": 4304}
+{"pmid": "40448451", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "40270680", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "38130648", "kept": 2, "rejected": 0, "seconds": 135.8, "n_sentences": 6, "prompt_tokens": 1494, "output_tokens": 3209}
+{"pmid": "36672163", "kept": 0, "rejected": 0, "seconds": 23.0, "n_sentences": 1, "prompt_tokens": 1347, "output_tokens": 402}
+{"pmid": "40623816", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "36802406", "kept": 0, "rejected": 0, "seconds": 24.6, "n_sentences": 4, "prompt_tokens": 1737, "output_tokens": 441}
+{"pmid": "41404804", "kept": 0, "rejected": 0, "seconds": 49.8, "n_sentences": 1, "prompt_tokens": 1385, "output_tokens": 1109}
+{"pmid": "37762276", "kept": 0, "rejected": 0, "seconds": 32.2, "n_sentences": 1, "prompt_tokens": 1319, "output_tokens": 652}
+{"pmid": "40620049", "kept": 0, "rejected": 0, "seconds": 58.9, "n_sentences": 29, "prompt_tokens": 2662, "output_tokens": 1286}
+{"pmid": "35832191", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "37720545", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 1, "prompt_tokens": 1428, "output_tokens": 458}
+{"pmid": "40093957", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "35665406", "kept": 1, "rejected": 0, "seconds": 56.4, "n_sentences": 1, "prompt_tokens": 1360, "output_tokens": 1204}
+{"pmid": "38052991", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "30769920", "kept": 0, "rejected": 0, "seconds": 32.7, "n_sentences": 1, "prompt_tokens": 1379, "output_tokens": 722}
+{"pmid": "34442337", "kept": 0, "rejected": 0, "seconds": 25.1, "n_sentences": 1, "prompt_tokens": 1354, "output_tokens": 466}
+{"pmid": "37508398", "kept": 0, "rejected": 0, "seconds": 78.5, "n_sentences": 8, "prompt_tokens": 1833, "output_tokens": 1953}
+{"pmid": "39641818", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "37869102", "kept": 0, "rejected": 0, "seconds": 44.5, "n_sentences": 2, "prompt_tokens": 1417, "output_tokens": 926}
+{"pmid": "31042779", "kept": 0, "rejected": 0, "seconds": 35.2, "n_sentences": 1, "prompt_tokens": 1382, "output_tokens": 760}
+{"pmid": "39778404", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "41751579", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40936183", "kept": 2, "rejected": 0, "seconds": 152.7, "n_sentences": 5, "prompt_tokens": 1690, "output_tokens": 3861}
+{"pmid": "34068146", "kept": 0, "rejected": 0, "seconds": 56.8, "n_sentences": 1, "prompt_tokens": 1493, "output_tokens": 1219}
+{"pmid": "39499013", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "33789347", "kept": 0, "rejected": 0, "seconds": 23.1, "n_sentences": 1, "prompt_tokens": 1363, "output_tokens": 437}
+{"pmid": "40955798", "kept": 0, "rejected": 0, "seconds": 26.2, "n_sentences": 1, "prompt_tokens": 1239, "output_tokens": 526}
+{"pmid": "38125638", "kept": 0, "rejected": 0, "seconds": 79.5, "n_sentences": 11, "prompt_tokens": 1994, "output_tokens": 1937}
+{"pmid": "27471474", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "33815360", "kept": 0, "rejected": 0, "seconds": 29.9, "n_sentences": 2, "prompt_tokens": 1338, "output_tokens": 563}
+{"pmid": "41703899", "kept": 0, "rejected": 0, "seconds": 24.0, "n_sentences": 3, "prompt_tokens": 1377, "output_tokens": 442}
+{"pmid": "39034372", "kept": 1, "rejected": 0, "seconds": 125.8, "n_sentences": 9, "prompt_tokens": 1936, "output_tokens": 3014}
+{"pmid": "41267150", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "30287480", "kept": 0, "rejected": 0, "seconds": 34.4, "n_sentences": 1, "prompt_tokens": 1350, "output_tokens": 683}
+{"pmid": "40211074", "kept": 0, "rejected": 0, "seconds": 42.3, "n_sentences": 1, "prompt_tokens": 1460, "output_tokens": 927}
+{"pmid": "37508490", "kept": 0, "rejected": 0, "seconds": 33.2, "n_sentences": 1, "prompt_tokens": 1274, "output_tokens": 678}
+{"pmid": "36982526", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "38525436", "kept": 0, "rejected": 0, "seconds": 34.6, "n_sentences": 1, "prompt_tokens": 1402, "output_tokens": 735}
+{"pmid": "35748543", "kept": 0, "rejected": 0, "seconds": 33.5, "n_sentences": 5, "prompt_tokens": 1546, "output_tokens": 720}
+{"pmid": "40660343", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "35326505", "kept": 1, "rejected": 0, "seconds": 59.8, "n_sentences": 1, "prompt_tokens": 1460, "output_tokens": 1247}
+{"pmid": "23383239", "kept": 4, "rejected": 0, "seconds": 106.6, "n_sentences": 2, "prompt_tokens": 1464, "output_tokens": 2596}
+{"pmid": "34422810", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "35638819", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "34993201", "kept": 0, "rejected": 0, "seconds": 191.0, "n_sentences": 40, "prompt_tokens": 4147, "output_tokens": 4941}
+{"pmid": "36338835", "kept": 0, "rejected": 0, "seconds": 36.0, "n_sentences": 1, "prompt_tokens": 1372, "output_tokens": 693}
+{"pmid": "39507763", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "26578881", "kept": 1, "rejected": 0, "seconds": 178.0, "n_sentences": 10, "prompt_tokens": 1923, "output_tokens": 4507}
+{"pmid": "36430958", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "37910503", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "41319264", "kept": 1, "rejected": 0, "seconds": 107.9, "n_sentences": 1, "prompt_tokens": 1501, "output_tokens": 2370}
+{"pmid": "32653518", "kept": 1, "rejected": 0, "seconds": 74.6, "n_sentences": 1, "prompt_tokens": 1329, "output_tokens": 1645}
+{"pmid": "33440157", "kept": 0, "rejected": 0, "seconds": 28.1, "n_sentences": 3, "prompt_tokens": 1456, "output_tokens": 546}
+{"pmid": "40074929", "kept": 0, "rejected": 0, "seconds": 49.9, "n_sentences": 2, "prompt_tokens": 1432, "output_tokens": 1111}
+{"pmid": "21566747", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "34646390", "kept": 0, "rejected": 0, "seconds": 61.6, "n_sentences": 8, "prompt_tokens": 1983, "output_tokens": 1420}
+{"pmid": "41744788", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "37034684", "kept": 0, "rejected": 0, "seconds": 57.4, "n_sentences": 3, "prompt_tokens": 1331, "output_tokens": 1245}
+{"pmid": "34905508", "kept": 0, "rejected": 0, "seconds": 237.9, "n_sentences": 24, "prompt_tokens": 2821, "output_tokens": 5811}
+{"pmid": "22140486", "kept": 0, "rejected": 0, "seconds": 25.8, "n_sentences": 1, "prompt_tokens": 1275, "output_tokens": 422}
+{"pmid": "39056014", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "31722204", "kept": 0, "rejected": 0, "seconds": 28.1, "n_sentences": 1, "prompt_tokens": 1264, "output_tokens": 563}
+{"pmid": "34363353", "kept": 0, "rejected": 0, "seconds": 79.4, "n_sentences": 3, "prompt_tokens": 1502, "output_tokens": 1919}
+{"pmid": "41086943", "kept": 1, "rejected": 0, "seconds": 54.0, "n_sentences": 1, "prompt_tokens": 1435, "output_tokens": 1064}
+{"pmid": "20195375", "kept": 0, "rejected": 0, "seconds": 28.1, "n_sentences": 1, "prompt_tokens": 1437, "output_tokens": 539}
+{"pmid": "40285415", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "23535897", "kept": 3, "rejected": 0, "seconds": 132.4, "n_sentences": 2, "prompt_tokens": 1478, "output_tokens": 3298}
+{"pmid": "39753970", "kept": 0, "rejected": 0, "seconds": 22.5, "n_sentences": 2, "prompt_tokens": 1538, "output_tokens": 333}
+{"pmid": "33921891", "kept": 0, "rejected": 0, "seconds": 35.0, "n_sentences": 3, "prompt_tokens": 1599, "output_tokens": 747}
+{"pmid": "32457395", "kept": 0, "rejected": 0, "seconds": 47.8, "n_sentences": 3, "prompt_tokens": 1494, "output_tokens": 1112}
+{"pmid": "35029086", "kept": 0, "rejected": 0, "seconds": 75.0, "n_sentences": 2, "prompt_tokens": 1386, "output_tokens": 1698}
+{"pmid": "36820828", "kept": 0, "rejected": 0, "seconds": 25.4, "n_sentences": 1, "prompt_tokens": 1328, "output_tokens": 455}
+{"pmid": "35428758", "kept": 0, "rejected": 0, "seconds": 25.5, "n_sentences": 2, "prompt_tokens": 2100, "output_tokens": 452}
+{"pmid": "29229781", "kept": 0, "rejected": 0, "seconds": 51.8, "n_sentences": 1, "prompt_tokens": 1387, "output_tokens": 1165}
+{"pmid": "34898362", "kept": 0, "rejected": 0, "seconds": 53.1, "n_sentences": 1, "prompt_tokens": 1386, "output_tokens": 1268}
+{"pmid": "35145023", "kept": 1, "rejected": 0, "seconds": 177.6, "n_sentences": 42, "prompt_tokens": 3031, "output_tokens": 4238}
+{"pmid": "39908267", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "37610299", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "38025757", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "28710430", "kept": 0, "rejected": 0, "seconds": 50.3, "n_sentences": 1, "prompt_tokens": 1262, "output_tokens": 1073}
+{"pmid": "35958988", "kept": 1, "rejected": 0, "seconds": 63.9, "n_sentences": 1, "prompt_tokens": 1369, "output_tokens": 1396}
+{"pmid": "39640294", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "39439799", "kept": 0, "rejected": 0, "seconds": 34.8, "n_sentences": 1, "prompt_tokens": 1324, "output_tokens": 737}
+{"pmid": "25350281", "kept": 0, "rejected": 0, "seconds": 26.8, "n_sentences": 1, "prompt_tokens": 1446, "output_tokens": 486}
+{"pmid": "37640268", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "40391736", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "18056410", "kept": 0, "rejected": 0, "seconds": 59.0, "n_sentences": 7, "prompt_tokens": 1655, "output_tokens": 1437}
+{"pmid": "40126553", "kept": 0, "rejected": 0, "seconds": 31.4, "n_sentences": 2, "prompt_tokens": 1460, "output_tokens": 636}
+{"pmid": "36154523", "kept": 0, "rejected": 0, "seconds": 17.5, "n_sentences": 1, "prompt_tokens": 1512, "output_tokens": 247}
+{"pmid": "38622121", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "33997099", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40235543", "kept": 0, "rejected": 0, "seconds": 40.9, "n_sentences": 1, "prompt_tokens": 1277, "output_tokens": 809}
+{"pmid": "40295119", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "34290098", "kept": 0, "rejected": 0, "seconds": 61.3, "n_sentences": 1, "prompt_tokens": 1343, "output_tokens": 1498}
+{"pmid": "35668055", "kept": 0, "rejected": 0, "seconds": 30.3, "n_sentences": 1, "prompt_tokens": 1405, "output_tokens": 604}
+{"pmid": "28414040", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "34952917", "kept": 0, "rejected": 0, "seconds": 19.7, "n_sentences": 1, "prompt_tokens": 1270, "output_tokens": 338}
+{"pmid": "41252049", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "41354661", "kept": 0, "rejected": 0, "seconds": 26.9, "n_sentences": 2, "prompt_tokens": 1441, "output_tokens": 523}
+{"pmid": "38255187", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "34248142", "kept": 1, "rejected": 0, "seconds": 133.3, "n_sentences": 9, "prompt_tokens": 1883, "output_tokens": 3225}
+{"pmid": "27980064", "kept": 0, "rejected": 0, "seconds": 47.7, "n_sentences": 3, "prompt_tokens": 1385, "output_tokens": 1036}
+{"pmid": "31852888", "kept": 0, "rejected": 0, "seconds": 23.4, "n_sentences": 2, "prompt_tokens": 1863, "output_tokens": 394}
+{"pmid": "35510553", "kept": 0, "rejected": 0, "seconds": 57.0, "n_sentences": 10, "prompt_tokens": 1868, "output_tokens": 1355}
+{"pmid": "39092797", "kept": 0, "rejected": 0, "seconds": 26.8, "n_sentences": 1, "prompt_tokens": 1394, "output_tokens": 496}
+{"pmid": "32968082", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "39791872", "kept": 0, "rejected": 0, "seconds": 35.2, "n_sentences": 1, "prompt_tokens": 1364, "output_tokens": 711}
+{"pmid": "37691056", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "40264758", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "41760600", "kept": 1, "rejected": 0, "seconds": 184.5, "n_sentences": 43, "prompt_tokens": 3119, "output_tokens": 4443}
+{"pmid": "30575730", "kept": 0, "rejected": 0, "seconds": 22.5, "n_sentences": 1, "prompt_tokens": 1296, "output_tokens": 361}
+{"pmid": "31122229", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "41543356", "kept": 0, "rejected": 0, "seconds": 25.9, "n_sentences": 1, "prompt_tokens": 1111, "output_tokens": 501}
+{"pmid": "29176619", "kept": 1, "rejected": 0, "seconds": 181.6, "n_sentences": 44, "prompt_tokens": 3822, "output_tokens": 4439}
+{"pmid": "39461475", "kept": 0, "rejected": 0, "seconds": 63.8, "n_sentences": 1, "prompt_tokens": 1322, "output_tokens": 1405}
+{"pmid": "39283950", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "41278886", "kept": 2, "rejected": 0, "seconds": 149.2, "n_sentences": 45, "prompt_tokens": 3022, "output_tokens": 3603}
+{"pmid": "34769416", "kept": 0, "rejected": 0, "seconds": 51.0, "n_sentences": 1, "prompt_tokens": 1333, "output_tokens": 1165}
+{"pmid": "41430239", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "39550374", "kept": 4, "rejected": 0, "seconds": 151.5, "n_sentences": 24, "prompt_tokens": 2422, "output_tokens": 3918}
+{"pmid": "22384172", "kept": 0, "rejected": 0, "seconds": 20.2, "n_sentences": 1, "prompt_tokens": 1295, "output_tokens": 301}
+{"pmid": "40082768", "kept": 0, "rejected": 0, "seconds": 37.6, "n_sentences": 1, "prompt_tokens": 1257, "output_tokens": 820}
+{"pmid": "38056909", "kept": 0, "rejected": 0, "seconds": 35.1, "n_sentences": 1, "prompt_tokens": 1375, "output_tokens": 719}
+{"pmid": "37965154", "kept": 1, "rejected": 0, "seconds": 48.4, "n_sentences": 1, "prompt_tokens": 1221, "output_tokens": 984}
+{"pmid": "40313114", "kept": 0, "rejected": 0, "seconds": 34.8, "n_sentences": 2, "prompt_tokens": 1417, "output_tokens": 690}
+{"pmid": "33300086", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "38117000", "kept": 0, "rejected": 1, "seconds": 77.4, "n_sentences": 3, "prompt_tokens": 2214, "output_tokens": 1669}
+{"pmid": "41309545", "kept": 0, "rejected": 0, "seconds": 29.2, "n_sentences": 2, "prompt_tokens": 1492, "output_tokens": 582}
+{"pmid": "37425806", "kept": 0, "rejected": 0, "seconds": 79.7, "n_sentences": 27, "prompt_tokens": 2775, "output_tokens": 1917}
+{"pmid": "39523478", "kept": 0, "rejected": 0, "seconds": 123.7, "n_sentences": 29, "prompt_tokens": 2694, "output_tokens": 3238}
+{"pmid": "39210813", "kept": 0, "rejected": 0, "seconds": 26.1, "n_sentences": 1, "prompt_tokens": 1460, "output_tokens": 458}
+{"pmid": "31287239", "kept": 0, "rejected": 0, "seconds": 21.3, "n_sentences": 1, "prompt_tokens": 2074, "output_tokens": 322}
+{"pmid": "27965576", "kept": 0, "rejected": 0, "seconds": 67.3, "n_sentences": 3, "prompt_tokens": 1580, "output_tokens": 1653}
+{"pmid": "39687802", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "34517008", "kept": 0, "rejected": 0, "seconds": 46.2, "n_sentences": 2, "prompt_tokens": 1464, "output_tokens": 1043}
+{"pmid": "31391303", "kept": 0, "rejected": 0, "seconds": 21.8, "n_sentences": 1, "prompt_tokens": 1532, "output_tokens": 362}
+{"pmid": "37216589", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "40610425", "kept": 0, "rejected": 0, "seconds": 82.0, "n_sentences": 17, "prompt_tokens": 2138, "output_tokens": 2053}
+{"pmid": "36367187", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 2, "prompt_tokens": 1357, "output_tokens": 448}
+{"pmid": "37750556", "kept": 0, "rejected": 0, "seconds": 21.8, "n_sentences": 3, "prompt_tokens": 1456, "output_tokens": 376}
+{"pmid": "26161798", "kept": 0, "rejected": 0, "seconds": 24.5, "n_sentences": 1, "prompt_tokens": 1365, "output_tokens": 466}
+{"pmid": "31736952", "kept": 0, "rejected": 0, "seconds": 29.2, "n_sentences": 2, "prompt_tokens": 1453, "output_tokens": 571}
+{"pmid": "40140603", "kept": 0, "rejected": 0, "seconds": 32.7, "n_sentences": 3, "prompt_tokens": 1329, "output_tokens": 699}
+{"pmid": "22168362", "kept": 0, "rejected": 0, "seconds": 28.3, "n_sentences": 1, "prompt_tokens": 1425, "output_tokens": 548}
+{"pmid": "41185558", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "27697837", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "31921161", "kept": 0, "rejected": 0, "seconds": 37.3, "n_sentences": 1, "prompt_tokens": 1344, "output_tokens": 804}
+{"pmid": "34907288", "kept": 0, "rejected": 0, "seconds": 22.5, "n_sentences": 1, "prompt_tokens": 1360, "output_tokens": 396}
+{"pmid": "34689832", "kept": 0, "rejected": 0, "seconds": 37.9, "n_sentences": 3, "prompt_tokens": 1897, "output_tokens": 836}
+{"pmid": "41402324", "kept": 0, "rejected": 0, "seconds": 78.0, "n_sentences": 16, "prompt_tokens": 2577, "output_tokens": 1912}
+{"pmid": "33676569", "kept": 0, "rejected": 0, "seconds": 28.2, "n_sentences": 2, "prompt_tokens": 1399, "output_tokens": 545}
+{"pmid": "41315184", "kept": 0, "rejected": 0, "seconds": 26.3, "n_sentences": 2, "prompt_tokens": 1353, "output_tokens": 522}
+{"pmid": "22363689", "kept": 0, "rejected": 0, "seconds": 36.1, "n_sentences": 1, "prompt_tokens": 1329, "output_tokens": 749}
+{"pmid": "39103048", "kept": 0, "rejected": 0, "seconds": 56.2, "n_sentences": 1, "prompt_tokens": 964, "output_tokens": 1341}
+{"pmid": "31433824", "kept": 0, "rejected": 0, "seconds": 26.9, "n_sentences": 1, "prompt_tokens": 1342, "output_tokens": 563}
+{"pmid": "36341359", "kept": 0, "rejected": 0, "seconds": 47.3, "n_sentences": 2, "prompt_tokens": 1395, "output_tokens": 1090}
+{"pmid": "33311495", "kept": 1, "rejected": 0, "seconds": 184.8, "n_sentences": 27, "prompt_tokens": 2396, "output_tokens": 4691}
+{"pmid": "33411856", "kept": 1, "rejected": 0, "seconds": 70.9, "n_sentences": 3, "prompt_tokens": 1424, "output_tokens": 1466}
+{"pmid": "36215465", "kept": 0, "rejected": 0, "seconds": 30.6, "n_sentences": 1, "prompt_tokens": 1369, "output_tokens": 617}
+{"pmid": "33237152", "kept": 0, "rejected": 0, "seconds": 49.3, "n_sentences": 1, "prompt_tokens": 1412, "output_tokens": 1095}
+{"pmid": "31098411", "kept": 0, "rejected": 0, "seconds": 66.1, "n_sentences": 5, "prompt_tokens": 1604, "output_tokens": 1564}
+{"pmid": "38584255", "kept": 0, "rejected": 0, "seconds": 113.3, "n_sentences": 42, "prompt_tokens": 3183, "output_tokens": 2725}
+{"pmid": "38045427", "kept": 0, "rejected": 0, "seconds": 61.4, "n_sentences": 2, "prompt_tokens": 1437, "output_tokens": 1410}
+{"pmid": "40263291", "kept": 0, "rejected": 0, "seconds": 54.5, "n_sentences": 7, "prompt_tokens": 2218, "output_tokens": 1139}
+{"pmid": "38954721", "kept": 0, "rejected": 0, "seconds": 39.6, "n_sentences": 1, "prompt_tokens": 1515, "output_tokens": 842}
+{"pmid": "38173001", "kept": 1, "rejected": 0, "seconds": 58.4, "n_sentences": 1, "prompt_tokens": 1305, "output_tokens": 1235}
+{"pmid": "35681501", "kept": 0, "rejected": 0, "seconds": 51.3, "n_sentences": 1, "prompt_tokens": 1356, "output_tokens": 1137}
+{"pmid": "37813623", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "41424383", "kept": 0, "rejected": 0, "seconds": 26.1, "n_sentences": 1, "prompt_tokens": 1341, "output_tokens": 506}
+{"pmid": "37111493", "kept": 0, "rejected": 0, "seconds": 50.4, "n_sentences": 3, "prompt_tokens": 1444, "output_tokens": 1099}
+{"pmid": "41339969", "kept": 0, "rejected": 0, "seconds": 39.9, "n_sentences": 2, "prompt_tokens": 1390, "output_tokens": 838}
+{"pmid": "33562224", "kept": 0, "rejected": 0, "seconds": 24.3, "n_sentences": 1, "prompt_tokens": 1657, "output_tokens": 439}
+{"pmid": "36052064", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "27538435", "kept": 2, "rejected": 0, "seconds": 62.5, "n_sentences": 1, "prompt_tokens": 1360, "output_tokens": 1434}
+{"pmid": "30397522", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "41514260", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "39743726", "kept": 0, "rejected": 0, "seconds": 46.7, "n_sentences": 1, "prompt_tokens": 1192, "output_tokens": 1048}
+{"pmid": "38536913", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "36841849", "kept": 0, "rejected": 0, "seconds": 25.3, "n_sentences": 1, "prompt_tokens": 1231, "output_tokens": 493}
+{"pmid": "37321846", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "33177519", "kept": 0, "rejected": 0, "seconds": 26.2, "n_sentences": 1, "prompt_tokens": 1307, "output_tokens": 499}
+{"pmid": "35884879", "kept": 0, "rejected": 0, "seconds": 19.6, "n_sentences": 1, "prompt_tokens": 1522, "output_tokens": 334}
+{"pmid": "39699038", "kept": 0, "rejected": 0, "seconds": 103.8, "n_sentences": 42, "prompt_tokens": 3493, "output_tokens": 2425}
+{"pmid": "37446202", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "26183716", "kept": 2, "rejected": 0, "seconds": 96.8, "n_sentences": 2, "prompt_tokens": 1387, "output_tokens": 2303}
+{"pmid": "39702307", "kept": 0, "rejected": 0, "seconds": 31.2, "n_sentences": 1, "prompt_tokens": 1230, "output_tokens": 665}
+{"pmid": "34702947", "kept": 0, "rejected": 0, "seconds": 26.3, "n_sentences": 1, "prompt_tokens": 1400, "output_tokens": 474}
+{"pmid": "39405469", "kept": 0, "rejected": 0, "seconds": 201.7, "n_sentences": 46, "prompt_tokens": 3747, "output_tokens": 5125}
+{"pmid": "36568656", "kept": 1, "rejected": 0, "seconds": 129.5, "n_sentences": 19, "prompt_tokens": 2000, "output_tokens": 3231}
+{"pmid": "34052996", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "32287476", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "38662435", "kept": 0, "rejected": 0, "seconds": 30.3, "n_sentences": 1, "prompt_tokens": 1326, "output_tokens": 539}
+{"pmid": "40854880", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "40241256", "kept": 0, "rejected": 0, "seconds": 18.9, "n_sentences": 1, "prompt_tokens": 1053, "output_tokens": 320}
+{"pmid": "38476764", "kept": 0, "rejected": 0, "seconds": 28.2, "n_sentences": 1, "prompt_tokens": 1315, "output_tokens": 602}
+{"pmid": "30670674", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "37990254", "kept": 0, "rejected": 0, "seconds": 32.7, "n_sentences": 1, "prompt_tokens": 1412, "output_tokens": 675}
+{"pmid": "24391506", "kept": 0, "rejected": 0, "seconds": 36.4, "n_sentences": 1, "prompt_tokens": 1421, "output_tokens": 795}
+{"pmid": "33398403", "kept": 0, "rejected": 0, "seconds": 41.9, "n_sentences": 1, "prompt_tokens": 1355, "output_tokens": 919}
+{"pmid": "38347588", "kept": 0, "rejected": 0, "seconds": 42.1, "n_sentences": 1, "prompt_tokens": 1149, "output_tokens": 974}
+{"pmid": "33901180", "kept": 0, "rejected": 0, "seconds": 25.2, "n_sentences": 4, "prompt_tokens": 1482, "output_tokens": 515}
+{"pmid": "39543767", "kept": 0, "rejected": 0, "seconds": 46.4, "n_sentences": 1, "prompt_tokens": 1384, "output_tokens": 1061}
+{"pmid": "33909989", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "41388301", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "32541772", "kept": 0, "rejected": 0, "seconds": 49.5, "n_sentences": 1, "prompt_tokens": 1451, "output_tokens": 1077}
+{"pmid": "26823206", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "39303918", "kept": 0, "rejected": 0, "seconds": 49.8, "n_sentences": 1, "prompt_tokens": 1380, "output_tokens": 1166}
+{"pmid": "34997207", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "36207500", "kept": 0, "rejected": 0, "seconds": 43.6, "n_sentences": 1, "prompt_tokens": 1355, "output_tokens": 933}
+{"pmid": "40110691", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "37857992", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "39119148", "kept": 1, "rejected": 0, "seconds": 45.5, "n_sentences": 3, "prompt_tokens": 1398, "output_tokens": 910}
+{"pmid": "36499275", "kept": 1, "rejected": 0, "seconds": 64.6, "n_sentences": 1, "prompt_tokens": 1437, "output_tokens": 1382}
+{"pmid": "41663385", "kept": 2, "rejected": 0, "seconds": 203.0, "n_sentences": 43, "prompt_tokens": 4122, "output_tokens": 5089}
+{"pmid": "37353478", "kept": 0, "rejected": 0, "seconds": 46.9, "n_sentences": 1, "prompt_tokens": 1399, "output_tokens": 1042}
+{"pmid": "28934246", "kept": 1, "rejected": 0, "seconds": 126.5, "n_sentences": 5, "prompt_tokens": 1621, "output_tokens": 3098}
+{"pmid": "40475652", "kept": 1, "rejected": 0, "seconds": 181.2, "n_sentences": 17, "prompt_tokens": 2076, "output_tokens": 4470}
+{"pmid": "38413714", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "41290683", "kept": 0, "rejected": 0, "seconds": 23.5, "n_sentences": 1, "prompt_tokens": 1296, "output_tokens": 394}
+{"pmid": "40169912", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "35378756", "kept": 0, "rejected": 0, "seconds": 31.5, "n_sentences": 4, "prompt_tokens": 1545, "output_tokens": 667}
+{"pmid": "34943861", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "36739951", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "35737298", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "34820053", "kept": 0, "rejected": 0, "seconds": 61.7, "n_sentences": 2, "prompt_tokens": 1397, "output_tokens": 1469}
+{"pmid": "32778115", "kept": 0, "rejected": 0, "seconds": 29.0, "n_sentences": 3, "prompt_tokens": 1488, "output_tokens": 575}
+{"pmid": "34479489", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "38849800", "kept": 1, "rejected": 0, "seconds": 36.5, "n_sentences": 1, "prompt_tokens": 1089, "output_tokens": 682}
+{"pmid": "37160116", "kept": 0, "rejected": 0, "seconds": 22.4, "n_sentences": 1, "prompt_tokens": 1275, "output_tokens": 396}
+{"pmid": "35577351", "kept": 0, "rejected": 0, "seconds": 45.6, "n_sentences": 1, "prompt_tokens": 1431, "output_tokens": 1016}
+{"pmid": "29180807", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "35152450", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "33385171", "kept": 0, "rejected": 0, "seconds": 26.8, "n_sentences": 1, "prompt_tokens": 1401, "output_tokens": 508}
+{"pmid": "30559742", "kept": 0, "rejected": 0, "seconds": 23.2, "n_sentences": 1, "prompt_tokens": 1427, "output_tokens": 400}
+{"pmid": "28781962", "kept": 2, "rejected": 0, "seconds": 72.1, "n_sentences": 1, "prompt_tokens": 1248, "output_tokens": 1578}
+{"pmid": "38203469", "kept": 0, "rejected": 0, "seconds": 28.1, "n_sentences": 1, "prompt_tokens": 1484, "output_tokens": 532}
+{"pmid": "41187501", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "36746933", "kept": 0, "rejected": 0, "seconds": 37.5, "n_sentences": 1, "prompt_tokens": 1339, "output_tokens": 795}
+{"pmid": "37252980", "kept": 0, "rejected": 0, "seconds": 36.5, "n_sentences": 1, "prompt_tokens": 1233, "output_tokens": 773}
+{"pmid": "28587652", "kept": 0, "rejected": 0, "seconds": 33.7, "n_sentences": 1, "prompt_tokens": 1335, "output_tokens": 709}
+{"pmid": "36917977", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "35387656", "kept": 0, "rejected": 0, "seconds": 38.4, "n_sentences": 1, "prompt_tokens": 1299, "output_tokens": 832}
+{"pmid": "34888495", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "35511089", "kept": 0, "rejected": 0, "seconds": 60.8, "n_sentences": 10, "prompt_tokens": 1934, "output_tokens": 1507}
+{"pmid": "42592650", "kept": 3, "rejected": 0, "seconds": 110.5, "n_sentences": 1, "prompt_tokens": 1357, "output_tokens": 2645}
+{"pmid": "36197108", "kept": 0, "rejected": 0, "seconds": 28.9, "n_sentences": 2, "prompt_tokens": 1296, "output_tokens": 554}
+{"pmid": "19221602", "kept": 0, "rejected": 0, "seconds": 39.6, "n_sentences": 2, "prompt_tokens": 1263, "output_tokens": 809}
+{"pmid": "25342944", "kept": 0, "rejected": 0, "seconds": 27.3, "n_sentences": 1, "prompt_tokens": 1350, "output_tokens": 529}
+{"pmid": "26347139", "kept": 0, "rejected": 0, "seconds": 53.6, "n_sentences": 2, "prompt_tokens": 1434, "output_tokens": 1190}
+{"pmid": "32597933", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "33973848", "kept": 0, "rejected": 0, "seconds": 22.0, "n_sentences": 1, "prompt_tokens": 1365, "output_tokens": 379}
+{"pmid": "40091075", "kept": 0, "rejected": 0, "seconds": 49.6, "n_sentences": 1, "prompt_tokens": 1350, "output_tokens": 1123}
+{"pmid": "31824307", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "28706494", "kept": 0, "rejected": 0, "seconds": 41.0, "n_sentences": 4, "prompt_tokens": 1496, "output_tokens": 902}
+{"pmid": "36314770", "kept": 1, "rejected": 0, "seconds": 195.3, "n_sentences": 48, "prompt_tokens": 3455, "output_tokens": 4750}
+{"pmid": "34298947", "kept": 0, "rejected": 0, "seconds": 19.4, "n_sentences": 1, "prompt_tokens": 1292, "output_tokens": 261}
+{"pmid": "35501398", "kept": 0, "rejected": 0, "seconds": 30.9, "n_sentences": 1, "prompt_tokens": 1972, "output_tokens": 585}
+{"pmid": "28250012", "kept": 0, "rejected": 0, "seconds": 59.5, "n_sentences": 1, "prompt_tokens": 1455, "output_tokens": 1376}
+{"pmid": "37526271", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "36797302", "kept": 0, "rejected": 0, "seconds": 30.2, "n_sentences": 2, "prompt_tokens": 1401, "output_tokens": 605}
+{"pmid": "35263599", "kept": 0, "rejected": 0, "seconds": 20.5, "n_sentences": 1, "prompt_tokens": 1444, "output_tokens": 340}
+{"pmid": "39910169", "kept": 0, "rejected": 0, "seconds": 22.9, "n_sentences": 1, "prompt_tokens": 1292, "output_tokens": 405}
+{"pmid": "36825442", "kept": 0, "rejected": 0, "seconds": 51.4, "n_sentences": 1, "prompt_tokens": 1430, "output_tokens": 1226}
+{"pmid": "40661051", "kept": 0, "rejected": 0, "seconds": 25.5, "n_sentences": 2, "prompt_tokens": 1441, "output_tokens": 471}
+{"pmid": "34777295", "kept": 1, "rejected": 0, "seconds": 96.4, "n_sentences": 4, "prompt_tokens": 1629, "output_tokens": 2288}
+{"pmid": "34361047", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 1, "prompt_tokens": 1340, "output_tokens": 456}
+{"pmid": "33835711", "kept": 0, "rejected": 0, "seconds": 53.7, "n_sentences": 13, "prompt_tokens": 3020, "output_tokens": 1202}
+{"pmid": "39623137", "kept": 0, "rejected": 0, "seconds": 29.5, "n_sentences": 1, "prompt_tokens": 1396, "output_tokens": 549}
+{"pmid": "37576552", "kept": 1, "rejected": 0, "seconds": 137.5, "n_sentences": 1, "prompt_tokens": 1363, "output_tokens": 3447}
+{"pmid": "38252818", "kept": 0, "rejected": 0, "seconds": 121.2, "n_sentences": 5, "prompt_tokens": 1660, "output_tokens": 3020}
+{"pmid": "38573862", "kept": 0, "rejected": 0, "seconds": 30.4, "n_sentences": 1, "prompt_tokens": 1048, "output_tokens": 643}
+{"pmid": "32630417", "kept": 2, "rejected": 0, "seconds": 176.9, "n_sentences": 32, "prompt_tokens": 2551, "output_tokens": 4493}
+{"pmid": "39979243", "kept": 0, "rejected": 0, "seconds": 39.1, "n_sentences": 1, "prompt_tokens": 1362, "output_tokens": 786}
+{"pmid": "35121645", "kept": 0, "rejected": 0, "seconds": 23.2, "n_sentences": 2, "prompt_tokens": 1395, "output_tokens": 390}
+{"pmid": "41709327", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "38508144", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "29872495", "kept": 4, "rejected": 0, "seconds": 204.7, "n_sentences": 43, "prompt_tokens": 3640, "output_tokens": 5325}
+{"pmid": "34467247", "kept": 0, "rejected": 0, "seconds": 35.1, "n_sentences": 1, "prompt_tokens": 1198, "output_tokens": 661}
+{"pmid": "38036565", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "36279285", "kept": 0, "rejected": 0, "seconds": 36.5, "n_sentences": 4, "prompt_tokens": 1550, "output_tokens": 767}
+{"pmid": "41685175", "kept": 0, "rejected": 0, "seconds": 42.8, "n_sentences": 1, "prompt_tokens": 1263, "output_tokens": 919}
+{"pmid": "25353622", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "38426095", "kept": 2, "rejected": 0, "seconds": 121.6, "n_sentences": 2, "prompt_tokens": 1450, "output_tokens": 2948}
+{"pmid": "31686866", "kept": 0, "rejected": 0, "seconds": 52.9, "n_sentences": 2, "prompt_tokens": 1344, "output_tokens": 1144}
+{"pmid": "27974828", "kept": 0, "rejected": 0, "seconds": 25.6, "n_sentences": 3, "prompt_tokens": 1558, "output_tokens": 513}
+{"pmid": "28527723", "kept": 0, "rejected": 0, "seconds": 41.1, "n_sentences": 3, "prompt_tokens": 1486, "output_tokens": 893}
+{"pmid": "39397000", "kept": 0, "rejected": 0, "seconds": 40.4, "n_sentences": 1, "prompt_tokens": 1387, "output_tokens": 867}
+{"pmid": "26473290", "kept": 1, "rejected": 0, "seconds": 93.5, "n_sentences": 7, "prompt_tokens": 1520, "output_tokens": 2151}
+{"pmid": "37034386", "kept": 0, "rejected": 0, "seconds": 29.9, "n_sentences": 1, "prompt_tokens": 1328, "output_tokens": 582}
+{"pmid": "37417777", "kept": 0, "rejected": 0, "seconds": 60.8, "n_sentences": 1, "prompt_tokens": 1502, "output_tokens": 1498}
+{"pmid": "21389686", "kept": 0, "rejected": 0, "seconds": 31.6, "n_sentences": 1, "prompt_tokens": 1423, "output_tokens": 524}
+{"pmid": "29098034", "kept": 2, "rejected": 0, "seconds": 66.5, "n_sentences": 8, "prompt_tokens": 1630, "output_tokens": 1667}
+{"pmid": "29515139", "kept": 1, "rejected": 0, "seconds": 67.4, "n_sentences": 1, "prompt_tokens": 1405, "output_tokens": 1414}
+{"pmid": "30355498", "kept": 0, "rejected": 0, "seconds": 89.1, "n_sentences": 10, "prompt_tokens": 2009, "output_tokens": 2147}
+{"pmid": "23974110", "kept": 1, "rejected": 0, "seconds": 102.2, "n_sentences": 6, "prompt_tokens": 1504, "output_tokens": 2366}
+{"pmid": "28848563", "kept": 1, "rejected": 0, "seconds": 119.3, "n_sentences": 3, "prompt_tokens": 1522, "output_tokens": 2818}
+{"pmid": "36526167", "kept": 0, "rejected": 0, "seconds": 32.8, "n_sentences": 1, "prompt_tokens": 1336, "output_tokens": 636}
+{"pmid": "41728075", "kept": 0, "rejected": 0, "seconds": 33.3, "n_sentences": 1, "prompt_tokens": 1286, "output_tokens": 708}
+{"pmid": "22787448", "kept": 0, "rejected": 0, "seconds": 46.0, "n_sentences": 1, "prompt_tokens": 1401, "output_tokens": 1008}
+{"pmid": "40368637", "kept": 0, "rejected": 0, "seconds": 55.3, "n_sentences": 1, "prompt_tokens": 1321, "output_tokens": 1271}
+{"pmid": "31199789", "kept": 0, "rejected": 0, "seconds": 24.5, "n_sentences": 1, "prompt_tokens": 1489, "output_tokens": 439}
+{"pmid": "36292738", "kept": 0, "rejected": 0, "seconds": 47.5, "n_sentences": 4, "prompt_tokens": 1544, "output_tokens": 1062}
+{"pmid": "41366466", "kept": 0, "rejected": 0, "seconds": 57.6, "n_sentences": 1, "prompt_tokens": 1396, "output_tokens": 1315}
+{"pmid": "24671169", "kept": 1, "rejected": 0, "seconds": 51.2, "n_sentences": 1, "prompt_tokens": 1383, "output_tokens": 991}
+{"pmid": "27189940", "kept": 1, "rejected": 0, "seconds": 103.4, "n_sentences": 1, "prompt_tokens": 1503, "output_tokens": 2305}
+{"pmid": "31991927", "kept": 0, "rejected": 0, "seconds": 28.9, "n_sentences": 4, "prompt_tokens": 1377, "output_tokens": 549}
+{"pmid": "39933528", "kept": 0, "rejected": 0, "seconds": 59.5, "n_sentences": 1, "prompt_tokens": 1396, "output_tokens": 1333}
+{"pmid": "37224250", "kept": 0, "rejected": 0, "seconds": 41.8, "n_sentences": 1, "prompt_tokens": 1357, "output_tokens": 903}
+{"pmid": "26779811", "kept": 0, "rejected": 0, "seconds": 32.7, "n_sentences": 2, "prompt_tokens": 1406, "output_tokens": 661}
+{"pmid": "33665552", "kept": 0, "rejected": 0, "seconds": 25.9, "n_sentences": 1, "prompt_tokens": 1037, "output_tokens": 497}
+{"pmid": "33837217", "kept": 0, "rejected": 0, "seconds": 0.9, "n_sentences": 0}
+{"pmid": "38595287", "kept": 0, "rejected": 0, "seconds": 27.9, "n_sentences": 1, "prompt_tokens": 1456, "output_tokens": 546}
+{"pmid": "17002787", "kept": 0, "rejected": 0, "seconds": 18.1, "n_sentences": 1, "prompt_tokens": 1435, "output_tokens": 279}
+{"pmid": "19320994", "kept": 0, "rejected": 0, "seconds": 84.9, "n_sentences": 4, "prompt_tokens": 1935, "output_tokens": 2015}
+{"pmid": "39668411", "kept": 0, "rejected": 0, "seconds": 36.5, "n_sentences": 1, "prompt_tokens": 1338, "output_tokens": 715}
+{"pmid": "40522981", "kept": 0, "rejected": 0, "seconds": 0.8, "n_sentences": 0}
+{"pmid": "33505797", "kept": 0, "rejected": 0, "seconds": 19.7, "n_sentences": 1, "prompt_tokens": 1199, "output_tokens": 348}
+{"pmid": "28232880", "kept": 0, "rejected": 0, "seconds": 47.1, "n_sentences": 1, "prompt_tokens": 1053, "output_tokens": 1065}
+{"pmid": "39919036", "kept": 0, "rejected": 0, "seconds": 43.7, "n_sentences": 1, "prompt_tokens": 1375, "output_tokens": 933}
+{"pmid": "34995322", "kept": 0, "rejected": 0, "seconds": 70.5, "n_sentences": 14, "prompt_tokens": 2486, "output_tokens": 1688}
+{"pmid": "39979240", "kept": 0, "rejected": 0, "seconds": 30.1, "n_sentences": 1, "prompt_tokens": 1416, "output_tokens": 579}
+{"pmid": "20492691", "kept": 2, "rejected": 0, "seconds": 96.9, "n_sentences": 1, "prompt_tokens": 1347, "output_tokens": 2252}
+{"pmid": "32760121", "kept": 1, "rejected": 0, "seconds": 93.2, "n_sentences": 5, "prompt_tokens": 1575, "output_tokens": 2177}
+{"pmid": "24721794", "kept": 0, "rejected": 0, "seconds": 24.1, "n_sentences": 2, "prompt_tokens": 1487, "output_tokens": 434}
+{"pmid": "37764145", "kept": 0, "rejected": 0, "seconds": 28.9, "n_sentences": 1, "prompt_tokens": 1437, "output_tokens": 579}
+{"pmid": "36221902", "kept": 0, "rejected": 0, "seconds": 39.8, "n_sentences": 1, "prompt_tokens": 1465, "output_tokens": 879}
+{"pmid": "32743071", "kept": 1, "rejected": 0, "seconds": 99.8, "n_sentences": 2, "prompt_tokens": 1382, "output_tokens": 2341}
+{"pmid": "33537292", "kept": 2, "rejected": 0, "seconds": 77.2, "n_sentences": 3, "prompt_tokens": 1447, "output_tokens": 1702}
+{"pmid": "28518055", "kept": 0, "rejected": 0, "seconds": 46.7, "n_sentences": 1, "prompt_tokens": 1429, "output_tokens": 1034}
+{"pmid": "36389709", "kept": 0, "rejected": 0, "seconds": 39.3, "n_sentences": 1, "prompt_tokens": 1354, "output_tokens": 823}
+{"pmid": "27367565", "kept": 0, "rejected": 0, "seconds": 54.2, "n_sentences": 2, "prompt_tokens": 1504, "output_tokens": 1270}
+{"pmid": "36944613", "kept": 2, "rejected": 1, "seconds": 98.8, "n_sentences": 1, "prompt_tokens": 1420, "output_tokens": 2475}
+{"pmid": "39918395", "kept": 0, "rejected": 0, "seconds": 81.2, "n_sentences": 19, "prompt_tokens": 2286, "output_tokens": 1855}
+{"pmid": "36578489", "kept": 0, "rejected": 0, "seconds": 26.3, "n_sentences": 1, "prompt_tokens": 1402, "output_tokens": 476}
+{"pmid": "34725331", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "30134826", "kept": 0, "rejected": 0, "seconds": 19.4, "n_sentences": 1, "prompt_tokens": 1399, "output_tokens": 325}
+{"pmid": "36555292", "kept": 0, "rejected": 0, "seconds": 22.0, "n_sentences": 1, "prompt_tokens": 1371, "output_tokens": 395}
+{"pmid": "28330496", "kept": 0, "rejected": 0, "seconds": 18.6, "n_sentences": 1, "prompt_tokens": 1382, "output_tokens": 285}
+{"pmid": "36205835", "kept": 0, "rejected": 0, "seconds": 27.1, "n_sentences": 1, "prompt_tokens": 1632, "output_tokens": 473}
+{"pmid": "38749434", "kept": 0, "rejected": 0, "seconds": 71.0, "n_sentences": 9, "prompt_tokens": 1831, "output_tokens": 1740}
+{"pmid": "38577622", "kept": 0, "rejected": 0, "seconds": 67.8, "n_sentences": 3, "prompt_tokens": 1707, "output_tokens": 1561}
+{"pmid": "34321273", "kept": 1, "rejected": 0, "seconds": 80.4, "n_sentences": 2, "prompt_tokens": 1415, "output_tokens": 1792}
+{"pmid": "37168565", "kept": 2, "rejected": 0, "seconds": 194.2, "n_sentences": 11, "prompt_tokens": 2203, "output_tokens": 4896}
+{"pmid": "30635368", "kept": 0, "rejected": 0, "seconds": 42.7, "n_sentences": 4, "prompt_tokens": 1509, "output_tokens": 891}
+{"pmid": "19166483", "kept": 0, "rejected": 0, "seconds": 31.3, "n_sentences": 1, "prompt_tokens": 1334, "output_tokens": 607}
+{"pmid": "39791726", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "31328776", "kept": 0, "rejected": 0, "seconds": 34.4, "n_sentences": 6, "prompt_tokens": 2435, "output_tokens": 693}
+{"pmid": "33628851", "kept": 0, "rejected": 0, "seconds": 32.5, "n_sentences": 1, "prompt_tokens": 1358, "output_tokens": 635}
+{"pmid": "31040921", "kept": 2, "rejected": 0, "seconds": 85.9, "n_sentences": 6, "prompt_tokens": 1494, "output_tokens": 2061}
+{"pmid": "21224064", "kept": 1, "rejected": 0, "seconds": 91.2, "n_sentences": 6, "prompt_tokens": 1494, "output_tokens": 2148}
+{"pmid": "32707323", "kept": 0, "rejected": 0, "seconds": 44.0, "n_sentences": 1, "prompt_tokens": 1398, "output_tokens": 964}
+{"pmid": "22792062", "kept": 0, "rejected": 0, "seconds": 62.1, "n_sentences": 4, "prompt_tokens": 1900, "output_tokens": 1407}
+{"pmid": "37485598", "kept": 0, "rejected": 0, "seconds": 36.1, "n_sentences": 1, "prompt_tokens": 1424, "output_tokens": 660}
+{"pmid": "35997754", "kept": 0, "rejected": 0, "seconds": 25.1, "n_sentences": 1, "prompt_tokens": 1335, "output_tokens": 415}
+{"pmid": "27434582", "kept": 0, "rejected": 0, "seconds": 108.1, "n_sentences": 2, "prompt_tokens": 1321, "output_tokens": 2603}
+{"pmid": "39019006", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "19860902", "kept": 0, "rejected": 0, "seconds": 29.1, "n_sentences": 1, "prompt_tokens": 1408, "output_tokens": 556}
+{"pmid": "22851595", "kept": 0, "rejected": 0, "seconds": 28.9, "n_sentences": 1, "prompt_tokens": 1471, "output_tokens": 581}
+{"pmid": "30030520", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "25340500", "kept": 0, "rejected": 0, "seconds": 36.0, "n_sentences": 1, "prompt_tokens": 1346, "output_tokens": 717}
+{"pmid": "31704921", "kept": 0, "rejected": 0, "seconds": 46.7, "n_sentences": 16, "prompt_tokens": 2142, "output_tokens": 1080}
+{"pmid": "31663850", "kept": 2, "rejected": 0, "seconds": 77.1, "n_sentences": 1, "prompt_tokens": 1403, "output_tokens": 1833}
+{"pmid": "34047068", "kept": 0, "rejected": 0, "seconds": 42.5, "n_sentences": 4, "prompt_tokens": 1407, "output_tokens": 965}
+{"pmid": "36157881", "kept": 0, "rejected": 0, "seconds": 35.2, "n_sentences": 1, "prompt_tokens": 1623, "output_tokens": 731}
+{"pmid": "42830516", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "38281554", "kept": 0, "rejected": 0, "seconds": 28.7, "n_sentences": 2, "prompt_tokens": 1022, "output_tokens": 621}
+{"pmid": "37338219", "kept": 0, "rejected": 0, "seconds": 17.9, "n_sentences": 1, "prompt_tokens": 1041, "output_tokens": 353}
+{"pmid": "34570440", "kept": 3, "rejected": 0, "seconds": 94.0, "n_sentences": 5, "prompt_tokens": 1556, "output_tokens": 2283}
+{"pmid": "38476116", "kept": 0, "rejected": 0, "seconds": 27.9, "n_sentences": 1, "prompt_tokens": 1349, "output_tokens": 526}
+{"pmid": "34930315", "kept": 0, "rejected": 0, "seconds": 72.1, "n_sentences": 8, "prompt_tokens": 1669, "output_tokens": 1680}
+{"pmid": "34893614", "kept": 0, "rejected": 0, "seconds": 33.0, "n_sentences": 2, "prompt_tokens": 1393, "output_tokens": 653}
+{"pmid": "35615931", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "37155641", "kept": 0, "rejected": 0, "seconds": 24.6, "n_sentences": 2, "prompt_tokens": 1235, "output_tokens": 460}
+{"pmid": "34156982", "kept": 3, "rejected": 0, "seconds": 266.1, "n_sentences": 40, "prompt_tokens": 3216, "output_tokens": 6730}
+{"pmid": "37339181", "kept": 0, "rejected": 0, "seconds": 40.5, "n_sentences": 1, "prompt_tokens": 1053, "output_tokens": 830}
+{"pmid": "37216546", "kept": 0, "rejected": 0, "seconds": 74.6, "n_sentences": 1, "prompt_tokens": 1476, "output_tokens": 1761}
+{"pmid": "38781694", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "41697162", "kept": 1, "rejected": 0, "seconds": 72.2, "n_sentences": 5, "prompt_tokens": 1773, "output_tokens": 1558}
+{"pmid": "39952937", "kept": 0, "rejected": 0, "seconds": 137.3, "n_sentences": 39, "prompt_tokens": 3579, "output_tokens": 3642}
+{"pmid": "37070092", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "36970741", "kept": 1, "rejected": 0, "seconds": 56.4, "n_sentences": 1, "prompt_tokens": 1202, "output_tokens": 1191}
+{"pmid": "39486657", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "37591734", "kept": 0, "rejected": 0, "seconds": 22.3, "n_sentences": 1, "prompt_tokens": 1361, "output_tokens": 397}
+{"pmid": "37092580", "kept": 1, "rejected": 0, "seconds": 94.0, "n_sentences": 9, "prompt_tokens": 1669, "output_tokens": 2161}
+{"pmid": "33968407", "kept": 5, "rejected": 0, "seconds": 180.6, "n_sentences": 22, "prompt_tokens": 2221, "output_tokens": 4816}
+{"pmid": "35745070", "kept": 0, "rejected": 0, "seconds": 47.1, "n_sentences": 1, "prompt_tokens": 1436, "output_tokens": 996}
+{"pmid": "40614044", "kept": 0, "rejected": 0, "seconds": 42.3, "n_sentences": 1, "prompt_tokens": 1330, "output_tokens": 990}
+{"pmid": "34198993", "kept": 0, "rejected": 0, "seconds": 44.9, "n_sentences": 1, "prompt_tokens": 1452, "output_tokens": 992}
+{"pmid": "38887543", "kept": 0, "rejected": 0, "seconds": 71.6, "n_sentences": 29, "prompt_tokens": 2180, "output_tokens": 1801}
+{"pmid": "34368651", "kept": 0, "rejected": 0, "seconds": 134.7, "n_sentences": 16, "prompt_tokens": 1987, "output_tokens": 3279}
+{"pmid": "33301562", "kept": 0, "rejected": 0, "seconds": 27.6, "n_sentences": 1, "prompt_tokens": 1436, "output_tokens": 503}
+{"pmid": "37312633", "kept": 0, "rejected": 0, "seconds": 34.9, "n_sentences": 3, "prompt_tokens": 1452, "output_tokens": 775}
+{"pmid": "37179386", "kept": 0, "rejected": 0, "seconds": 93.0, "n_sentences": 2, "prompt_tokens": 1904, "output_tokens": 2169}
+{"pmid": "38181798", "kept": 0, "rejected": 0, "seconds": 94.7, "n_sentences": 11, "prompt_tokens": 2006, "output_tokens": 2279}
+{"pmid": "39551139", "kept": 0, "rejected": 0, "seconds": 75.0, "n_sentences": 1, "prompt_tokens": 1435, "output_tokens": 1758}
+{"pmid": "34244134", "kept": 0, "rejected": 0, "seconds": 34.5, "n_sentences": 4, "prompt_tokens": 1586, "output_tokens": 744}
+{"pmid": "34812841", "kept": 0, "rejected": 0, "seconds": 24.4, "n_sentences": 1, "prompt_tokens": 1381, "output_tokens": 456}
+{"pmid": "37894616", "kept": 0, "rejected": 0, "seconds": 37.0, "n_sentences": 1, "prompt_tokens": 1518, "output_tokens": 760}
+{"pmid": "34685580", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "34136494", "kept": 0, "rejected": 0, "seconds": 105.7, "n_sentences": 5, "prompt_tokens": 1685, "output_tokens": 2571}
+{"pmid": "39357823", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "36732527", "kept": 0, "rejected": 0, "seconds": 46.1, "n_sentences": 3, "prompt_tokens": 1573, "output_tokens": 947}
+{"pmid": "34970596", "kept": 3, "rejected": 0, "seconds": 175.0, "n_sentences": 16, "prompt_tokens": 1983, "output_tokens": 4509}
+{"pmid": "37922210", "kept": 0, "rejected": 0, "seconds": 61.0, "n_sentences": 9, "prompt_tokens": 1781, "output_tokens": 1352}
+{"pmid": "40172954", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "34440373", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "34154575", "kept": 0, "rejected": 0, "seconds": 37.3, "n_sentences": 3, "prompt_tokens": 1304, "output_tokens": 820}
+{"pmid": "38809710", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "33926209", "kept": 0, "rejected": 0, "seconds": 48.1, "n_sentences": 1, "prompt_tokens": 1498, "output_tokens": 1114}
+{"pmid": "41869722", "kept": 0, "rejected": 0, "seconds": 56.2, "n_sentences": 12, "prompt_tokens": 1796, "output_tokens": 1330}
+{"pmid": "33836064", "kept": 0, "rejected": 0, "seconds": 26.6, "n_sentences": 2, "prompt_tokens": 1550, "output_tokens": 475}
+{"pmid": "37992619", "kept": 0, "rejected": 0, "seconds": 32.5, "n_sentences": 1, "prompt_tokens": 1415, "output_tokens": 638}
+{"pmid": "36373708", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "41253746", "kept": 0, "rejected": 0, "seconds": 24.7, "n_sentences": 1, "prompt_tokens": 1303, "output_tokens": 447}
+{"pmid": "40637265", "kept": 0, "rejected": 0, "seconds": 22.6, "n_sentences": 1, "prompt_tokens": 1323, "output_tokens": 418}
+{"pmid": "33968020", "kept": 0, "rejected": 0, "seconds": 30.3, "n_sentences": 1, "prompt_tokens": 1446, "output_tokens": 593}
+{"pmid": "39487352", "kept": 0, "rejected": 0, "seconds": 24.7, "n_sentences": 2, "prompt_tokens": 1473, "output_tokens": 502}
+{"pmid": "35862456", "kept": 0, "rejected": 0, "seconds": 40.9, "n_sentences": 8, "prompt_tokens": 1638, "output_tokens": 965}
+{"pmid": "34818353", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "28781516", "kept": 0, "rejected": 0, "seconds": 23.6, "n_sentences": 1, "prompt_tokens": 1121, "output_tokens": 390}
+{"pmid": "37762560", "kept": 3, "rejected": 0, "seconds": 121.4, "n_sentences": 7, "prompt_tokens": 1726, "output_tokens": 3052}
+{"pmid": "35784869", "kept": 0, "rejected": 0, "seconds": 43.1, "n_sentences": 6, "prompt_tokens": 1530, "output_tokens": 929}
+{"pmid": "34910094", "kept": 0, "rejected": 0, "seconds": 22.2, "n_sentences": 2, "prompt_tokens": 1480, "output_tokens": 402}
+{"pmid": "37348847", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "36776977", "kept": 0, "rejected": 0, "seconds": 33.2, "n_sentences": 1, "prompt_tokens": 1706, "output_tokens": 710}
+{"pmid": "37672671", "kept": 0, "rejected": 0, "seconds": 20.3, "n_sentences": 1, "prompt_tokens": 1398, "output_tokens": 334}
+{"pmid": "35888621", "kept": 0, "rejected": 0, "seconds": 28.5, "n_sentences": 1, "prompt_tokens": 1345, "output_tokens": 576}
+{"pmid": "39494721", "kept": 0, "rejected": 0, "seconds": 33.6, "n_sentences": 1, "prompt_tokens": 1375, "output_tokens": 688}
+{"pmid": "36821824", "kept": 1, "rejected": 0, "seconds": 52.4, "n_sentences": 1, "prompt_tokens": 1091, "output_tokens": 1149}
+{"pmid": "35355932", "kept": 0, "rejected": 0, "seconds": 52.3, "n_sentences": 3, "prompt_tokens": 1437, "output_tokens": 1178}
+{"pmid": "34950652", "kept": 4, "rejected": 0, "seconds": 226.5, "n_sentences": 18, "prompt_tokens": 2194, "output_tokens": 5881}
+{"pmid": "34617689", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "37298241", "kept": 0, "rejected": 0, "seconds": 55.0, "n_sentences": 1, "prompt_tokens": 1319, "output_tokens": 1234}
+{"pmid": "37736299", "kept": 3, "rejected": 0, "seconds": 92.3, "n_sentences": 1, "prompt_tokens": 1334, "output_tokens": 2205}
+{"pmid": "37656786", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "33711242", "kept": 1, "rejected": 0, "seconds": 68.8, "n_sentences": 1, "prompt_tokens": 1399, "output_tokens": 1493}
+{"pmid": "38482193", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 1, "prompt_tokens": 1243, "output_tokens": 433}
+{"pmid": "40406678", "kept": 0, "rejected": 0, "seconds": 35.8, "n_sentences": 2, "prompt_tokens": 1682, "output_tokens": 729}
+{"pmid": "35890372", "kept": 0, "rejected": 0, "seconds": 39.0, "n_sentences": 3, "prompt_tokens": 1529, "output_tokens": 858}
+{"pmid": "37106829", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "37508777", "kept": 0, "rejected": 0, "seconds": 38.2, "n_sentences": 2, "prompt_tokens": 1311, "output_tokens": 804}
+{"pmid": "34434970", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "33589622", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "37333230", "kept": 0, "rejected": 0, "seconds": 28.5, "n_sentences": 1, "prompt_tokens": 1347, "output_tokens": 572}
+{"pmid": "37507375", "kept": 0, "rejected": 0, "seconds": 32.1, "n_sentences": 1, "prompt_tokens": 1290, "output_tokens": 703}
+{"pmid": "36821088", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "40990917", "kept": 0, "rejected": 0, "seconds": 31.3, "n_sentences": 1, "prompt_tokens": 1291, "output_tokens": 648}
+{"pmid": "35883609", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "37462831", "kept": 0, "rejected": 0, "seconds": 72.5, "n_sentences": 7, "prompt_tokens": 1921, "output_tokens": 1798}
+{"pmid": "37250131", "kept": 0, "rejected": 0, "seconds": 54.3, "n_sentences": 4, "prompt_tokens": 1468, "output_tokens": 1258}
+{"pmid": "36082933", "kept": 1, "rejected": 0, "seconds": 50.5, "n_sentences": 1, "prompt_tokens": 1417, "output_tokens": 1067}
+{"pmid": "36009019", "kept": 0, "rejected": 0, "seconds": 32.6, "n_sentences": 1, "prompt_tokens": 1343, "output_tokens": 683}
+{"pmid": "35254388", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "40877880", "kept": 0, "rejected": 0, "seconds": 55.3, "n_sentences": 11, "prompt_tokens": 1820, "output_tokens": 1298}
+{"pmid": "34240705", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 3, "prompt_tokens": 1411, "output_tokens": 446}
+{"pmid": "39987419", "kept": 0, "rejected": 0, "seconds": 35.8, "n_sentences": 5, "prompt_tokens": 1338, "output_tokens": 754}
+{"pmid": "37981761", "kept": 0, "rejected": 0, "seconds": 25.8, "n_sentences": 1, "prompt_tokens": 1261, "output_tokens": 512}
+{"pmid": "35269464", "kept": 1, "rejected": 0, "seconds": 52.5, "n_sentences": 1, "prompt_tokens": 1345, "output_tokens": 1075}
+{"pmid": "40359936", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "33898262", "kept": 0, "rejected": 0, "seconds": 32.7, "n_sentences": 1, "prompt_tokens": 1329, "output_tokens": 701}
+{"pmid": "33511115", "kept": 1, "rejected": 0, "seconds": 54.0, "n_sentences": 1, "prompt_tokens": 1371, "output_tokens": 1106}
+{"pmid": "33976123", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "38745046", "kept": 3, "rejected": 0, "seconds": 161.7, "n_sentences": 3, "prompt_tokens": 1495, "output_tokens": 4120}
+{"pmid": "33157003", "kept": 0, "rejected": 0, "seconds": 27.8, "n_sentences": 1, "prompt_tokens": 1324, "output_tokens": 513}
+{"pmid": "35281892", "kept": 0, "rejected": 0, "seconds": 29.6, "n_sentences": 2, "prompt_tokens": 1629, "output_tokens": 589}
+{"pmid": "38233410", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "37879404", "kept": 0, "rejected": 0, "seconds": 22.7, "n_sentences": 1, "prompt_tokens": 1977, "output_tokens": 380}
+{"pmid": "34612814", "kept": 0, "rejected": 0, "seconds": 39.9, "n_sentences": 1, "prompt_tokens": 1330, "output_tokens": 897}
+{"pmid": "40365307", "kept": 0, "rejected": 0, "seconds": 24.1, "n_sentences": 1, "prompt_tokens": 1243, "output_tokens": 431}
+{"pmid": "38513662", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "35563527", "kept": 0, "rejected": 0, "seconds": 34.0, "n_sentences": 2, "prompt_tokens": 1486, "output_tokens": 750}
+{"pmid": "40520109", "kept": 1, "rejected": 0, "seconds": 66.3, "n_sentences": 1, "prompt_tokens": 1222, "output_tokens": 1411}
+{"pmid": "37040608", "kept": 0, "rejected": 0, "seconds": 83.4, "n_sentences": 4, "prompt_tokens": 2100, "output_tokens": 1934}
+{"pmid": "36951953", "kept": 0, "rejected": 0, "seconds": 26.6, "n_sentences": 1, "prompt_tokens": 1333, "output_tokens": 487}
+{"pmid": "37712680", "kept": 0, "rejected": 0, "seconds": 34.8, "n_sentences": 2, "prompt_tokens": 1390, "output_tokens": 736}
+{"pmid": "38837874", "kept": 0, "rejected": 0, "seconds": 22.8, "n_sentences": 2, "prompt_tokens": 1134, "output_tokens": 447}
+{"pmid": "38564162", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "38051877", "kept": 0, "rejected": 0, "seconds": 25.9, "n_sentences": 1, "prompt_tokens": 1519, "output_tokens": 500}
+{"pmid": "36362243", "kept": 0, "rejected": 0, "seconds": 23.0, "n_sentences": 1, "prompt_tokens": 1378, "output_tokens": 405}
+{"pmid": "37328820", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "35326596", "kept": 2, "rejected": 0, "seconds": 76.5, "n_sentences": 4, "prompt_tokens": 1558, "output_tokens": 1817}
+{"pmid": "38718866", "kept": 0, "rejected": 0, "seconds": 26.3, "n_sentences": 1, "prompt_tokens": 1351, "output_tokens": 479}
+{"pmid": "36060276", "kept": 0, "rejected": 0, "seconds": 35.0, "n_sentences": 1, "prompt_tokens": 1309, "output_tokens": 730}
+{"pmid": "34576104", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 1, "prompt_tokens": 1356, "output_tokens": 475}
+{"pmid": "33463061", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "37163091", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "38557489", "kept": 0, "rejected": 0, "seconds": 50.6, "n_sentences": 5, "prompt_tokens": 1672, "output_tokens": 1155}
+{"pmid": "41331166", "kept": 0, "rejected": 0, "seconds": 36.2, "n_sentences": 1, "prompt_tokens": 1236, "output_tokens": 762}
+{"pmid": "34440738", "kept": 1, "rejected": 0, "seconds": 61.7, "n_sentences": 1, "prompt_tokens": 1372, "output_tokens": 1411}
+{"pmid": "35657342", "kept": 0, "rejected": 0, "seconds": 31.2, "n_sentences": 1, "prompt_tokens": 1312, "output_tokens": 615}
+{"pmid": "39803569", "kept": 0, "rejected": 0, "seconds": 44.0, "n_sentences": 2, "prompt_tokens": 1384, "output_tokens": 550}
+{"pmid": "39883715", "kept": 0, "rejected": 0, "seconds": 24.4, "n_sentences": 2, "prompt_tokens": 1463, "output_tokens": 449}
+{"pmid": "34485594", "kept": 0, "rejected": 0, "seconds": 27.7, "n_sentences": 1, "prompt_tokens": 1401, "output_tokens": 521}
+{"pmid": "36175824", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "37511311", "kept": 0, "rejected": 0, "seconds": 31.2, "n_sentences": 1, "prompt_tokens": 1357, "output_tokens": 628}
+{"pmid": "39424970", "kept": 0, "rejected": 0, "seconds": 37.1, "n_sentences": 3, "prompt_tokens": 1438, "output_tokens": 805}
+{"pmid": "37834179", "kept": 0, "rejected": 0, "seconds": 22.6, "n_sentences": 1, "prompt_tokens": 1266, "output_tokens": 423}
+{"pmid": "35192548", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "36508284", "kept": 1, "rejected": 0, "seconds": 74.0, "n_sentences": 1, "prompt_tokens": 1459, "output_tokens": 1621}
+{"pmid": "37741841", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "33921415", "kept": 2, "rejected": 0, "seconds": 63.0, "n_sentences": 3, "prompt_tokens": 1479, "output_tokens": 1386}
+{"pmid": "32324860", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "36564405", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "39937019", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "35955641", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "35003319", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "41266550", "kept": 0, "rejected": 0, "seconds": 31.9, "n_sentences": 2, "prompt_tokens": 1531, "output_tokens": 656}
+{"pmid": "34597392", "kept": 0, "rejected": 0, "seconds": 31.7, "n_sentences": 3, "prompt_tokens": 1424, "output_tokens": 649}
+{"pmid": "38993136", "kept": 1, "rejected": 0, "seconds": 107.1, "n_sentences": 4, "prompt_tokens": 1475, "output_tokens": 2528}
+{"pmid": "39994841", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "36263976", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "33602141", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "37040283", "kept": 0, "rejected": 0, "seconds": 32.0, "n_sentences": 1, "prompt_tokens": 1239, "output_tokens": 630}
+{"pmid": "34569932", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "38867322", "kept": 0, "rejected": 0, "seconds": 49.7, "n_sentences": 1, "prompt_tokens": 1306, "output_tokens": 1104}
+{"pmid": "40134720", "kept": 0, "rejected": 0, "seconds": 42.9, "n_sentences": 1, "prompt_tokens": 1343, "output_tokens": 914}
+{"pmid": "38544961", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "33915948", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "34395329", "kept": 0, "rejected": 0, "seconds": 23.0, "n_sentences": 1, "prompt_tokens": 1373, "output_tokens": 405}
+{"pmid": "35005527", "kept": 0, "rejected": 0, "seconds": 23.8, "n_sentences": 2, "prompt_tokens": 1323, "output_tokens": 431}
+{"pmid": "37238629", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "33436827", "kept": 0, "rejected": 0, "seconds": 31.1, "n_sentences": 1, "prompt_tokens": 1371, "output_tokens": 628}
+{"pmid": "35526109", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "33510646", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "36676855", "kept": 0, "rejected": 0, "seconds": 23.1, "n_sentences": 1, "prompt_tokens": 1237, "output_tokens": 387}
+{"pmid": "34460824", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "40422222", "kept": 0, "rejected": 0, "seconds": 24.5, "n_sentences": 1, "prompt_tokens": 1392, "output_tokens": 472}
+{"pmid": "36631595", "kept": 0, "rejected": 0, "seconds": 25.2, "n_sentences": 1, "prompt_tokens": 1702, "output_tokens": 439}
+{"pmid": "36674959", "kept": 0, "rejected": 2, "seconds": 98.9, "n_sentences": 2, "prompt_tokens": 1468, "output_tokens": 2352}
+{"pmid": "41640621", "kept": 0, "rejected": 0, "seconds": 31.8, "n_sentences": 1, "prompt_tokens": 1369, "output_tokens": 617}
+{"pmid": "35546659", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "34303920", "kept": 0, "rejected": 0, "seconds": 23.5, "n_sentences": 1, "prompt_tokens": 1445, "output_tokens": 390}
+{"pmid": "41390746", "kept": 0, "rejected": 0, "seconds": 33.1, "n_sentences": 1, "prompt_tokens": 1374, "output_tokens": 644}
+{"pmid": "35947779", "kept": 0, "rejected": 0, "seconds": 35.6, "n_sentences": 1, "prompt_tokens": 1468, "output_tokens": 703}
+{"pmid": "41656311", "kept": 0, "rejected": 0, "seconds": 41.3, "n_sentences": 7, "prompt_tokens": 1531, "output_tokens": 889}
+{"pmid": "36759608", "kept": 0, "rejected": 0, "seconds": 29.0, "n_sentences": 1, "prompt_tokens": 1444, "output_tokens": 543}
+{"pmid": "34599334", "kept": 0, "rejected": 0, "seconds": 20.0, "n_sentences": 1, "prompt_tokens": 1322, "output_tokens": 328}
+{"pmid": "41438751", "kept": 0, "rejected": 0, "seconds": 22.9, "n_sentences": 1, "prompt_tokens": 1356, "output_tokens": 384}
+{"pmid": "34500231", "kept": 0, "rejected": 0, "seconds": 32.8, "n_sentences": 1, "prompt_tokens": 1368, "output_tokens": 658}
+{"pmid": "40777003", "kept": 1, "rejected": 0, "seconds": 97.2, "n_sentences": 1, "prompt_tokens": 1347, "output_tokens": 2240}
+{"pmid": "34589742", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "38632473", "kept": 0, "rejected": 0, "seconds": 24.9, "n_sentences": 1, "prompt_tokens": 1867, "output_tokens": 401}
+{"pmid": "35849180", "kept": 0, "rejected": 0, "seconds": 19.6, "n_sentences": 1, "prompt_tokens": 1248, "output_tokens": 308}
+{"pmid": "34766907", "kept": 0, "rejected": 0, "seconds": 0.7, "n_sentences": 0}
+{"pmid": "34253028", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "39786994", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "37775650", "kept": 0, "rejected": 0, "seconds": 32.5, "n_sentences": 1, "prompt_tokens": 1389, "output_tokens": 655}
+{"pmid": "39198632", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "40148470", "kept": 0, "rejected": 0, "seconds": 34.5, "n_sentences": 1, "prompt_tokens": 1410, "output_tokens": 685}
+{"pmid": "39611395", "kept": 0, "rejected": 0, "seconds": 32.2, "n_sentences": 3, "prompt_tokens": 1647, "output_tokens": 630}
+{"pmid": "41630047", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "40713970", "kept": 0, "rejected": 0, "seconds": 31.0, "n_sentences": 1, "prompt_tokens": 1329, "output_tokens": 610}
+{"pmid": "39499736", "kept": 0, "rejected": 0, "seconds": 25.0, "n_sentences": 1, "prompt_tokens": 1255, "output_tokens": 413}
+{"pmid": "35384354", "kept": 0, "rejected": 0, "seconds": 1.1, "n_sentences": 0}
+{"pmid": "41002416", "kept": 0, "rejected": 0, "seconds": 1.0, "n_sentences": 0}
+{"pmid": "19327826", "kept": 1, "rejected": 1, "seconds": 98.2, "n_sentences": 5, "prompt_tokens": 1203, "output_tokens": 2328}
+{"pmid": "16153633", "kept": 0, "rejected": 0, "seconds": 41.9, "n_sentences": 3, "prompt_tokens": 1329, "output_tokens": 907}
+{"pmid": "21811790", "kept": 1, "rejected": 0, "seconds": 71.6, "n_sentences": 1, "prompt_tokens": 1198, "output_tokens": 1654}
+{"pmid": "32810747", "kept": 0, "rejected": 0, "seconds": 25.5, "n_sentences": 1, "prompt_tokens": 773, "output_tokens": 506}
+{"pmid": "25113123", "kept": 0, "rejected": 0, "seconds": 57.1, "n_sentences": 6, "prompt_tokens": 1354, "output_tokens": 1350}
+{"pmid": "16484216", "kept": 1, "rejected": 0, "seconds": 97.2, "n_sentences": 1, "prompt_tokens": 1202, "output_tokens": 2211}
+{"pmid": "25971967", "kept": 0, "rejected": 0, "seconds": 34.9, "n_sentences": 1, "prompt_tokens": 1213, "output_tokens": 761}
+{"pmid": "15385169", "kept": 0, "rejected": 1, "seconds": 60.4, "n_sentences": 1, "prompt_tokens": 1010, "output_tokens": 1261}
+{"pmid": "31796725", "kept": 2, "rejected": 0, "seconds": 141.1, "n_sentences": 40, "prompt_tokens": 2924, "output_tokens": 3437}
+{"pmid": "31632961", "kept": 0, "rejected": 0, "seconds": 175.7, "n_sentences": 25, "prompt_tokens": 2673, "output_tokens": 4548}
+{"pmid": "21834967", "kept": 0, "rejected": 0, "seconds": 35.0, "n_sentences": 1, "prompt_tokens": 1284, "output_tokens": 694}
+{"pmid": "22472004", "kept": 0, "rejected": 0, "seconds": 50.7, "n_sentences": 1, "prompt_tokens": 1228, "output_tokens": 1164}
+{"pmid": "32506037", "kept": 0, "rejected": 0, "seconds": 25.6, "n_sentences": 1, "prompt_tokens": 1126, "output_tokens": 438}
+{"pmid": "28099849", "kept": 0, "rejected": 0, "seconds": 37.0, "n_sentences": 4, "prompt_tokens": 1555, "output_tokens": 815}
+{"pmid": "31582793", "kept": 0, "rejected": 0, "seconds": 220.3, "n_sentences": 40, "prompt_tokens": 3326, "output_tokens": 5314}
+{"pmid": "31248019", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "11399258", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "20861471", "kept": 0, "rejected": 0, "seconds": 92.0, "n_sentences": 1, "prompt_tokens": 1187, "output_tokens": 2112}
+{"pmid": "19945161", "kept": 0, "rejected": 0, "seconds": 20.5, "n_sentences": 1, "prompt_tokens": 994, "output_tokens": 374}
+{"pmid": "15104177", "kept": 1, "rejected": 0, "seconds": 61.4, "n_sentences": 1, "prompt_tokens": 1072, "output_tokens": 1403}
+{"pmid": "20566647", "kept": 0, "rejected": 0, "seconds": 40.5, "n_sentences": 2, "prompt_tokens": 1232, "output_tokens": 903}
+{"pmid": "32223895", "kept": 0, "rejected": 0, "seconds": 46.0, "n_sentences": 2, "prompt_tokens": 1416, "output_tokens": 1038}
+{"pmid": "24656753", "kept": 0, "rejected": 0, "seconds": 42.3, "n_sentences": 1, "prompt_tokens": 1062, "output_tokens": 975}
+{"pmid": "24463606", "kept": 0, "rejected": 2, "seconds": 151.4, "n_sentences": 28, "prompt_tokens": 2658, "output_tokens": 3930}
+{"pmid": "15138280", "kept": 0, "rejected": 0, "seconds": 40.4, "n_sentences": 1, "prompt_tokens": 1008, "output_tokens": 844}
+{"pmid": "20865744", "kept": 0, "rejected": 0, "seconds": 29.9, "n_sentences": 1, "prompt_tokens": 1160, "output_tokens": 648}
+{"pmid": "22389502", "kept": 0, "rejected": 0, "seconds": 39.6, "n_sentences": 2, "prompt_tokens": 1106, "output_tokens": 890}
+{"pmid": "32420875", "kept": 0, "rejected": 0, "seconds": 40.2, "n_sentences": 2, "prompt_tokens": 1454, "output_tokens": 881}
+{"pmid": "30755057", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "32903370", "kept": 0, "rejected": 0, "seconds": 24.8, "n_sentences": 1, "prompt_tokens": 1534, "output_tokens": 433}
+{"pmid": "32186440", "kept": 1, "rejected": 0, "seconds": 97.0, "n_sentences": 3, "prompt_tokens": 1546, "output_tokens": 2291}
+{"pmid": "30951392", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "21745466", "kept": 1, "rejected": 0, "seconds": 42.0, "n_sentences": 1, "prompt_tokens": 1085, "output_tokens": 812}
+{"pmid": "32854244", "kept": 2, "rejected": 0, "seconds": 225.3, "n_sentences": 30, "prompt_tokens": 2679, "output_tokens": 5663}
+{"pmid": "30353066", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "27055500", "kept": 0, "rejected": 0, "seconds": 28.0, "n_sentences": 1, "prompt_tokens": 1705, "output_tokens": 438}
+{"pmid": "23620825", "kept": 5, "rejected": 0, "seconds": 167.2, "n_sentences": 22, "prompt_tokens": 2519, "output_tokens": 4415}
+{"pmid": "32817544", "kept": 0, "rejected": 0, "seconds": 33.1, "n_sentences": 2, "prompt_tokens": 1383, "output_tokens": 676}
+{"pmid": "20933035", "kept": 0, "rejected": 0, "seconds": 0.0, "n_sentences": 0}
+{"pmid": "20808796", "kept": 2, "rejected": 0, "seconds": 236.7, "n_sentences": 37, "prompt_tokens": 2918, "output_tokens": 6140}
+{"pmid": "12835472", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "31092558", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "27181750", "kept": 0, "rejected": 0, "seconds": 29.2, "n_sentences": 2, "prompt_tokens": 1396, "output_tokens": 499}
+{"pmid": "28319095", "kept": 1, "rejected": 0, "seconds": 99.3, "n_sentences": 1, "prompt_tokens": 1385, "output_tokens": 2247}
+{"pmid": "24763050", "kept": 0, "rejected": 0, "seconds": 29.4, "n_sentences": 9, "prompt_tokens": 1725, "output_tokens": 608}
+{"pmid": "21076398", "kept": 0, "rejected": 0, "seconds": 29.4, "n_sentences": 1, "prompt_tokens": 1284, "output_tokens": 623}
+{"pmid": "26642860", "kept": 0, "rejected": 0, "seconds": 30.1, "n_sentences": 1, "prompt_tokens": 1278, "output_tokens": 634}
+{"pmid": "27069569", "kept": 0, "rejected": 0, "seconds": 95.6, "n_sentences": 2, "prompt_tokens": 1437, "output_tokens": 2269}
+{"pmid": "26483696", "kept": 0, "rejected": 0, "seconds": 28.2, "n_sentences": 3, "prompt_tokens": 1477, "output_tokens": 517}
+{"pmid": "32342250", "kept": 0, "rejected": 0, "seconds": 21.5, "n_sentences": 1, "prompt_tokens": 1382, "output_tokens": 386}
+{"pmid": "30246030", "kept": 0, "rejected": 0, "seconds": 31.7, "n_sentences": 3, "prompt_tokens": 1840, "output_tokens": 593}
+{"pmid": "32669538", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "19158400", "kept": 0, "rejected": 0, "seconds": 26.2, "n_sentences": 1, "prompt_tokens": 1427, "output_tokens": 470}
+{"pmid": "27148852", "kept": 0, "rejected": 0, "seconds": 26.4, "n_sentences": 3, "prompt_tokens": 1407, "output_tokens": 502}
+{"pmid": "32403337", "kept": 0, "rejected": 0, "seconds": 20.0, "n_sentences": 1, "prompt_tokens": 1668, "output_tokens": 295}
+{"pmid": "29317535", "kept": 0, "rejected": 0, "seconds": 47.1, "n_sentences": 1, "prompt_tokens": 1401, "output_tokens": 1060}
+{"pmid": "25342941", "kept": 0, "rejected": 0, "seconds": 61.7, "n_sentences": 8, "prompt_tokens": 1692, "output_tokens": 1485}
+{"pmid": "22334691", "kept": 2, "rejected": 0, "seconds": 127.3, "n_sentences": 5, "prompt_tokens": 2251, "output_tokens": 3157}
+{"pmid": "29868030", "kept": 0, "rejected": 0, "seconds": 127.0, "n_sentences": 26, "prompt_tokens": 2740, "output_tokens": 3086}
+{"pmid": "28088946", "kept": 0, "rejected": 0, "seconds": 63.7, "n_sentences": 11, "prompt_tokens": 1723, "output_tokens": 1497}
+{"pmid": "28800327", "kept": 0, "rejected": 0, "seconds": 27.8, "n_sentences": 1, "prompt_tokens": 1865, "output_tokens": 501}
+{"pmid": "32799904", "kept": 0, "rejected": 0, "seconds": 40.5, "n_sentences": 11, "prompt_tokens": 1947, "output_tokens": 887}
+{"pmid": "24970132", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "28497275", "kept": 0, "rejected": 0, "seconds": 87.8, "n_sentences": 15, "prompt_tokens": 2271, "output_tokens": 2221}
+{"pmid": "25627260", "kept": 0, "rejected": 0, "seconds": 45.3, "n_sentences": 1, "prompt_tokens": 1385, "output_tokens": 949}
+{"pmid": "29201062", "kept": 0, "rejected": 0, "seconds": 35.0, "n_sentences": 1, "prompt_tokens": 1277, "output_tokens": 731}
+{"pmid": "33375386", "kept": 0, "rejected": 0, "seconds": 83.7, "n_sentences": 1, "prompt_tokens": 1459, "output_tokens": 2049}
+{"pmid": "24251120", "kept": 0, "rejected": 0, "seconds": 16.6, "n_sentences": 1, "prompt_tokens": 1355, "output_tokens": 235}
+{"pmid": "21837266", "kept": 0, "rejected": 0, "seconds": 42.7, "n_sentences": 1, "prompt_tokens": 1419, "output_tokens": 988}
+{"pmid": "9298988", "kept": 0, "rejected": 0, "seconds": 23.8, "n_sentences": 1, "prompt_tokens": 1456, "output_tokens": 443}
+{"pmid": "32058973", "kept": 0, "rejected": 0, "seconds": 33.8, "n_sentences": 4, "prompt_tokens": 1321, "output_tokens": 708}
+{"pmid": "31068841", "kept": 0, "rejected": 0, "seconds": 32.2, "n_sentences": 1, "prompt_tokens": 1368, "output_tokens": 654}
+{"pmid": "32999825", "kept": 7, "rejected": 0, "seconds": 228.3, "n_sentences": 6, "prompt_tokens": 1834, "output_tokens": 5923}
+{"pmid": "31635289", "kept": 0, "rejected": 0, "seconds": 84.3, "n_sentences": 10, "prompt_tokens": 1926, "output_tokens": 2011}
+{"pmid": "21474446", "kept": 4, "rejected": 0, "seconds": 100.0, "n_sentences": 4, "prompt_tokens": 1558, "output_tokens": 2398}
+{"pmid": "19650915", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "26583319", "kept": 0, "rejected": 0, "seconds": 47.3, "n_sentences": 5, "prompt_tokens": 1519, "output_tokens": 1070}
+{"pmid": "21151132", "kept": 0, "rejected": 0, "seconds": 21.8, "n_sentences": 1, "prompt_tokens": 1418, "output_tokens": 384}
+{"pmid": "27092946", "kept": 1, "rejected": 0, "seconds": 65.9, "n_sentences": 2, "prompt_tokens": 1491, "output_tokens": 1524}
+{"pmid": "30718472", "kept": 0, "rejected": 0, "seconds": 21.5, "n_sentences": 2, "prompt_tokens": 1471, "output_tokens": 389}
+{"pmid": "21245013", "kept": 0, "rejected": 0, "seconds": 19.4, "n_sentences": 1, "prompt_tokens": 1318, "output_tokens": 310}
+{"pmid": "31199885", "kept": 0, "rejected": 0, "seconds": 28.2, "n_sentences": 1, "prompt_tokens": 1370, "output_tokens": 548}
+{"pmid": "25897426", "kept": 0, "rejected": 0, "seconds": 26.3, "n_sentences": 1, "prompt_tokens": 1384, "output_tokens": 497}
+{"pmid": "27271044", "kept": 0, "rejected": 0, "seconds": 58.3, "n_sentences": 17, "prompt_tokens": 2095, "output_tokens": 1390}
+{"pmid": "29348426", "kept": 1, "rejected": 0, "seconds": 88.9, "n_sentences": 1, "prompt_tokens": 1361, "output_tokens": 2123}
+{"pmid": "29159026", "kept": 0, "rejected": 0, "seconds": 50.4, "n_sentences": 2, "prompt_tokens": 1442, "output_tokens": 1157}
+{"pmid": "28461775", "kept": 0, "rejected": 0, "seconds": 27.0, "n_sentences": 1, "prompt_tokens": 1330, "output_tokens": 497}
+{"pmid": "31456746", "kept": 0, "rejected": 0, "seconds": 24.3, "n_sentences": 1, "prompt_tokens": 1388, "output_tokens": 468}
+{"pmid": "19680266", "kept": 0, "rejected": 0, "seconds": 51.8, "n_sentences": 5, "prompt_tokens": 1480, "output_tokens": 1217}
+{"pmid": "23397170", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "11901194", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "31163024", "kept": 0, "rejected": 0, "seconds": 23.6, "n_sentences": 2, "prompt_tokens": 1318, "output_tokens": 428}
+{"pmid": "31083561", "kept": 0, "rejected": 0, "seconds": 37.4, "n_sentences": 9, "prompt_tokens": 1965, "output_tokens": 846}
+{"pmid": "32224497", "kept": 0, "rejected": 0, "seconds": 20.2, "n_sentences": 1, "prompt_tokens": 1240, "output_tokens": 353}
+{"pmid": "28768533", "kept": 0, "rejected": 0, "seconds": 78.5, "n_sentences": 3, "prompt_tokens": 1478, "output_tokens": 1946}
+{"pmid": "17593972", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "29367884", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "22593733", "kept": 1, "rejected": 0, "seconds": 57.4, "n_sentences": 2, "prompt_tokens": 1323, "output_tokens": 1209}
+{"pmid": "25229238", "kept": 0, "rejected": 0, "seconds": 38.1, "n_sentences": 2, "prompt_tokens": 1406, "output_tokens": 856}
+{"pmid": "31496873", "kept": 3, "rejected": 0, "seconds": 270.2, "n_sentences": 23, "prompt_tokens": 2349, "output_tokens": 6991}
+{"pmid": "21052549", "kept": 1, "rejected": 0, "seconds": 60.2, "n_sentences": 3, "prompt_tokens": 1374, "output_tokens": 1216}
+{"pmid": "22016736", "kept": 2, "rejected": 0, "seconds": 126.9, "n_sentences": 5, "prompt_tokens": 1607, "output_tokens": 3219}
+{"pmid": "26717518", "kept": 0, "rejected": 0, "seconds": 42.6, "n_sentences": 3, "prompt_tokens": 1420, "output_tokens": 933}
+{"pmid": "32364497", "kept": 0, "rejected": 0, "seconds": 86.2, "n_sentences": 6, "prompt_tokens": 1509, "output_tokens": 1936}
+{"pmid": "32425344", "kept": 0, "rejected": 0, "seconds": 26.5, "n_sentences": 1, "prompt_tokens": 1447, "output_tokens": 504}
+{"pmid": "26778984", "kept": 0, "rejected": 0, "seconds": 34.1, "n_sentences": 1, "prompt_tokens": 1463, "output_tokens": 745}
+{"pmid": "25524278", "kept": 2, "rejected": 0, "seconds": 88.0, "n_sentences": 3, "prompt_tokens": 1477, "output_tokens": 2090}
+{"pmid": "26998762", "kept": 0, "rejected": 0, "seconds": 36.2, "n_sentences": 1, "prompt_tokens": 1404, "output_tokens": 742}
+{"pmid": "28585435", "kept": 2, "rejected": 0, "seconds": 66.5, "n_sentences": 2, "prompt_tokens": 1401, "output_tokens": 1537}
+{"pmid": "26156019", "kept": 0, "rejected": 0, "seconds": 33.1, "n_sentences": 1, "prompt_tokens": 1321, "output_tokens": 651}
+{"pmid": "22934072", "kept": 4, "rejected": 0, "seconds": 163.0, "n_sentences": 6, "prompt_tokens": 1796, "output_tokens": 4095}
+{"pmid": "27893767", "kept": 0, "rejected": 0, "seconds": 54.1, "n_sentences": 7, "prompt_tokens": 1607, "output_tokens": 1260}
+{"pmid": "30274399", "kept": 0, "rejected": 0, "seconds": 47.8, "n_sentences": 1, "prompt_tokens": 1401, "output_tokens": 1069}
+{"pmid": "25016242", "kept": 0, "rejected": 0, "seconds": 53.9, "n_sentences": 1, "prompt_tokens": 1286, "output_tokens": 1163}
+{"pmid": "30787881", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "29228690", "kept": 2, "rejected": 0, "seconds": 64.4, "n_sentences": 1, "prompt_tokens": 1299, "output_tokens": 1411}
+{"pmid": "18754814", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "27870637", "kept": 0, "rejected": 0, "seconds": 31.1, "n_sentences": 2, "prompt_tokens": 1382, "output_tokens": 616}
+{"pmid": "28207838", "kept": 0, "rejected": 0, "seconds": 44.5, "n_sentences": 1, "prompt_tokens": 1369, "output_tokens": 944}
+{"pmid": "28898289", "kept": 2, "rejected": 0, "seconds": 53.7, "n_sentences": 2, "prompt_tokens": 1386, "output_tokens": 1182}
+{"pmid": "23077641", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "30441794", "kept": 1, "rejected": 0, "seconds": 60.3, "n_sentences": 1, "prompt_tokens": 1444, "output_tokens": 1270}
+{"pmid": "32150556", "kept": 0, "rejected": 0, "seconds": 145.3, "n_sentences": 7, "prompt_tokens": 1665, "output_tokens": 3773}
+{"pmid": "20022108", "kept": 0, "rejected": 0, "seconds": 31.7, "n_sentences": 2, "prompt_tokens": 1370, "output_tokens": 632}
+{"pmid": "12235126", "kept": 0, "rejected": 0, "seconds": 31.9, "n_sentences": 1, "prompt_tokens": 1384, "output_tokens": 652}
+{"pmid": "32668787", "kept": 0, "rejected": 0, "seconds": 27.4, "n_sentences": 1, "prompt_tokens": 1288, "output_tokens": 519}
+{"pmid": "26959359", "kept": 0, "rejected": 0, "seconds": 27.9, "n_sentences": 2, "prompt_tokens": 1397, "output_tokens": 558}
+{"pmid": "32307524", "kept": 3, "rejected": 2, "seconds": 284.5, "n_sentences": 14, "prompt_tokens": 1879, "output_tokens": 7210}
+{"pmid": "20519328", "kept": 0, "rejected": 0, "seconds": 28.8, "n_sentences": 1, "prompt_tokens": 1361, "output_tokens": 475}
+{"pmid": "29915209", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "27441275", "kept": 0, "rejected": 0, "seconds": 30.5, "n_sentences": 5, "prompt_tokens": 1521, "output_tokens": 647}
+{"pmid": "30914453", "kept": 0, "rejected": 0, "seconds": 53.4, "n_sentences": 2, "prompt_tokens": 1360, "output_tokens": 1233}
+{"pmid": "31541117", "kept": 0, "rejected": 0, "seconds": 58.6, "n_sentences": 4, "prompt_tokens": 1479, "output_tokens": 1341}
+{"pmid": "26123196", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "22496727", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "31792184", "kept": 0, "rejected": 0, "seconds": 42.1, "n_sentences": 3, "prompt_tokens": 1406, "output_tokens": 623}
+{"pmid": "19398778", "kept": 0, "rejected": 0, "seconds": 61.0, "n_sentences": 2, "prompt_tokens": 1414, "output_tokens": 1358}
+{"pmid": "26288819", "kept": 0, "rejected": 0, "seconds": 25.6, "n_sentences": 1, "prompt_tokens": 1440, "output_tokens": 464}
+{"pmid": "30049932", "kept": 1, "rejected": 0, "seconds": 96.9, "n_sentences": 1, "prompt_tokens": 1371, "output_tokens": 2282}
+{"pmid": "25329052", "kept": 0, "rejected": 0, "seconds": 18.3, "n_sentences": 1, "prompt_tokens": 1272, "output_tokens": 279}
+{"pmid": "20436850", "kept": 2, "rejected": 0, "seconds": 92.7, "n_sentences": 2, "prompt_tokens": 1335, "output_tokens": 2249}
+{"pmid": "21533171", "kept": 0, "rejected": 0, "seconds": 0.1, "n_sentences": 0}
+{"pmid": "27545046", "kept": 0, "rejected": 0, "seconds": 49.2, "n_sentences": 3, "prompt_tokens": 1271, "output_tokens": 1134}
+{"pmid": "29055033", "kept": 0, "rejected": 0, "seconds": 39.6, "n_sentences": 1, "prompt_tokens": 1628, "output_tokens": 825}
+{"pmid": "28899357", "kept": 0, "rejected": 0, "seconds": 25.2, "n_sentences": 1, "prompt_tokens": 1408, "output_tokens": 437}
+{"pmid": "31873146", "kept": 1, "rejected": 0, "seconds": 57.2, "n_sentences": 2, "prompt_tokens": 1323, "output_tokens": 1212}
+{"pmid": "30625315", "kept": 0, "rejected": 0, "seconds": 23.2, "n_sentences": 1, "prompt_tokens": 1286, "output_tokens": 434}
+{"pmid": "30533011", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "28664062", "kept": 0, "rejected": 0, "seconds": 20.6, "n_sentences": 1, "prompt_tokens": 1411, "output_tokens": 384}
+{"pmid": "32477067", "kept": 1, "rejected": 0, "seconds": 45.2, "n_sentences": 1, "prompt_tokens": 1361, "output_tokens": 944}
+{"pmid": "30370181", "kept": 1, "rejected": 0, "seconds": 73.8, "n_sentences": 4, "prompt_tokens": 1497, "output_tokens": 1658}
+{"pmid": "32372920", "kept": 0, "rejected": 0, "seconds": 51.1, "n_sentences": 4, "prompt_tokens": 1690, "output_tokens": 1154}
+{"pmid": "12695499", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "22970922", "kept": 0, "rejected": 0, "seconds": 32.0, "n_sentences": 1, "prompt_tokens": 1305, "output_tokens": 644}
+{"pmid": "24528239", "kept": 0, "rejected": 0, "seconds": 0.6, "n_sentences": 0}
+{"pmid": "35024189", "kept": 0, "rejected": 0, "seconds": 28.2, "n_sentences": 1, "prompt_tokens": 1502, "output_tokens": 550}
+{"pmid": "30062674", "kept": 0, "rejected": 0, "seconds": 23.3, "n_sentences": 2, "prompt_tokens": 1450, "output_tokens": 426}
+{"pmid": "31496872", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "24303163", "kept": 0, "rejected": 0, "seconds": 29.1, "n_sentences": 1, "prompt_tokens": 1404, "output_tokens": 557}
+{"pmid": "24683526", "kept": 0, "rejected": 0, "seconds": 25.0, "n_sentences": 1, "prompt_tokens": 1409, "output_tokens": 471}
+{"pmid": "29249977", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "30332888", "kept": 0, "rejected": 0, "seconds": 38.5, "n_sentences": 1, "prompt_tokens": 1457, "output_tokens": 816}
+{"pmid": "22693585", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "25210497", "kept": 0, "rejected": 0, "seconds": 33.3, "n_sentences": 1, "prompt_tokens": 1478, "output_tokens": 693}
+{"pmid": "29475724", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "29541196", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "24174976", "kept": 0, "rejected": 0, "seconds": 34.2, "n_sentences": 1, "prompt_tokens": 1401, "output_tokens": 700}
+{"pmid": "22518104", "kept": 0, "rejected": 0, "seconds": 25.0, "n_sentences": 1, "prompt_tokens": 1388, "output_tokens": 453}
+{"pmid": "24086669", "kept": 0, "rejected": 0, "seconds": 38.6, "n_sentences": 2, "prompt_tokens": 1409, "output_tokens": 852}
+{"pmid": "25254954", "kept": 0, "rejected": 0, "seconds": 41.4, "n_sentences": 1, "prompt_tokens": 1447, "output_tokens": 856}
+{"pmid": "32831919", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "30678426", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "21573172", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "30828523", "kept": 0, "rejected": 0, "seconds": 25.0, "n_sentences": 1, "prompt_tokens": 1290, "output_tokens": 502}
+{"pmid": "31355337", "kept": 0, "rejected": 0, "seconds": 39.4, "n_sentences": 3, "prompt_tokens": 1433, "output_tokens": 868}
+{"pmid": "21775425", "kept": 0, "rejected": 0, "seconds": 27.3, "n_sentences": 1, "prompt_tokens": 1371, "output_tokens": 518}
+{"pmid": "27160899", "kept": 0, "rejected": 0, "seconds": 29.5, "n_sentences": 1, "prompt_tokens": 1312, "output_tokens": 619}
+{"pmid": "31166411", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "25412308", "kept": 0, "rejected": 0, "seconds": 34.5, "n_sentences": 1, "prompt_tokens": 1386, "output_tokens": 731}
+{"pmid": "30210643", "kept": 1, "rejected": 0, "seconds": 58.4, "n_sentences": 1, "prompt_tokens": 1549, "output_tokens": 1211}
+{"pmid": "33329547", "kept": 0, "rejected": 0, "seconds": 27.6, "n_sentences": 1, "prompt_tokens": 1300, "output_tokens": 546}
+{"pmid": "26735137", "kept": 0, "rejected": 0, "seconds": 44.1, "n_sentences": 1, "prompt_tokens": 1407, "output_tokens": 916}
+{"pmid": "30400228", "kept": 0, "rejected": 0, "seconds": 22.7, "n_sentences": 1, "prompt_tokens": 1319, "output_tokens": 388}
+{"pmid": "26569106", "kept": 1, "rejected": 0, "seconds": 92.6, "n_sentences": 1, "prompt_tokens": 1345, "output_tokens": 2160}
+{"pmid": "31295806", "kept": 0, "rejected": 0, "seconds": 30.6, "n_sentences": 1, "prompt_tokens": 1439, "output_tokens": 605}
+{"pmid": "30862038", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "33066331", "kept": 0, "rejected": 0, "seconds": 26.0, "n_sentences": 1, "prompt_tokens": 1402, "output_tokens": 477}
+{"pmid": "21742378", "kept": 0, "rejected": 0, "seconds": 40.9, "n_sentences": 1, "prompt_tokens": 1381, "output_tokens": 887}
+{"pmid": "29379794", "kept": 0, "rejected": 0, "seconds": 27.9, "n_sentences": 1, "prompt_tokens": 1330, "output_tokens": 527}
+{"pmid": "24168272", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "25816005", "kept": 1, "rejected": 0, "seconds": 43.5, "n_sentences": 1, "prompt_tokens": 1317, "output_tokens": 819}
+{"pmid": "28351997", "kept": 0, "rejected": 0, "seconds": 34.6, "n_sentences": 1, "prompt_tokens": 1279, "output_tokens": 731}
+{"pmid": "22046267", "kept": 0, "rejected": 0, "seconds": 25.0, "n_sentences": 1, "prompt_tokens": 1395, "output_tokens": 453}
+{"pmid": "28724979", "kept": 0, "rejected": 0, "seconds": 139.5, "n_sentences": 1, "prompt_tokens": 1365, "output_tokens": 3431}
+{"pmid": "33175961", "kept": 0, "rejected": 0, "seconds": 29.7, "n_sentences": 1, "prompt_tokens": 1367, "output_tokens": 562}
+{"pmid": "28677119", "kept": 0, "rejected": 0, "seconds": 30.2, "n_sentences": 1, "prompt_tokens": 1014, "output_tokens": 625}
+{"pmid": "28944310", "kept": 0, "rejected": 0, "seconds": 40.1, "n_sentences": 1, "prompt_tokens": 1258, "output_tokens": 906}
+{"pmid": "29445135", "kept": 0, "rejected": 0, "seconds": 22.3, "n_sentences": 1, "prompt_tokens": 1436, "output_tokens": 396}
+{"pmid": "22013076", "kept": 0, "rejected": 0, "seconds": 27.2, "n_sentences": 1, "prompt_tokens": 1355, "output_tokens": 548}
+{"pmid": "32641986", "kept": 0, "rejected": 0, "seconds": 38.4, "n_sentences": 1, "prompt_tokens": 1314, "output_tokens": 830}
+{"pmid": "31671153", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "31754202", "kept": 0, "rejected": 0, "seconds": 26.9, "n_sentences": 1, "prompt_tokens": 1540, "output_tokens": 496}
+{"pmid": "21244694", "kept": 0, "rejected": 0, "seconds": 34.1, "n_sentences": 1, "prompt_tokens": 1417, "output_tokens": 745}
+{"pmid": "32732264", "kept": 0, "rejected": 0, "seconds": 36.8, "n_sentences": 1, "prompt_tokens": 1298, "output_tokens": 771}
+{"pmid": "29423078", "kept": 0, "rejected": 0, "seconds": 35.7, "n_sentences": 1, "prompt_tokens": 1380, "output_tokens": 754}
+{"pmid": "26355658", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "19309525", "kept": 0, "rejected": 0, "seconds": 28.0, "n_sentences": 1, "prompt_tokens": 1484, "output_tokens": 546}
+{"pmid": "24669966", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "14744989", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "29115500", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "29632324", "kept": 0, "rejected": 0, "seconds": 63.7, "n_sentences": 1, "prompt_tokens": 1502, "output_tokens": 1421}
+{"pmid": "30033625", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "26001115", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "32987775", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "29674394", "kept": 0, "rejected": 0, "seconds": 27.4, "n_sentences": 1, "prompt_tokens": 1345, "output_tokens": 533}
+{"pmid": "31262250", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "21151776", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "22761937", "kept": 0, "rejected": 0, "seconds": 35.5, "n_sentences": 1, "prompt_tokens": 1400, "output_tokens": 722}
+{"pmid": "32216016", "kept": 0, "rejected": 0, "seconds": 20.5, "n_sentences": 1, "prompt_tokens": 1378, "output_tokens": 357}
+{"pmid": "23776502", "kept": 0, "rejected": 0, "seconds": 0.4, "n_sentences": 0}
+{"pmid": "24473445", "kept": 0, "rejected": 0, "seconds": 21.8, "n_sentences": 1, "prompt_tokens": 1322, "output_tokens": 390}
+{"pmid": "32116794", "kept": 0, "rejected": 0, "seconds": 27.6, "n_sentences": 1, "prompt_tokens": 1436, "output_tokens": 559}
+{"pmid": "22435466", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "28717660", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "24743780", "kept": 0, "rejected": 0, "seconds": 0.2, "n_sentences": 0}
+{"pmid": "24260241", "kept": 0, "rejected": 0, "seconds": 0.5, "n_sentences": 0}
+{"pmid": "29137387", "kept": 0, "rejected": 0, "seconds": 0.3, "n_sentences": 0}
+{"pmid": "32517777", "kept": 0, "rejected": 0, "seconds": 21.9, "n_sentences": 1, "prompt_tokens": 1424, "output_tokens": 395}
+{"pmid": "32523990", "kept": 0, "rejected": 0, "seconds": 28.7, "n_sentences": 1, "prompt_tokens": 1398, "output_tokens": 572}
+{"pmid": "32914752", "kept": 1, "rejected": 0, "seconds": 109.9, "n_sentences": 2, "prompt_tokens": 1410, "output_tokens": 2569}
+{"pmid": "28414717", "kept": 0, "rejected": 0, "seconds": 35.6, "n_sentences": 1, "prompt_tokens": 1444, "output_tokens": 676}
+{"pmid": "27070462", "kept": 0, "rejected": 0, "seconds": 22.2, "n_sentences": 1, "prompt_tokens": 1970, "output_tokens": 362}
+{"pmid": "27843283", "kept": 0, "rejected": 0, "seconds": 31.2, "n_sentences": 1, "prompt_tokens": 1366, "output_tokens": 577}
+{"pmid": "26077418", "kept": 0, "rejected": 0, "seconds": 23.8, "n_sentences": 1, "prompt_tokens": 898, "output_tokens": 284}
+{"pmid": "38985760", "kept": 0, "rejected": 0, "seconds": 134.4, "n_sentences": 44, "prompt_tokens": 3151, "output_tokens": 6567}
+{"pmid": "24903211", "kept": 0, "rejected": 0, "seconds": 17.0, "n_sentences": 6, "prompt_tokens": 2815, "output_tokens": 707}
+{"pmid": "30009929", "kept": 6, "rejected": 0, "seconds": 91.2, "n_sentences": 7, "prompt_tokens": 1704, "output_tokens": 4758}
+{"pmid": "38377779", "kept": 0, "rejected": 0, "seconds": 38.9, "n_sentences": 1, "prompt_tokens": 1197, "output_tokens": 1808}
+{"pmid": "41211819", "kept": 2, "rejected": 0, "seconds": 45.2, "n_sentences": 6, "prompt_tokens": 1511, "output_tokens": 2237}
+{"pmid": "37388692", "kept": 0, "rejected": 0, "seconds": 24.2, "n_sentences": 1, "prompt_tokens": 1382, "output_tokens": 1151}
+{"pmid": "37759448", "kept": 0, "rejected": 0, "seconds": 22.2, "n_sentences": 5, "prompt_tokens": 1469, "output_tokens": 1014}
+{"pmid": "36496532", "kept": 1, "rejected": 0, "seconds": 73.3, "n_sentences": 17, "prompt_tokens": 2129, "output_tokens": 3629}
+{"pmid": "38500390", "kept": 0, "rejected": 0, "seconds": 16.0, "n_sentences": 1, "prompt_tokens": 1277, "output_tokens": 670}
+{"pmid": "37038700", "kept": 0, "rejected": 0, "seconds": 22.0, "n_sentences": 3, "prompt_tokens": 1405, "output_tokens": 926}
+{"pmid": "22706339", "kept": 2, "rejected": 0, "seconds": 55.7, "n_sentences": 14, "prompt_tokens": 1844, "output_tokens": 2664}
+{"pmid": "37950067", "kept": 0, "rejected": 0, "seconds": 32.1, "n_sentences": 8, "prompt_tokens": 2110, "output_tokens": 1452}
+{"pmid": "39768224", "kept": 0, "rejected": 0, "seconds": 27.7, "n_sentences": 1, "prompt_tokens": 1229, "output_tokens": 1233}
+{"pmid": "36686643", "kept": 0, "rejected": 0, "seconds": 15.6, "n_sentences": 1, "prompt_tokens": 1244, "output_tokens": 634}
+{"pmid": "39532847", "kept": 2, "rejected": 0, "seconds": 104.2, "n_sentences": 23, "prompt_tokens": 2558, "output_tokens": 4998}
+{"pmid": "36923406", "kept": 0, "rejected": 0, "seconds": 61.0, "n_sentences": 35, "prompt_tokens": 3356, "output_tokens": 2720}
+{"pmid": "39833541", "kept": 0, "rejected": 0, "seconds": 11.9, "n_sentences": 1, "prompt_tokens": 1083, "output_tokens": 451}
+{"pmid": "37092016", "kept": 0, "rejected": 0, "seconds": 23.4, "n_sentences": 1, "prompt_tokens": 1283, "output_tokens": 1046}
+{"pmid": "38986624", "kept": 0, "rejected": 0, "seconds": 47.2, "n_sentences": 9, "prompt_tokens": 1702, "output_tokens": 2254}
+{"pmid": "33604336", "kept": 0, "rejected": 0, "seconds": 27.8, "n_sentences": 4, "prompt_tokens": 1465, "output_tokens": 1265}
+{"pmid": "37935658", "kept": 0, "rejected": 0, "seconds": 46.8, "n_sentences": 7, "prompt_tokens": 1747, "output_tokens": 2264}
+{"pmid": "19845919", "kept": 0, "rejected": 0, "seconds": 7.3, "n_sentences": 1, "prompt_tokens": 1057, "output_tokens": 288}
+{"pmid": "30061387", "kept": 0, "rejected": 0, "seconds": 113.3, "n_sentences": 37, "prompt_tokens": 2858, "output_tokens": 5361}
+{"pmid": "37529379", "kept": 1, "rejected": 0, "seconds": 62.8, "n_sentences": 7, "prompt_tokens": 2193, "output_tokens": 2975}
+{"pmid": "35680919", "kept": 0, "rejected": 0, "seconds": 12.9, "n_sentences": 5, "prompt_tokens": 1488, "output_tokens": 524}
+{"pmid": "36817466", "kept": 0, "rejected": 0, "seconds": 30.0, "n_sentences": 1, "prompt_tokens": 1355, "output_tokens": 1337}
+{"pmid": "32636381", "kept": 3, "rejected": 0, "seconds": 77.8, "n_sentences": 37, "prompt_tokens": 3250, "output_tokens": 3481}
+{"pmid": "41605865", "kept": 3, "rejected": 0, "seconds": 55.7, "n_sentences": 8, "prompt_tokens": 2027, "output_tokens": 2580}
+{"pmid": "21173840", "kept": 0, "rejected": 0, "seconds": 13.0, "n_sentences": 2, "prompt_tokens": 1327, "output_tokens": 468}
+{"pmid": "32867296", "kept": 0, "rejected": 0, "seconds": 27.8, "n_sentences": 6, "prompt_tokens": 1642, "output_tokens": 1215}
+{"pmid": "30463579", "kept": 3, "rejected": 0, "seconds": 133.4, "n_sentences": 37, "prompt_tokens": 3089, "output_tokens": 5900}
+{"pmid": "38815866", "kept": 0, "rejected": 0, "seconds": 94.1, "n_sentences": 40, "prompt_tokens": 3202, "output_tokens": 4280}
+{"pmid": "39412947", "kept": 0, "rejected": 0, "seconds": 28.5, "n_sentences": 1, "prompt_tokens": 1424, "output_tokens": 1166}
+{"pmid": "35905376", "kept": 0, "rejected": 0, "seconds": 111.6, "n_sentences": 42, "prompt_tokens": 3328, "output_tokens": 4953}
+{"pmid": "35788654", "kept": 0, "rejected": 0, "seconds": 12.0, "n_sentences": 1, "prompt_tokens": 1325, "output_tokens": 401}
+{"pmid": "40435257", "kept": 0, "rejected": 0, "seconds": 48.3, "n_sentences": 10, "prompt_tokens": 1666, "output_tokens": 2109}
+{"pmid": "33798603", "kept": 0, "rejected": 0, "seconds": 16.8, "n_sentences": 1, "prompt_tokens": 934, "output_tokens": 687}
+{"pmid": "24811382", "kept": 0, "rejected": 0, "seconds": 21.6, "n_sentences": 6, "prompt_tokens": 1137, "output_tokens": 898}
+{"pmid": "40680115", "kept": 0, "rejected": 0, "seconds": 42.6, "n_sentences": 25, "prompt_tokens": 2371, "output_tokens": 1913}
+{"pmid": "35646524", "kept": 0, "rejected": 0, "seconds": 55.8, "n_sentences": 38, "prompt_tokens": 2925, "output_tokens": 2272}
+{"pmid": "42523314", "kept": 0, "rejected": 0, "seconds": 26.2, "n_sentences": 2, "prompt_tokens": 1226, "output_tokens": 1057}
+{"pmid": "40247396", "kept": 1, "rejected": 0, "seconds": 68.8, "n_sentences": 8, "prompt_tokens": 1494, "output_tokens": 2961}
+{"pmid": "39661063", "kept": 0, "rejected": 0, "seconds": 32.5, "n_sentences": 2, "prompt_tokens": 1458, "output_tokens": 1300}
+{"pmid": "37902601", "kept": 0, "rejected": 0, "seconds": 43.5, "n_sentences": 11, "prompt_tokens": 2048, "output_tokens": 1929}
+{"pmid": "34712244", "kept": 0, "rejected": 0, "seconds": 14.8, "n_sentences": 3, "prompt_tokens": 1463, "output_tokens": 559}
+{"pmid": "38473883", "kept": 0, "rejected": 0, "seconds": 14.9, "n_sentences": 1, "prompt_tokens": 1364, "output_tokens": 540}
+{"pmid": "29795033", "kept": 2, "rejected": 0, "seconds": 57.8, "n_sentences": 10, "prompt_tokens": 1837, "output_tokens": 2565}
+{"pmid": "41316451", "kept": 0, "rejected": 0, "seconds": 57.5, "n_sentences": 14, "prompt_tokens": 1721, "output_tokens": 2566}
+{"pmid": "35933402", "kept": 5, "rejected": 0, "seconds": 154.4, "n_sentences": 42, "prompt_tokens": 3728, "output_tokens": 6836}

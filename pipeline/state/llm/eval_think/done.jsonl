@@ -1,0 +1,12 @@
+{"pmid": "22298426", "kept": 7, "rejected": 1, "seconds": 188.1, "n_sentences": 50, "prompt_tokens": 3539, "output_tokens": 7532}
+{"pmid": "31793167", "kept": 0, "rejected": 0, "seconds": 93.5, "n_sentences": 8, "prompt_tokens": 1796, "output_tokens": 2708}
+{"pmid": "30088035", "kept": 8, "rejected": 0, "seconds": 212.9, "n_sentences": 41, "prompt_tokens": 3459, "output_tokens": 8355}
+{"pmid": "37478155", "kept": 2, "rejected": 0, "seconds": 125.3, "n_sentences": 16, "prompt_tokens": 2138, "output_tokens": 4105}
+{"pmid": "32627185", "kept": 6, "rejected": 0, "seconds": 202.7, "n_sentences": 50, "prompt_tokens": 4032, "output_tokens": 7309}
+{"pmid": "40204782", "kept": 2, "rejected": 0, "seconds": 123.1, "n_sentences": 26, "prompt_tokens": 2879, "output_tokens": 3604}
+{"pmid": "28919480", "kept": 3, "rejected": 0, "seconds": 116.0, "n_sentences": 5, "prompt_tokens": 1209, "output_tokens": 3292}
+{"pmid": "20705915", "kept": 0, "rejected": 0, "seconds": 141.3, "n_sentences": 3, "prompt_tokens": 1102, "output_tokens": 4423}
+{"pmid": "38540713", "kept": 3, "rejected": 0, "seconds": 162.7, "n_sentences": 24, "prompt_tokens": 2304, "output_tokens": 5469}
+{"pmid": "27826057", "kept": 1, "rejected": 0, "seconds": 65.9, "n_sentences": 2, "prompt_tokens": 1325, "output_tokens": 1295}
+{"pmid": "32483447", "kept": 4, "rejected": 2, "seconds": 143.0, "n_sentences": 9, "prompt_tokens": 1749, "output_tokens": 4787}
+{"pmid": "24845346", "kept": 3, "rejected": 0, "seconds": 191.0, "n_sentences": 47, "prompt_tokens": 3400, "output_tokens": 6358}

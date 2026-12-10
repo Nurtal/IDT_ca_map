@@ -1,0 +1,1631 @@
+0 k
+1 k
+2 k
+3 k
+4 d citation
+5 d background
+6 d background
+7 d background
+8 d background
+9 d literature_review
+10 d literature_review
+11 k
+12 k
+13 k
+14 k
+15 k
+16 d background
+17 d background
+18 d background
+19 k
+20 k
+21 k
+22 d background
+23 d citation
+24 d previous_study
+25 f source=KCNA3
+26 k
+27 d background
+28 d background
+29 d review
+30 d review
+31 d review
+32 d background
+33 d colocalization_only
+34 d colocalization_only
+35 d duplicate_of_36
+36 k
+37 k
+38 d colocalization_only
+39 k
+40 k
+41 d background
+42 d own_earlier_work
+43 d own_earlier_work
+44 d own_earlier_work
+45 d own_earlier_work
+46 k
+47 k
+48 d background
+49 d background
+50 d background
+51 k
+52 d background
+53 d not_TRPC1_specific
+54 d background
+55 d background
+56 d background
+57 d background
+58 d ambiguous
+59 f target=NFATC1
+60 f source=NFATC1
+61 d in_silico
+62 d in_silico
+63 k
+64 k
+65 k
+66 d background
+67 k
+68 d duplicate_functional
+69 k
+70 k
+71 k
+72 k
+73 k
+74 k
+75 k
+76 d colocalization_only
+77 d colocalization_only
+78 k
+79 d in_silico
+80 d background
+81 d background
+83 d background
+84 d background
+85 d colocalization_only
+86 k
+87 k
+88 k
+104 k
+105 k
+106 d background
+107 k
+108 d colocalization_only
+110 k
+112 d background
+113 k
+114 k
+118 d background
+119 f type=translocation/trafficking
+120 f target=PIK3R1
+121 k
+122 k
+123 k
+124 d indirect_downstream
+125 d indirect_downstream
+126 d indirect_downstream
+127 d indirect_downstream
+128 k
+129 k
+130 k
+131 k
+133 k
+134 k
+135 k
+136 k
+140 k
+142 k
+143 k
+149 k
+153 d background
+157 d background
+158 d background
+160 k
+166 d duplicate_title
+167 k
+168 d duplicate
+172 d colocalization_only
+173 k
+174 k
+175 f target=TNPO1
+176 k
+182 k
+183 k
+184 k
+185 k
+186 k
+187 k
+192 k
+198 k
+199 k
+82 d sting_core
+89 d sting_core
+90 d sting_core
+91 d sting_core
+92 d sting_core
+93 d sting_core
+94 d sting_core
+95 d sting_core
+96 d sting_core
+97 d sting_core
+98 d sting_core
+99 d sting_core
+100 d sting_core
+101 d sting_core
+102 d sting_core
+103 d sting_core
+109 d sting_core
+111 d sting_core
+115 d sting_core
+116 d sting_core
+117 d sting_core
+132 d sting_core
+137 d sting_core
+138 d sting_core
+139 d sting_core
+141 d sting_core
+144 d sting_core
+145 d sting_core
+146 d sting_core
+147 d sting_core
+148 d sting_core
+150 d sting_core
+151 d sting_core
+152 d sting_core
+154 d sting_core
+155 d sting_core
+156 d sting_core
+159 d sting_core
+161 d sting_core
+162 d sting_core
+163 d sting_core
+164 d sting_core
+165 d sting_core
+169 d sting_core
+170 d sting_core
+171 d sting_core
+177 d sting_core
+178 d sting_core
+179 d sting_core
+180 d sting_core
+181 d sting_core
+188 d sting_core
+189 d sting_core
+190 d sting_core
+191 d sting_core
+193 d sting_core
+194 d sting_core
+195 d sting_core
+196 d sting_core
+197 d sting_core
+202 d sting_core
+203 d sting_core
+205 d sting_core
+206 d sting_core
+208 d sting_core
+211 d sting_core
+213 d sting_core
+214 d sting_core
+215 d sting_core
+216 d sting_core
+217 d sting_core
+220 d sting_core
+221 d sting_core
+222 d sting_core
+223 d sting_core
+224 d sting_core
+229 d sting_core
+230 d sting_core
+231 d sting_core
+232 d sting_core
+233 d sting_core
+234 d sting_core
+235 d sting_core
+240 d sting_core
+241 d sting_core
+242 d sting_core
+243 d sting_core
+244 d sting_core
+254 d sting_core
+255 d sting_core
+256 d sting_core
+257 d sting_core
+258 d sting_core
+259 d sting_core
+260 d sting_core
+261 d sting_core
+262 d sting_core
+263 d sting_core
+264 d sting_core
+265 d sting_core
+266 d sting_core
+267 d sting_core
+268 d sting_core
+269 d sting_core
+270 d sting_core
+271 d sting_core
+272 d sting_core
+273 d sting_core
+280 d sting_core
+281 d sting_core
+282 d sting_core
+288 d sting_core
+289 d sting_core
+290 d sting_core
+291 d sting_core
+292 d sting_core
+297 d sting_core
+298 d sting_core
+299 d sting_core
+300 d sting_core
+301 d sting_core
+302 d sting_core
+304 d sting_core
+306 d sting_core
+308 d sting_core
+310 d sting_core
+311 d sting_core
+313 d sting_core
+314 d sting_core
+315 d sting_core
+319 d sting_core
+320 d sting_core
+321 d sting_core
+322 d sting_core
+323 d sting_core
+326 d sting_core
+327 d sting_core
+330 d sting_core
+331 d sting_core
+332 d sting_core
+333 d sting_core
+336 d sting_core
+339 d sting_core
+340 d sting_core
+341 d sting_core
+343 d sting_core
+344 d sting_core
+345 d sting_core
+349 d sting_core
+350 d sting_core
+353 d sting_core
+354 d sting_core
+357 d sting_core
+358 d sting_core
+359 d sting_core
+360 d sting_core
+361 d sting_core
+373 d sting_core
+374 d sting_core
+375 d sting_core
+376 d sting_core
+377 d sting_core
+379 d sting_core
+380 d sting_core
+381 d sting_core
+382 d sting_core
+383 d sting_core
+384 d sting_core
+389 d sting_core
+390 d sting_core
+391 d sting_core
+392 d sting_core
+394 d sting_core
+399 d sting_core
+402 d sting_core
+403 d sting_core
+404 d sting_core
+405 d sting_core
+406 d sting_core
+407 d sting_core
+408 d sting_core
+409 d sting_core
+410 d sting_core
+411 d sting_core
+412 d sting_core
+414 d sting_core
+415 d sting_core
+416 d sting_core
+417 d sting_core
+441 d sting_core
+442 d sting_core
+445 d sting_core
+446 d sting_core
+447 d sting_core
+448 d sting_core
+451 d sting_core
+454 d sting_core
+458 d sting_core
+459 d sting_core
+464 d sting_core
+465 d sting_core
+466 d sting_core
+470 d sting_core
+471 d sting_core
+473 d sting_core
+475 d sting_core
+476 d sting_core
+477 d sting_core
+478 d sting_core
+480 d sting_core
+481 d sting_core
+482 d sting_core
+483 d sting_core
+484 d sting_core
+487 d sting_core
+488 d sting_core
+491 d sting_core
+492 d sting_core
+499 d sting_core
+515 d sting_core
+516 d sting_core
+517 d sting_core
+518 d sting_core
+519 d sting_core
+520 d sting_core
+523 d sting_core
+524 d sting_core
+525 d sting_core
+526 d sting_core
+527 d sting_core
+528 d sting_core
+533 d sting_core
+534 d sting_core
+544 d sting_core
+545 d sting_core
+546 d sting_core
+547 d sting_core
+548 d sting_core
+549 d sting_core
+550 d sting_core
+551 d sting_core
+553 d sting_core
+555 d sting_core
+557 d sting_core
+563 d sting_core
+564 d sting_core
+565 d sting_core
+566 d sting_core
+567 d sting_core
+569 d sting_core
+570 d sting_core
+571 d sting_core
+572 d sting_core
+573 d sting_core
+574 d sting_core
+576 d sting_core
+577 d sting_core
+578 d sting_core
+579 d sting_core
+580 d sting_core
+581 d sting_core
+582 d sting_core
+583 d sting_core
+584 d sting_core
+585 d sting_core
+592 d sting_core
+593 d sting_core
+595 d sting_core
+596 d sting_core
+598 d sting_core
+599 d sting_core
+607 d sting_core
+608 d sting_core
+615 d sting_core
+618 d sting_core
+619 d sting_core
+625 d sting_core
+626 d sting_core
+628 d sting_core
+630 d sting_core
+631 d sting_core
+633 d sting_core
+635 d sting_core
+636 d sting_core
+637 d sting_core
+638 d sting_core
+640 d sting_core
+641 d sting_core
+645 d sting_core
+646 d sting_core
+654 d sting_core
+655 d sting_core
+656 d sting_core
+657 d sting_core
+659 d sting_core
+660 d sting_core
+669 d sting_core
+684 d sting_core
+767 d sting_core
+784 d sting_core
+788 d sting_core
+789 d sting_core
+793 d sting_core
+794 d sting_core
+795 d sting_core
+796 d sting_core
+797 d sting_core
+798 d sting_core
+799 d sting_core
+800 d sting_core
+801 d sting_core
+802 d sting_core
+803 d sting_core
+804 d sting_core
+805 d sting_core
+807 d sting_core
+973 d sting_core
+974 d sting_core
+1098 d sting_core
+200 k
+201 k
+204 k
+207 k
+209 d background
+210 d background
+212 k
+218 k
+219 k
+225 k
+226 k
+227 k
+228 k
+236 k
+237 f type=ubiquitination
+238 k
+239 d duplicate
+245 k
+246 k
+247 k
+248 k
+249 f type=unknown_regulation
+250 f type=unknown_regulation
+251 f type=unknown_regulation
+252 f type=unknown_regulation
+253 f type=expression_regulation_up
+274 k
+275 k
+276 f target=TRAF2
+277 f source=TRAF2
+278 f target=TRAF2
+279 d background
+283 k
+284 k
+285 k
+286 k
+287 k
+293 k
+294 k
+295 k
+296 k
+303 k
+305 k
+307 k
+309 k
+312 f target=KHDRBS1
+316 k
+317 f source=KCNN3
+318 f target=KCNN3
+324 f type=activation
+325 d background
+328 k
+329 f type=ubiquitination
+334 k
+335 k
+337 d background
+338 d background
+342 k
+346 k
+347 k
+348 f type=translocation/trafficking
+351 f target=TRAF6
+352 d background
+355 k
+356 k
+362 d previous_study
+363 k
+364 k
+365 k
+366 f target=NFATC3
+367 f target=NFATC3
+368 f target=NFATC3
+369 k
+370 f target=NFATC3
+371 d colocalization_only
+372 k
+378 k
+385 k
+386 k
+387 k
+388 k
+393 k
+395 k
+396 k
+397 k
+398 k
+400 k
+401 k
+413 k
+418 d background
+419 d background
+420 d background
+421 d background
+422 d background
+423 d background
+424 k
+425 k
+426 k
+427 k
+428 d background
+429 k
+430 k
+431 k
+432 d artificial_domain_overexpression
+433 d artificial_domain_overexpression
+434 d artificial_domain_overexpression
+435 d artificial_domain_overexpression
+436 d correlation_only
+437 d correlation_only
+438 d correlation_only
+439 d correlation_only
+440 d correlation_only
+443 k
+444 d other_study
+449 d citation
+450 d citation
+452 k
+453 k
+455 k
+456 k
+457 k
+460 d duplicate
+461 k
+462 f source=MIAT
+463 k
+467 k
+468 k
+469 k
+472 k
+474 k
+479 d citation
+485 d background
+486 d background
+489 d background
+490 d background
+493 k
+494 k
+495 d citation
+496 d citation
+497 d citation
+498 d citation
+500 d background
+501 d background
+502 d background
+503 k
+504 k
+505 k
+506 k
+507 k
+508 k
+509 d coexpression_only
+510 d coexpression_only
+511 k
+512 k
+513 k
+514 d duplicate
+521 d background
+522 d background
+529 k
+530 k
+531 k
+532 k
+535 d background
+536 d background
+537 d background
+538 d background
+539 d background
+540 d background
+541 d background
+542 d background
+543 d background
+552 k
+554 k
+556 k
+558 d background
+559 k
+560 k
+561 k
+562 d own_earlier_work
+568 k
+575 d background
+586 f source=PRPF4B
+587 k
+588 d own_earlier_work
+589 d own_earlier_work
+590 f source=RHBDF2
+591 d own_earlier_work
+594 d background
+597 d background
+600 d background
+601 d review
+602 d background
+603 d background
+604 d background
+605 d background
+606 k
+609 d previously_reported
+610 d review
+611 d review
+612 d review
+613 k
+614 d background
+616 k
+617 d citation
+620 k
+621 k
+622 k
+623 k
+624 d background
+627 k
+629 d background
+632 k
+634 d network_analysis
+639 d background
+642 d other_study
+643 d other_study
+644 d other_study
+647 d ambiguous
+648 d generic_IFNalpha
+649 k
+650 f source=KCNH1
+651 d own_earlier_work
+652 k
+653 k
+658 k
+661 d background
+662 d background
+663 d background
+664 k
+665 d background
+666 d background
+667 d background
+668 d background
+670 d background
+671 d own_earlier_work
+672 k
+673 d background
+674 d background
+675 d background
+676 k
+677 k
+678 k
+679 k
+680 k
+681 k
+682 k
+683 d background
+685 k
+686 k
+687 k
+688 k
+689 k
+690 d background
+691 d background
+692 d background
+693 f source=FASLG
+694 k
+695 k
+696 d own_earlier_work
+697 f type=expression_regulation_down
+698 d background
+699 d background
+700 d background
+701 d background
+702 d background
+703 d background
+704 d background
+705 f type=activation
+706 f type=activation
+707 f type=activation
+708 d background
+709 d network_analysis
+710 d network_analysis
+711 d background
+712 d background
+713 d database_summary
+714 d database_summary
+715 k
+716 d weak
+717 f source=TRDN
+718 k
+719 k
+720 k
+721 d background
+722 d background
+723 k
+724 k
+725 k
+726 k
+727 d colocalization_only
+728 k
+729 k
+730 k
+731 k
+732 k
+733 k
+734 k
+735 d previous_study
+736 d previous_study
+737 k
+738 d citation
+739 d citation
+740 d citation
+741 d background
+742 d background
+743 k
+744 d background
+745 k
+746 f source=HSPA9 type=unknown_regulation
+747 d citation
+748 d background
+749 d background
+750 d precedent_study
+751 d background
+752 d background
+753 d background
+754 d citation
+755 d citation
+756 d duplicate
+757 k
+758 d background
+759 d background
+760 d background
+761 k
+762 d other_study
+763 d other_study
+764 d background
+765 d background
+766 d background
+768 d background
+769 d background
+770 d background
+771 d background
+772 d background
+773 d own_earlier_work
+774 d background
+775 d background
+776 d background
+777 d own_earlier_work
+778 d background
+779 d own_earlier_work
+780 d colocalization_only
+781 k
+782 k
+783 d background
+785 d background
+786 k
+787 k
+790 d background
+791 k
+792 d network_table
+806 k
+808 k
+809 k
+810 k
+811 k
+812 k
+813 k
+814 k
+815 k
+816 k
+817 k
+818 d vague
+819 k
+820 f target=NOG
+821 k
+822 k
+823 k
+824 k
+825 k
+826 k
+827 k
+828 d duplicate
+829 k
+830 k
+831 k
+832 k
+833 f source=PDCD6
+834 f source=PDCD6
+835 f source=PDCD6
+836 d in_silico
+837 k
+838 k
+839 k
+840 k
+841 k
+842 k
+843 k
+844 k
+845 d vague
+846 d background
+847 f target=KCNMA1
+848 f target=KCNMA1
+849 f target=KCNMA1
+850 k
+851 f type=activation
+852 d background
+853 d citation
+854 k
+855 k
+856 d background
+857 k
+858 k
+859 k
+860 d peptide_intervention
+861 k
+862 d review
+863 d review
+864 d review
+865 d review
+866 d review
+867 k
+868 k
+869 k
+870 k
+871 k
+872 k
+873 k
+874 k
+875 k
+876 k
+877 k
+878 k
+879 f type=translocation/trafficking
+880 k
+881 k
+882 k
+883 k
+884 k
+885 k
+886 k
+887 k
+888 k
+889 k
+890 k
+891 k
+892 k
+893 d coexpression_only
+894 k
+895 k
+896 k
+897 k
+898 k
+899 k
+900 k
+901 k
+902 k
+903 k
+904 k
+905 d coexpression_only
+906 d background
+907 d background
+908 k
+909 k
+910 k
+911 k
+912 k
+913 d coexpression_only
+914 k
+915 k
+916 k
+917 k
+918 d background
+919 d background
+920 d background
+921 k
+922 k
+923 k
+924 k
+925 d coexpression_only
+926 k
+927 k
+928 k
+929 f target=ALCAM
+930 d background
+931 d citation
+932 d background
+933 k
+934 k
+935 k
+936 k
+937 k
+938 k
+939 k
+940 k
+941 k
+942 d generic_IFNalpha
+943 k
+944 k
+945 k
+946 k
+947 k
+948 k
+949 k
+950 k
+951 k
+952 k
+953 d correlation_only
+954 d correlation_only
+955 k
+956 f source=CAV1
+957 k
+958 k
+959 k
+960 k
+961 d correlation_only
+962 f source=CASR
+963 f type=unknown_regulation
+964 k
+965 k
+966 k
+967 d colocalization_only
+968 d colocalization_only
+969 d background
+970 d commentary
+971 k
+972 k
+975 d background
+976 k
+977 k
+978 k
+979 d citation
+980 k
+981 k
+982 k
+983 k
+984 k
+985 k
+986 k
+987 f target=SNAI1
+988 k
+989 k
+990 k
+991 k
+992 k
+993 k
+994 k
+995 k
+996 k
+997 k
+998 k
+999 d methods
+1000 d background
+1001 k
+1002 k
+1003 k
+1004 k
+1005 k
+1006 k
+1007 k
+1008 k
+1009 f source=PRKG1
+1010 k
+1011 f target=KCNMA1
+1012 k
+1013 k
+1014 k
+1015 k
+1016 d colocalization_only
+1017 k
+1018 k
+1019 k
+1020 d methods
+1021 d coexpression_only
+1022 d background
+1023 k
+1024 k
+1025 k
+1026 d background
+1027 d background
+1028 d own_earlier_work
+1029 d own_earlier_work
+1030 k
+1031 k
+1032 f source=KCNA3
+1033 k
+1034 k
+1035 k
+1036 k
+1037 k
+1038 k
+1039 d coexpression_only
+1040 k
+1041 k
+1042 k
+1043 d background
+1044 d background
+1045 d background
+1046 d background
+1047 k
+1048 k
+1049 d background
+1050 d citation
+1051 d previous_study
+1052 d background
+1053 d background
+1054 d own_earlier_work
+1055 d colocalization_only
+1056 d colocalization_only
+1057 k
+1058 k
+1059 k
+1060 k
+1061 d citation
+1062 k
+1063 k
+1064 d ambiguous
+1065 d background
+1066 k
+1067 d previous_study
+1068 d commentary
+1069 d table
+1070 d background
+1071 k
+1072 k
+1073 d citation
+1074 d citation
+1075 k
+1076 k
+1077 k
+1078 k
+1079 k
+1080 d previous_study
+1081 k
+1082 d background
+1083 d background
+1084 k
+1085 k
+1086 k
+1087 d coexpression_only
+1088 d coexpression_only
+1089 d own_earlier_work
+1090 d background
+1091 k
+1092 d background
+1093 d background
+1094 d background
+1095 d background
+1096 d citation
+1097 d citation
+1099 d citation
+1100 d background
+1103 d background
+1104 d background
+1105 d background
+1107 d background
+1108 d background
+1110 d background
+1113 d background
+1114 d background
+1115 d background
+1116 d background
+1117 d background
+1118 d background
+1122 d background
+1125 d background
+1126 d background
+1128 d background
+1129 d background
+1131 d background
+1132 d background
+1133 d background
+1136 d background
+1137 d background
+1138 d background
+1139 d background
+1141 d background
+1142 d background
+1143 d background
+1144 d background
+1146 d background
+1147 d background
+1149 d background
+1150 d background
+1151 d background
+1153 d background
+1154 d background
+1155 d background
+1156 d background
+1157 d background
+1158 d background
+1159 d background
+1160 d background
+1162 d background
+1163 d background
+1164 d background
+1168 d background
+1111 d citation
+1120 d citation
+1121 d citation
+1127 d citation
+1130 d citation
+1134 d citation
+1135 d citation
+1140 d citation
+1259 d citation
+1260 d citation
+1261 d citation
+1106 d own_earlier_work
+1145 d own_earlier_work
+1148 d own_earlier_work
+1161 d own_earlier_work
+1152 d own_earlier_work
+1220 d own_earlier_work
+1221 d own_earlier_work
+1112 d methods
+1119 d previous_study
+1171 d duplicate_DNA_binding
+1194 d duplicate_DNA_binding
+1225 d duplicate
+1234 d correlation_only
+1268 d wrong_actor
+1102 f source=MAPRE1
+1178 f type=unknown_regulation
+1182 f target=KCNN3
+1183 f target=KCNN3
+1184 f target=SLC8A1
+1206 f target=KCNMA1
+1207 f target=KCNMA1
+1253 f target=ATP2A3
+1254 f target=ATP2A3
+1101 k
+1109 k
+1123 k
+1124 k
+1165 k
+1166 k
+1167 k
+1169 k
+1170 k
+1172 k
+1173 k
+1174 k
+1175 k
+1176 k
+1177 k
+1179 k
+1180 k
+1181 k
+1185 k
+1186 k
+1187 k
+1188 k
+1189 k
+1190 k
+1191 k
+1192 k
+1193 k
+1195 k
+1196 k
+1197 k
+1198 k
+1199 k
+1200 k
+1201 k
+1202 k
+1203 k
+1204 k
+1205 k
+1208 k
+1209 k
+1210 k
+1211 k
+1212 k
+1213 k
+1214 k
+1215 k
+1216 k
+1217 k
+1218 k
+1219 k
+1222 k
+1223 k
+1224 k
+1226 k
+1227 k
+1228 k
+1229 k
+1230 k
+1231 k
+1232 k
+1233 k
+1235 k
+1236 k
+1237 k
+1238 k
+1239 k
+1240 k
+1241 k
+1242 k
+1243 k
+1244 k
+1245 k
+1246 k
+1247 k
+1248 k
+1249 k
+1250 k
+1251 k
+1252 k
+1255 k
+1256 k
+1257 k
+1258 k
+1262 k
+1263 k
+1264 k
+1265 k
+1266 k
+1267 k
+1269 k
+1272 d colocalization_only
+1286 f target=MSR1
+1294 d own_earlier_work
+1295 f target=SNTA1
+1296 f source=FKBP4
+1301 d citation
+1302 d background
+1307 d background
+1308 d background
+1317 d background
+1318 d background
+1332 d duplicate
+1334 f target=KCNMA1
+1338 d previous_study
+1339 d previous_study
+1340 d previous_study
+1351 f target=ICAM1
+1353 f target=NFATC4 type=translocation/trafficking
+1354 d no_anchor
+1355 f source=MAPK11
+1356 f source=MAPK11
+1357 f source=MAPK11
+1373 d background
+1375 f target=PTK2B
+1397 d citation
+1398 d citation
+1400 f source=STUB1
+1401 f source=CASR
+1404 d weak
+1406 d citation
+1412 d background
+1413 d background
+1423 d coexpression_only
+1425 d coexpression_only
+1428 d colocalization_only
+1429 d colocalization_only
+1431 d own_earlier_work
+1432 f target=KCNA5
+1433 f target=KCNA5
+1439 f source=KCNN3
+1440 f source=KCNN3 type=activation
+1441 d colocalization_only
+1442 d background
+1445 f source=HCRTR1
+1446 d own_earlier_work
+1457 f source=PIP5K1C
+1270 k
+1271 k
+1273 k
+1274 k
+1275 k
+1276 k
+1277 k
+1278 k
+1279 k
+1280 k
+1281 k
+1282 k
+1283 k
+1284 k
+1285 k
+1287 k
+1288 k
+1289 k
+1290 k
+1291 k
+1292 k
+1293 k
+1297 k
+1298 k
+1299 k
+1300 k
+1303 k
+1304 k
+1305 k
+1306 k
+1309 k
+1310 k
+1311 k
+1312 k
+1313 k
+1314 k
+1315 k
+1316 k
+1319 k
+1320 k
+1321 k
+1322 k
+1323 k
+1324 k
+1325 k
+1326 k
+1327 k
+1328 k
+1329 k
+1330 k
+1331 k
+1333 k
+1335 k
+1336 k
+1337 k
+1341 k
+1342 k
+1343 k
+1344 k
+1345 k
+1346 k
+1347 k
+1348 k
+1349 k
+1350 k
+1352 k
+1358 k
+1359 k
+1360 k
+1361 k
+1362 k
+1363 k
+1364 k
+1365 k
+1366 k
+1367 k
+1368 k
+1369 k
+1370 k
+1371 k
+1372 k
+1374 k
+1376 k
+1377 k
+1378 k
+1379 k
+1380 k
+1381 k
+1382 k
+1383 k
+1384 k
+1385 k
+1386 k
+1387 k
+1388 k
+1389 k
+1390 k
+1391 k
+1392 k
+1393 k
+1394 k
+1395 k
+1396 k
+1399 k
+1402 k
+1403 k
+1405 k
+1407 k
+1408 k
+1409 k
+1410 k
+1411 k
+1414 k
+1415 k
+1416 k
+1417 k
+1418 k
+1419 k
+1420 k
+1421 k
+1422 k
+1424 k
+1426 k
+1427 k
+1430 k
+1434 k
+1435 k
+1436 k
+1437 k
+1438 k
+1443 k
+1444 k
+1447 k
+1448 k
+1449 k
+1450 k
+1451 k
+1452 k
+1453 k
+1454 k
+1455 k
+1456 k
+1458 k
+1459 k
+1461 d coexpression_only
+1465 f type=expression_regulation_up
+1472 f source=KCNN4
+1473 f source=KCNN4 type=unknown_regulation
+1483 f source=TGFB1
+1490 f type=expression_regulation_up
+1515 f target=ATP2A3
+1516 f target=ATP2A3
+1521 f source=CAMK1G
+1475 d background
+1486 d background
+1487 d background
+1491 d background
+1511 d background
+1513 d background
+1514 d background
+1522 d background
+1536 d background
+1542 d background
+1547 d background
+1548 d background
+1549 d background
+1550 d background
+1552 d background
+1554 d background
+1557 d background
+1558 d background
+1559 d background
+1560 d background
+1561 d background
+1562 d background
+1563 d background
+1564 d background
+1565 d background
+1568 d background
+1572 d background
+1573 d background
+1574 d background
+1575 d background
+1576 d background
+1577 d background
+1579 d background
+1580 d background
+1581 d background
+1582 d background
+1585 d background
+1590 d background
+1591 d background
+1597 d background
+1598 d background
+1600 d background
+1601 d background
+1602 d background
+1604 d background
+1608 d background
+1609 d background
+1610 d background
+1611 d background
+1614 d background
+1615 d background
+1617 d background
+1618 d background
+1619 d background
+1620 d background
+1622 d background
+1623 d background
+1624 d background
+1625 d background
+1626 d background
+1627 d background
+1523 d citation
+1524 d citation
+1525 d citation
+1555 d citation
+1556 d citation
+1569 d citation
+1570 d citation
+1571 d citation
+1578 d citation
+1583 d citation
+1586 d citation
+1589 d citation
+1603 d citation
+1605 d citation
+1606 d citation
+1613 d citation
+1616 d citation
+1629 d citation
+1488 d own_earlier_work
+1546 d own_earlier_work
+1566 d own_earlier_work
+1584 d own_earlier_work
+1612 d own_earlier_work
+1541 d colocalization_only
+1567 d colocalization_only
+1587 d colocalization_only
+1588 d colocalization_only
+1596 d colocalization_only
+1538 d coexpression_only
+1628 d coexpression_only
+1481 d commentary
+1494 d commentary
+1543 d weak
+1592 d screen
+1599 d ambiguous
+1607 d speculative
+1630 d database_summary
+1460 k
+1462 k
+1463 k
+1464 k
+1466 k
+1467 k
+1468 k
+1469 k
+1470 k
+1471 k
+1474 k
+1476 k
+1477 k
+1478 k
+1479 k
+1480 k
+1482 k
+1484 k
+1485 k
+1489 k
+1492 k
+1493 k
+1495 k
+1496 k
+1497 k
+1498 k
+1499 k
+1500 k
+1501 k
+1502 k
+1503 k
+1504 k
+1505 k
+1506 k
+1507 k
+1508 k
+1509 k
+1510 k
+1512 k
+1517 k
+1518 k
+1519 k
+1520 k
+1526 k
+1527 k
+1528 k
+1529 k
+1530 k
+1531 k
+1532 k
+1533 k
+1534 k
+1535 k
+1537 k
+1539 k
+1540 k
+1544 k
+1545 k
+1551 k
+1553 k
+1593 k
+1594 k
+1595 k
+1621 k

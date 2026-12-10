@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Lecture des articles</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#f7f7f5; --fg:#1d1d1b; --muted:#6b6b66; --track:#e4e4df; --bar:#2f6f5e; --bar2:#7fb3a3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151514; --fg:#ececea; --muted:#9a9a94; --track:#2a2a28; --bar:#5fb39a; --bar2:#2f6f5e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { width:min(640px, 92vw); }
+  h1 { font-size:1.1rem; font-weight:600; margin:0 0 1.5rem; }
+  .pct { font-size:3rem; font-weight:650; font-variant-numeric:tabular-nums; letter-spacing:-.02em; }
+  .track { height:14px; border-radius:7px; background:var(--track); overflow:hidden; display:flex; margin:.5rem 0 .75rem; }
+  .track div { height:100%; transition:width .6s ease; }
+  .t1 { background:var(--bar); } .t2 { background:var(--bar2); }
+  .line { display:flex; justify-content:space-between; color:var(--muted); font-variant-numeric:tabular-nums; }
+  .tiers { margin-top:2rem; display:grid; gap:1rem; }
+  .tier .track { height:6px; margin:.3rem 0 0; }
+  .tier .line { color:var(--fg); }
+  .tier .line span:last-child { color:var(--muted); }
+  footer { margin-top:2rem; color:var(--muted); font-size:.85rem; }
+  .err { color:#c0392b; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Lecture des articles par le modèle local</h1>
+  <div class="pct" id="pct">–</div>
+  <div class="track"><div class="t1" id="b1"></div><div class="t2" id="b2"></div></div>
+  <div class="line"><span id="count">–</span><span id="eta">–</span></div>
+
+  <div class="tiers">
+    <div class="tier"><div class="line"><span>Tier 1</span><span id="c1">–</span></div>
+      <div class="track"><div class="t1" id="s1"></div></div></div>
+    <div class="tier"><div class="line"><span>Tier 2</span><span id="c2">–</span></div>
+      <div class="track"><div class="t2" id="s2"></div></div></div>
+  </div>
+
+  <footer><span id="kept">–</span> · mis à jour <span id="ts">–</span></footer>
+</main>
+<script>
+// Totals: pending primary articles per tier when the run started (2026-11-24).
+const TIERS = [{ t: 1, total: 1647 }, { t: 2, total: 4164 }];
+const ALL = TIERS.reduce((s, x) => s + x.total, 0);
+const fmt = n => n.toLocaleString("fr-FR");
+
+async function read(t) {
+  const r = await fetch(`../state/llm/all_tier${t}/done.jsonl?${Date.now()}`, { cache: "no-store" });
+  if (r.status === 404) return [];
+  if (!r.ok) throw new Error(r.status);
+  return (await r.text()).split("\n").filter(Boolean).map(l => JSON.parse(l));
+}
+
+async function tick() {
+  try {
+    const rows = await Promise.all(TIERS.map(x => read(x.t)));
+    let done = 0, kept = 0, secs = 0;
+    rows.forEach((d, i) => {
+      const { t, total } = TIERS[i];
+      const n = Math.min(d.length, total);
+      done += n;
+      kept += d.reduce((s, x) => s + x.kept, 0);
+      secs += d.reduce((s, x) => s + x.seconds, 0);
+      document.getElementById(`s${t}`).style.width = (100 * n / total) + "%";
+      document.getElementById(`b${t}`).style.width = (100 * n / ALL) + "%";
+      document.getElementById(`c${t}`).textContent = `${fmt(n)} / ${fmt(total)}`;
+    });
+    const p = 100 * done / ALL;
+    document.getElementById("pct").textContent = p.toFixed(1).replace(".", ",") + " %";
+    document.getElementById("count").textContent = `${fmt(done)} / ${fmt(ALL)} articles`;
+    const left = done ? (ALL - done) * secs / done : 0;
+    const h = Math.floor(left / 3600), m = Math.round((left % 3600) / 60);
+    document.getElementById("eta").textContent = done >= ALL ? "terminé" : done ? `reste ~${h} h ${m} min` : "–";
+    document.getElementById("kept").textContent = `${fmt(kept)} relations gardées`;
+    document.getElementById("ts").textContent = new Date().toLocaleTimeString("fr-FR");
+    document.getElementById("ts").className = "";
+  } catch (e) {
+    document.getElementById("ts").textContent = "lecture impossible (" + e.message + ")";
+    document.getElementById("ts").className = "err";
+  }
+}
+tick();
+setInterval(tick, 30000);
+</script>
+</body>
+</html>

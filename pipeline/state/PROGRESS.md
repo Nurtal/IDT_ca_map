@@ -5,11 +5,11 @@ See docs/EXTRACTION_PROTOCOL.md for the session procedure.
 <!-- auto:start -->
 ## Status (generated)
 
-13520 articles in queue: 2389 done, 10970 pending, 159 skipped, 2 error.
+13520 articles in queue: 8395 done, 4963 pending, 159 skipped, 3 error.
 
-- tier 0: 2397/3801 processed
-- tier 1: 150/3812 processed
-- tier 2: 3/5907 processed
+- tier 0: 2593/3801 processed
+- tier 1: 1797/3812 processed
+- tier 2: 4167/5907 processed
 
 Next article: PMID 36769349 — How the Innate Immune DNA Sensing cGAS-STING Pathway Is Involved in Apoptosis
 <!-- auto:end -->
@@ -1606,3 +1606,28 @@ complex; TRPV4-TRPC1 heteromers (rabbit); BNIP3 sets STIM1 S660 phosphorylation;
 **Next session:** fetch the next 400 (`fetch-texts --next 400 --tier 0 --primary`), run
 `pipeline/state/triage/triage.py 400`, and read in score order. Long gene-list papers
 (panels, signatures) inflate scores: skip them on sight.
+
+## 2026-11-24 → 2026-12-10 — local model reads the rest of the primary corpus
+
+All pending primary articles of tiers 0-2 (6007) were read by a local model (qwen3.8 via Ollama,
+GPU 0 only, `pipeline/prototype/llm_extract.py` + `all.sh`). The model sees the title, abstract and
+numbered candidate sentences and points at a sentence by number, so every quote is verbatim.
+2038 articles had no candidate sentence and were not sent to the model; 1 text could not be fetched.
+
+The model's 1748 records were reviewed one by one by Claude (`pipeline/prototype/review.py`,
+decisions in `pipeline/state/llm/review/decisions.txt`): 804 kept (89 after a fix), 944 dropped —
+117 SOCE-core and 319 STING-core pairs (STIM1-ORAI1, STING1-TBK1/IRF3, CGAS-STING1...), 277
+background sentences, 59 citations, 33 "we previously showed", plus colocalization-only,
+correlation-only and duplicates. Result: `data/raw/lit_20261210_llm01.jsonl`, each record tagged
+`"extractor": "qwen3.8+claude-review"`. Map: 602 nodes, 1786 interactions, 2693 evidence rows.
+
+**Model failure modes worth knowing** (precision ~0.6 against Claude on 20 articles before review):
+it takes introduction/discussion sentences citing other work for results; and it maps aliases to
+the wrong gene — Kv1.3 -> KCNQ1 (KCNA3), SK3 -> KCNK3/KCNH2/KCNC3 (KCNN3), BK -> KCNQ1 (KCNMA1),
+KCa3.1 -> KCNH7 (KCNN4), NFAT2 -> NFATC2 (NFATC1), NFAT4 -> NFATC4 (NFATC3), SERCA3 -> ATP2A2
+(ATP2A3), SPCA2 -> ATP2A2 (ATP2C2), CaSR -> CALR (CASR), TRAF2/6 -> TNFAIP3/6, iRhom2 -> RHOB
+(RHBDF2), CHIP -> STIMATE (STUB1), ALG2 -> ALG2 (PDCD6), p38beta -> MAPK13 (MAPK11). It also
+flips knockdown directions (KD lowers X written as "down"). A model record is never admitted unread.
+
+Queue: those 6007 articles are `done` with a note saying how they were read. What is left pending
+(4963) is almost entirely reviews.
